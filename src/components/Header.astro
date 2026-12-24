@@ -1,17 +1,18 @@
 ---
+const baseUrl = import.meta.env.BASE_URL;
 const links = [
-  { href: "/explorar/", label: "Explorar" },
-  { href: "/investigacoes/", label: "Investigações" },
-  { href: "/documentos/", label: "Documentos" },
-  { href: "/glossario/", label: "Glossário" },
+  { href: `${baseUrl}explorar/`, label: "Explorar" },
+  { href: `${baseUrl}investigacoes/`, label: "Investigações" },
+  { href: `${baseUrl}documentos/`, label: "Documentos" },
+  { href: `${baseUrl}glossario/`, label: "Glossário" },
 ];
 const path = Astro.url.pathname;
 ---
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="/" aria-label="Arquivo Aberto — página inicial">
-      <img src="/marca/logotipo-horizontal-escuro.svg" alt="" class="brand-logo brand-logo-light" />
-      <img src="/marca/logotipo-horizontal-claro.svg" alt="" class="brand-logo brand-logo-dark" />
+    <a class="brand" href={baseUrl} aria-label="Arquivo Aberto — página inicial">
+      <img src={`${baseUrl}marca/logotipo-horizontal-claro.svg`} alt="Arquivo Aberto" class="brand-logo brand-logo-light" />
+      <img src={`${baseUrl}marca/logotipo-horizontal-escuro.svg`} alt="Arquivo Aberto" class="brand-logo brand-logo-dark" />
     </a>
     <nav class="main-nav" aria-label="Navegação principal">
       {links.map((link) => (
@@ -19,7 +20,7 @@ const path = Astro.url.pathname;
       ))}
     </nav>
     <div class="header-actions">
-      <a class="search-link" href="/buscar/" aria-label="Buscar">⌕ <span>Buscar</span></a>
+      <a class="search-link" href={`${baseUrl}buscar/`} aria-label="Buscar">⌕ <span>Buscar</span></a>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alterar tema">
         <span aria-hidden="true">◐</span>
         <span data-theme-label>Automático</span>
@@ -29,7 +30,7 @@ const path = Astro.url.pathname;
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação móvel" hidden>
     {links.map((link) => <a href={link.href} aria-current={path.startsWith(link.href) ? "page" : undefined}>{link.label}</a>)}
-    <a href="/buscar/">Buscar</a>
+    <a href={`${baseUrl}buscar/`}>Buscar</a>
   </nav>
 </header>
 <script>
