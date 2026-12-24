@@ -49,9 +49,9 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
         document.querySelectorAll('a[href^="/"], img[src^="/"], form[action^="/"], link[href^="/"]').forEach((element) => {
           for (const attribute of ["href", "src", "action"]) {
             const value = element.getAttribute(attribute);
-            const alreadyPrefixed = value === basePath || value.startsWith(basePath + "/");
-            if (value && value.startsWith("/") && !value.startsWith("//") && !alreadyPrefixed) {
-              element.setAttribute(attribute, basePath + value);
+            if (value && value.startsWith("/") && !value.startsWith("//")) {
+              const alreadyPrefixed = value === basePath || value.startsWith(basePath + "/");
+              if (!alreadyPrefixed) element.setAttribute(attribute, basePath + value);
             }
           }
         });
