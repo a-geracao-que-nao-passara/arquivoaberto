@@ -36,6 +36,14 @@ npm run preview
 
 A saída de produção é gerada em `dist/`.
 
+## Publicação
+
+O site é publicado no GitHub Pages por GitHub Actions, exclusivamente a partir da branch `main`. Pull requests executam validação e build, mas não publicam o site.
+
+Endereço padrão: https://a-geracao-que-nao-passara.github.io/arquivoaberto/
+
+O projeto usa `/arquivoaberto` como caminho-base para funcionar como GitHub Pages de repositório. Caso seja configurado um domínio próprio, o endereço e o caminho-base deverão ser ajustados.
+
 ## Estrutura
 
 ```text
@@ -48,6 +56,8 @@ src/
   styles/           Tokens e estilos globais
 public/
   marca/            Arquivos SVG da identidade visual
+.github/
+  workflows/        Automação de validação e publicação
 ```
 
 ## Ambientes e Git
@@ -56,9 +66,9 @@ Fluxo conceitual aprovado:
 
 1. `development`: implementação e experimentação local.
 2. `homologation`: revisão e validação local.
-3. `production`: versão oficial publicada.
+3. `main`: versão oficial publicada.
 
-Somente `production` deve ser conectada à publicação. Desenvolvimento e homologação não devem ser publicados em servidores. Os nomes podem ser ajustados à convenção final do repositório, preservando esse fluxo.
+Somente `main` é conectada à publicação. Desenvolvimento e homologação não são publicados em servidores.
 
 ## Decisões já incorporadas
 
@@ -67,7 +77,7 @@ Somente `production` deve ser conectada à publicação. Desenvolvimento e homol
 - Tema claro, escuro e automático.
 - Tipografia Inter para interface e Source Serif 4 para leitura editorial.
 - Identificação pública coletiva: conteúdo não recebe assinatura individual.
-- Português brasileiro como idioma inicial de produção, com estrutura preparada para espanhol e inglês.
+- Português brasileiro (pt-BR) como único idioma do site.
 - Layout responsivo e foco em acessibilidade.
 
 ## Próximas iterações
@@ -78,6 +88,5 @@ A base é intencionalmente pequena. Podemos evoluir diretamente no código, em c
 2. Implementar o modelo de conteúdo e páginas de artigo.
 3. Criar páginas de áreas, categorias, documentos e verbetes.
 4. Adicionar busca, filtros, referências e histórico editorial.
-5. Implementar idiomas adicionais e fluxos de feedback.
 
 Não há conteúdo factual de pesquisa publicado nesta versão inicial; os textos de interface são institucionais e estruturais.
