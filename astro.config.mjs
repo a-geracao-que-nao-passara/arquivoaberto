@@ -1,7 +1,8 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://arquivoaberto.inf.br",
+  site: "https://a-geracao-que-nao-passara.github.io",
+  base: "/arquivoaberto",
   output: "static",
   trailingSlash: "always",
 });
