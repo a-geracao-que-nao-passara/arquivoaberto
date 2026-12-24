@@ -44,15 +44,18 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
     <Footer />
     <script is:inline define:vars={{ basePath }}>
       // GitHub Pages project sites live below /<repository>/.
-      // Prefix root-relative local links and assets with the configured base path.
-      document.querySelectorAll('a[href^="/"], img[src^="/"], form[action^="/"], link[href^="/"]').forEach((element) => {
-        for (const attribute of ["href", "src", "action"]) {
-          const value = element.getAttribute(attribute);
-          if (value && value.startsWith("/") && !value.startsWith("//")) {
-            element.setAttribute(attribute, basePath + value);
+      // Prefix root-relative URLs only when Astro has not already applied BASE_URL.
+      if (basePath) {
+        document.querySelectorAll('a[href^="/"], img[src^="/"], form[action^="/"], link[href^="/"]').forEach((element) => {
+          for (const attribute of ["href", "src", "action"]) {
+            const value = element.getAttribute(attribute);
+            const alreadyPrefixed = value === basePath || value.startsWith(basePath + "/");
+            if (value && value.startsWith("/") && !value.startsWith("//") && !alreadyPrefixed) {
+              element.setAttribute(attribute, basePath + value);
+            }
           }
-        }
-      });
+        });
+      }
     </script>
     <script>
       const button = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
