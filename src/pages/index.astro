@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { areas, editorialApproach } from "../data/areas";
+---
+<BaseLayout
+  title="Arquivo Aberto — Investigação · Documentação · Conhecimento"
+  description="Conhecimento independente sobre as Testemunhas de Jeová, organizado com contexto, documentação e transparência."
+>
+  <section class="hero section-wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Investigação · Documentação · Conhecimento</p>
+      <h1>Compreender exige <em>contexto.</em></h1>
+      <p class="hero-lead">Uma plataforma independente para explorar a história, as crenças, a organização e as práticas das Testemunhas de Jeová — com informação organizada e fontes verificáveis.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/explorar/">Começar a explorar <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="/institucional/metodologia/">Conheça nosso método</a>
+      </div>
+    </div>
+    <div class="hero-mark" aria-hidden="true">
+      <div class="document-sheet sheet-back"></div>
+      <div class="document-sheet sheet-middle"></div>
+      <div class="document-sheet sheet-front">
+        <span class="sheet-line line-long"></span><span class="sheet-line"></span><span class="sheet-line line-short"></span>
+        <span class="sheet-accent"></span>
+      </div>
+      <span class="hero-mark-caption">Informação · Evidência · Contexto</span>
+    </div>
+  </section>
+
+  <section class="search-band">
+    <div class="section-wrap search-band-inner">
+      <div>
+        <p class="eyebrow">Por onde começar?</p>
+        <h2>O que você deseja compreender?</h2>
+      </div>
+      <form class="home-search" action="/buscar/" method="get">
+        <label class="visually-hidden" for="q">Buscar no Arquivo Aberto</label>
+        <input id="q" name="q" type="search" placeholder="Pesquise um tema, conceito ou documento..." />
+        <button type="submit" aria-label="Buscar">→</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-wrap areas-section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Explore o conhecimento</p>
+        <h2>Sete áreas para investigar</h2>
+      </div>
+      <a class="text-link" href="/explorar/">Ver todas as áreas ↗</a>
+    </div>
+    <div class="area-grid">
+      {areas.map((area, index) => (
+        <a class="area-card" href={`/explorar/${area.slug}/`}>
+          <span class="area-number">0{index + 1}</span>
+          <h3>{area.title}</h3>
+          <p>{area.description}</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="approach-section">
+    <div class="section-wrap approach-inner">
+      <div class="approach-index">01 / MÉTODO</div>
+      <div>
+        <p class="eyebrow">Uma abordagem transversal</p>
+        <h2>{editorialApproach.title}</h2>
+        <p>{editorialApproach.description}</p>
+        <a class="text-link" href="/institucional/metodologia/">Entenda como pesquisamos ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-wrap principles-section">
+    <p class="eyebrow">Nosso compromisso</p>
+    <h2>Não dizer o que pensar.<br /><em>Oferecer caminhos para verificar.</em></h2>
+    <div class="principle-list">
+      <div><strong>Rastreabilidade</strong><span>Fontes acessíveis para conferir informações relevantes.</span></div>
+      <div><strong>Contexto</strong><span>Afirmações apresentadas com origem, período e limites.</span></div>
+      <div><strong>Proporcionalidade</strong><span>Conclusões compatíveis com a força das evidências.</span></div>
+    </div>
+  </section>
+</BaseLayout>

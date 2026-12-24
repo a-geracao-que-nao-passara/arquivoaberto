@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { areas } from "../../data/areas";
+---
+<BaseLayout title="Explorar — Arquivo Aberto" description="Explore as áreas de conhecimento do Arquivo Aberto.">
+  <section class="page-intro section-wrap">
+    <p class="eyebrow">Conhecimento</p>
+    <h1>Explore os assuntos</h1>
+    <p>Encontre um tema e avance da explicação introdutória para análises, documentos e fontes.</p>
+  </section>
+  <section class="section-wrap area-grid page-area-grid">
+    {areas.map((area, index) => (
+      <a class="area-card" href={`/explorar/${area.slug}/`}>
+        <span class="area-number">0{index + 1}</span>
+        <h2>{area.title}</h2>
+        <p>{area.description}</p>
+        <span class="card-arrow" aria-hidden="true">↗</span>
+      </a>
+    ))}
+  </section>
+</BaseLayout>

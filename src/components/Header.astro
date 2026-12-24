@@ -1,0 +1,43 @@
+---
+const links = [
+  { href: "/explorar/", label: "Explorar" },
+  { href: "/investigacoes/", label: "Investigações" },
+  { href: "/documentos/", label: "Documentos" },
+  { href: "/glossario/", label: "Glossário" },
+];
+const path = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Arquivo Aberto — página inicial">
+      <img src="/marca/logotipo-horizontal-escuro.svg" alt="" class="brand-logo brand-logo-light" />
+      <img src="/marca/logotipo-horizontal-claro.svg" alt="" class="brand-logo brand-logo-dark" />
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      {links.map((link) => (
+        <a href={link.href} aria-current={path.startsWith(link.href) ? "page" : undefined}>{link.label}</a>
+      ))}
+    </nav>
+    <div class="header-actions">
+      <a class="search-link" href="/buscar/" aria-label="Buscar">⌕ <span>Buscar</span></a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alterar tema">
+        <span aria-hidden="true">◐</span>
+        <span data-theme-label>Automático</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação móvel" hidden>
+    {links.map((link) => <a href={link.href} aria-current={path.startsWith(link.href) ? "page" : undefined}>{link.label}</a>)}
+    <a href="/buscar/">Buscar</a>
+  </nav>
+</header>
+<script>
+  const menuButton = document.querySelector<HTMLButtonElement>(".menu-toggle");
+  const mobileNav = document.querySelector<HTMLElement>("#mobile-nav");
+  menuButton?.addEventListener("click", () => {
+    const expanded = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!expanded));
+    if (mobileNav) mobileNav.hidden = expanded;
+  });
+</script>

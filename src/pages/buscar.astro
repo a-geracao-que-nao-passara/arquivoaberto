@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const query = Astro.url.searchParams.get("q") ?? "";
+---
+<BaseLayout title="Buscar — Arquivo Aberto">
+  <section class="page-intro section-wrap">
+    <p class="eyebrow">Descoberta</p>
+    <h1>Buscar no acervo</h1>
+    <p>A busca será ampliada conforme os conteúdos forem adicionados.</p>
+    <form class="home-search search-page-form" action="/buscar/" method="get">
+      <label class="visually-hidden" for="q">Termo de busca</label>
+      <input id="q" name="q" type="search" value={query} placeholder="Digite um tema, conceito ou documento..." />
+      <button type="submit" aria-label="Buscar">→</button>
+    </form>
+    {query && <p class="search-feedback">A busca por “{query}” ainda não possui resultados porque o acervo está em fase inicial.</p>}
+  </section>
+</BaseLayout>

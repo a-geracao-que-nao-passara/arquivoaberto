@@ -1,0 +1,43 @@
+/* Identidade visual aprovada — Arquivo Aberto */
+:root {
+  --graphite: #17191B;
+  --graphite-secondary: #35383A;
+  --gray-medium: #9AA0A6;
+  --paper: #F1EFE9;
+  --ochre: #D6A62E;
+  --font-interface: "Inter", Arial, sans-serif;
+  --font-editorial: "Source Serif 4", Georgia, serif;
+  --success: #2E7D32;
+  --alert: #C62828;
+  --information: #1565C0;
+  --bg: #F1EFE9;
+  --text: #17191B;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --border: #D5D2C8;
+  --muted: #666B70;
+  --accent-ink: #7B5B12;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #25282A;
+  --text: #E7E4DC;
+  --surface: #303436;
+  --surface-raised: #3A3E40;
+  --border: #505456;
+  --muted: #B5B7B6;
+  --accent-ink: #E0B83F;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    color-scheme: dark;
+    --bg: #25282A;
+    --text: #E7E4DC;
+    --surface: #303436;
+    --surface-raised: #3A3E40;
+    --border: #505456;
+    --muted: #B5B7B6;
+    --accent-ink: #E0B83F;
+  }
+}
