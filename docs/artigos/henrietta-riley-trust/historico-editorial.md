@@ -137,3 +137,6 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 
 - Acrescentada publicação oficial em português sobre a não participação em guerras, para que a comparação institucional não dependa de uma página em inglês e distinga neutralidade política de não participação em conflitos.
 - A área “Finanças e patrimônio” agora lista a investigação inicial; os chips de Finanças e Investimentos passam a conduzir a uma página de área que efetivamente apresenta o conteúdo.
+
+- A seção comparativa foi refinada para registrar que a publicação de 1974 também trata de comerciantes que controlam diretamente estoques de tabaco, distinguindo essa situação de participações acionárias passivas em um trust.
+- A conclusão e a apresentação do contraditório agora distinguem expressamente emprego, atividade comercial sob controle direto e investimento passivo administrado por terceiro.
