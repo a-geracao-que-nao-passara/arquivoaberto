@@ -134,3 +134,6 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A revisão ainda registra uma pendência de navegação: as tags temáticas Tabaco e Indústria de defesa apontam para a listagem geral de investigações, pois páginas de listagem filtrada por tag ainda não existem. Não criar destinos fictícios.
 
 - Ajustado o título para “Watch Tower recebeu recursos de um trust com investimentos em tabaco e defesa”, corrigindo a construção sem artigo e mantendo a mensagem principal.
+
+- Acrescentada publicação oficial em português sobre a não participação em guerras, para que a comparação institucional não dependa de uma página em inglês e distinga neutralidade política de não participação em conflitos.
+- A área “Finanças e patrimônio” agora lista a investigação inicial; os chips de Finanças e Investimentos passam a conduzir a uma página de área que efetivamente apresenta o conteúdo.
