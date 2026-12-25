@@ -44,9 +44,9 @@ Os exercícios fiscais da entidade terminam em 30 de abril. Portanto, “ano fis
 1. O EIN 38-6043103 identifica a entidade em diversos formulários.
 2. Os formulários de 2008–2009 e 2009–2010 identificam expressamente a Comerica Bank como trustee.
 3. O Form 990-PF de 2014–2015 lista a Comerica Bank & Trust como responsável pelos livros e a Comerica Bank Trust N.A. como trustee.
-4. O Schedule O de 2013–2014 informa que o trust estava sob probate administration e que um relatório anual era submetido ao probate court para aprovação.
-5. O mesmo Schedule O informa que a declaração fiscal era enviada ao trustee antes do protocolo para revisão e aprovação.
-6. O Schedule O informa que declarações fiscais e documentos do trust eram disponibilizados ao público mediante solicitação por telefone ou correio.
+4. O Schedule A de 2011–2012 identifica a Watch Tower Bible and Tract como *supported organization*, informa que ela constava do documento constitutivo e registra US$ 914.008 de apoio. O Schedule A de 2012–2013 repete a identificação como organização apoiada e registra US$ 719.478.
+5. O Schedule O de 2013–2014 informa que o trust estava sob probate administration e que um relatório anual era submetido ao probate court para aprovação.
+6. O mesmo Schedule O informa que a declaração fiscal era enviada ao trustee antes do protocolo para revisão e aprovação e que declarações fiscais e documentos do trust eram disponibilizados ao público mediante solicitação por telefone ou correio.
 
 ### O que ainda não está provado
 
@@ -56,7 +56,7 @@ Os exercícios fiscais da entidade terminam em 30 de abril. Portanto, “ano fis
 - Se a Watch Tower tinha algum direito de indicar, orientar ou substituir o trustee.
 - Quem tinha poder de escolher os ativos da carteira e quais eram as restrições do mandato de investimento.
 
-Por isso, o texto deve preferir “organização destinatária das distribuições”, “organização apoiada” ou “beneficiária das distribuições documentadas”. O termo jurídico “beneficiária do trust” só deve ser usado após a leitura do instrumento constitutivo.
+Por isso, a formulação documental mais precisa é “organização apoiada” (*supported organization*) e “destinatária das distribuições documentadas”. O fato de a Watch Tower constar do documento constitutivo e ser designada como organização apoiada é evidência de uma relação formal de apoio sob a classificação fiscal indicada no Schedule A. Ainda assim, isso não substitui a leitura do instrumento constitutivo nem autoriza afirmar que a Watch Tower seja proprietária dos ativos ou controladora das decisões de investimento. O termo jurídico “beneficiária do trust” deve ser usado com a qualificação e o sentido definidos no instrumento.
 
 ## 4. Evidência documental sobre o tabaco
 
