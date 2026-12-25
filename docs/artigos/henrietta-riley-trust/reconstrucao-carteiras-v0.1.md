@@ -15,6 +15,7 @@ Os valores são apresentados conforme os campos do documento original: valor de 
 | Exercício / data | Empresa / ativo | Valor ou dado reportado | Tipo de evidência | Fonte |
 |---|---|---:|---|---|
 | 2002–2003 | Philip Morris Companies Inc. | Operação de venda registrada em 27/06/2002; valor não transcrito nesta versão | Movimentação de carteira, não posição de encerramento | AA-HMR-001 |
+| 2004–2005 | Carteira — demonstrativos completos ainda não transcritos | Form 990 registra US$ 1.771.732 de suporte à Watch Tower; extratos detalhados requerem revisão página a página | Formulário fiscal primário, cópia hospedada em terceiro | AA-HMR-018 |
 | 2008–2009 | L-3 Communications Holdings Inc. | US$ 28.556,25 de valor de mercado | Posição em extrato de conta Comerica | AA-HMR-002 |
 | 2008–2009 | Raytheon Company | US$ 15.830,50 de valor de mercado | Posição em extrato de conta Comerica | AA-HMR-002 |
 | 2009–2010 | Philip Morris International Inc. (PM) | 445 unidades/ações reportadas; US$ 21.840,60 de valor de mercado | Posição em extrato de conta Comerica em 30/04/2010 | AA-HMR-003 |
