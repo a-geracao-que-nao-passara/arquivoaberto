@@ -16,6 +16,10 @@ Os valores são apresentados conforme os campos do documento original: valor de 
 |---|---|---:|---|---|
 | 2002–2003 | Philip Morris Companies Inc. | Operação de venda registrada em 27/06/2002; valor não transcrito nesta versão | Movimentação de carteira, não posição de encerramento | AA-HMR-001 |
 | 2004–2005 | Carteira — demonstrativos completos ainda não transcritos | Form 990 registra US$ 1.771.732 de suporte à Watch Tower; extratos detalhados requerem revisão página a página | Formulário fiscal primário, cópia hospedada em terceiro | AA-HMR-018 |
+| 2004–2005 | L-3 Communications | Relatada como posição de 375 ações em abril de 2005 | Pista secundária; requer conferência no anexo original | AA-HMR-021 |
+| 2005–2006 | Empresas do setor de defesa — nomes citados em compilações | Referências a General Electric, L-3 Communications e United Technologies no Form 990 de 2006; sem transcrição primária conferida nesta rodada | Pista secundária e link histórico de PDF não recuperado | AA-HMR-020, AA-HMR-021 |
+| 2006–2007 | Armor Holdings e United Technologies | Presença relatada em extratos Comerica; sem valores/quantidades conferidos em documento primário acessível nesta rodada | Pista secundária | AA-HMR-021 |
+| 2007–2008 | Raytheon Company e Reynolds American | Relato secundário indica compra de 350 ações Raytheon em novembro de 2007 e 380 ações Reynolds American em março de 2008, vendidas até junho; datas/quantidades precisam ser conferidas nos extratos | Pista secundária; movimentação, não posição de fim de exercício | AA-HMR-021 |
 | 2008–2009 | L-3 Communications Holdings Inc. | US$ 28.556,25 de valor de mercado | Posição em extrato de conta Comerica | AA-HMR-002 |
 | 2008–2009 | Raytheon Company | US$ 15.830,50 de valor de mercado | Posição em extrato de conta Comerica | AA-HMR-002 |
 | 2009–2010 | Philip Morris International Inc. (PM) | 445 unidades/ações reportadas; US$ 21.840,60 de valor de mercado | Posição em extrato de conta Comerica em 30/04/2010 | AA-HMR-003 |
@@ -58,6 +62,10 @@ A carteira inclui empresas de saúde e farmacêuticas. O extrato 2011–2012 cla
 
 Nenhuma dessas ocorrências, isoladamente, comprova que o trust tinha exposição a produtos derivados do sangue. Não classificar ações médicas como “investimentos em sangue” sem documentação de produto ou segmento específico.
 
+## Pistas intermediárias ainda não confirmadas em fonte primária
+
+Uma compilação crítica independente afirma, com referência a anexos de declarações fiscais, que L-3 Communications teria aparecido desde abril de 2005 até abril de 2009; que Armor Holdings e United Technologies constariam de extratos de 2006–2007; e que o trust teria comprado ações de Raytheon em novembro de 2007 e de Reynolds American em março de 2008, alienando esta última até junho. Essas informações foram preservadas apenas como pistas de pesquisa. Não devem ser apresentadas no artigo como fatos confirmados enquanto os anexos correspondentes não forem recuperados e conferidos diretamente. Fonte secundária: AA-HMR-021.
+
 ## Limitações da reconstrução
 
 - Não há ainda uma série anual completa.
@@ -69,7 +77,7 @@ Nenhuma dessas ocorrências, isoladamente, comprova que o trust tinha exposiçã
 
 ## Próximos passos
 
-1. Obter os anexos dos exercícios 2003–2004 a 2007–2008.
+1. Obter os anexos dos exercícios 2003–2004, 2005–2006, 2006–2007 e 2007–2008; a declaração do exercício 2004–2005 foi localizada, mas ainda falta transcrever integralmente os anexos de carteira.
 2. Obter o Form 990 do exercício encerrado em 30/04/2002 para conferir a alegação de posição Philip Morris no encerramento.
 3. Comparar os extratos de conta com os anexos de ações do Form 990-PF.
 4. Identificar o mandato de investimento e as eventuais restrições do trust.
