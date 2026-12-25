@@ -102,3 +102,10 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Ampliada a largura do cabeçalho e do corpo do artigo para remover limites estreitos herdados dos estilos de página e do grid de conteúdo; a descrição permanece alinhada à esquerda.
 - Revisado o sumário lateral para refletir a ordem e os títulos das seções atuais, incluindo a comparação entre ensinamentos institucionais e evidências.
 - Revisados os ícones de informação no texto: removidos rótulos como “O que significa?” e “O que isso quer dizer?”, mantendo apenas o ícone imediatamente após o termo explicado, em linha com o texto. As explicações continuam disponíveis ao abrir o ícone.
+
+## 25/12/2026 — Marco 8: links da comunidade e correção dos ícones inline
+
+- Criada a seção recolhível “Discussões e links da comunidade”, posicionada após “Fontes e documentos consultados”.
+- A seção reúne três discussões do Reddit, um vídeo do YouTube e um artigo independente de contexto geral. Os materiais são identificados como conteúdo de terceiros, com indicação de idioma e ressalvas sobre opiniões e alegações não verificadas.
+- A seção foi adicionada também ao sumário lateral. Sua finalidade é dar acesso ao debate público sem confundir discussões comunitárias com fontes documentais da investigação.
+- Corrigido o estilo de `.term-with-tip`: uma regra posterior estava sobrescrevendo o `white-space: nowrap`, permitindo que o navegador quebrasse a linha entre o termo e seu ícone de informação. A regra final agora mantém termo e ícone no mesmo conjunto inline; os popups continuam com texto normal e quebrável.
