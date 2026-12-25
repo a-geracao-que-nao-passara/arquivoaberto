@@ -1,0 +1,272 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const baseUrl = import.meta.env.BASE_URL;
+const sources = [
+  { id: "AA-HMR-001", title: "Form 990 — exercício 2002–2003", detail: "Distribuição registrada e movimentação envolvendo Philip Morris Companies Inc.", url: "https://990s.foundationcenter.org/990_pdf_archive/386/386043103/386043103_200304_990.pdf" },
+  { id: "AA-HMR-002", title: "Form 990 — exercício 2008–2009", detail: "Comerica como trustee; assistência à Watch Tower; posições em L-3 Communications e Raytheon.", url: "https://990s.foundationcenter.org/990_pdf_archive/386/386043103/386043103_200904_990.pdf" },
+  { id: "AA-HMR-003", title: "Form 990 — exercício 2009–2010", detail: "Distribuição à Watch Tower e posição em Philip Morris International.", url: "https://990s.foundationcenter.org/990_pdf_archive/386/386043103/386043103_201004_990.pdf" },
+  { id: "AA-HMR-004", title: "Form 990 — exercício 2011–2012", detail: "Distribuição, extratos Comerica, Schedule A e informações sobre a administração do trust.", url: "https://filing-service.s3-us-west-2.amazonaws.com/scanned-pdfs/201204/386043103/4145080/38-6043103_990_201204.pdf" },
+  { id: "AA-HMR-005", title: "Schedule A — exercício 2012–2013", detail: "Identifica a Watch Tower como organização apoiada.", url: "https://pp-990-rendered.s3.us-east-1.amazonaws.com/201332149349301118_IRS990ScheduleA_0.html" },
+  { id: "AA-HMR-006", title: "Form 990 — exercício 2013–2014", detail: "Distribuição à Watch Tower e informações sobre probate administration.", url: "https://filing-service.s3-us-west-2.amazonaws.com/scanned-pdfs/201404/386043103/4728628/38-6043103_990_201404.pdf" },
+  { id: "AA-HMR-007", title: "Form 990-PF — exercício 2014–2015", detail: "Distribuição geral e posições em cinco empresas relacionadas à indústria de defesa.", url: "https://filing-service.s3-us-west-2.amazonaws.com/scanned-pdfs/201504/386043103/5091343/38-6043103_990PF_201504.pdf" },
+  { id: "AA-HMR-008", title: "Form 990-PF — exercício 2015–2016", detail: "Distribuição geral e posições em cinco empresas relacionadas à indústria de defesa.", url: "https://filing-service.s3-us-west-2.amazonaws.com/scanned-pdfs/201604/386043103/7037701/38-6043103_990PF_201604.pdf" },
+  { id: "AA-HMR-009", title: "Schedule O — exercício 2013–2014", detail: "Informações complementares sobre a administração fiduciária e acesso a documentos.", url: "https://pp-990-rendered.s3.us-east-1.amazonaws.com/201442199349301449_IRS990ScheduleO_0.html" },
+  { id: "AA-HMR-010", title: "O que é a Watch Tower Bible and Tract Society? — JW.ORG", detail: "Descrição institucional da entidade.", url: "https://www.jw.org/pt/testemunhas-de-jeova/perguntas-frequentes/watch-tower-torre-de-vigia/" },
+  { id: "AA-HMR-011", title: "Perguntas dos Leitores — A Sentinela, 1.º de novembro de 2005", detail: "Orientações institucionais sobre emprego relacionado a tabaco e porte de arma.", url: "https://www.jw.org/pt/biblioteca/revistas/w20051101/Perguntas-dos-Leitores/" },
+  { id: "AA-HMR-012", title: "Harmonizemos nosso emprego com o amor ao próximo", detail: "Publicação institucional de 1974 sobre atividades profissionais relacionadas ao tabaco.", url: "https://wol.jw.org/pt/wol/s/r5/lp-t?fc%5B%5D=km&p=par&q=emprego&r=occ&st=e" },
+  { id: "AA-HMR-013", title: "Neutralidade — JW.ORG", detail: "Posicionamento institucional sobre neutralidade religiosa.", url: "https://www.jw.org/en/library/books/Reasoning-From-the-Scriptures/Neutrality/" },
+  { id: "AA-HMR-014", title: "Contato institucional no Brasil — JW.ORG", detail: "Canal institucional identificado para eventual pedido de posicionamento.", url: "https://www.jw.org/pt/testemunhas-de-jeova/contato/brasil/" },
+  { id: "AA-HMR-018", title: "Form 990 — exercício 2004–2005 (cópia no Scribd)", detail: "Formulário fiscal primário hospedado em plataforma de terceiros; os anexos de vendas têm extração de texto parcialmente corrompida.", url: "https://www.scribd.com/document/901426696/hmrt-2005" },
+];
+---
+<BaseLayout
+  title="Henrietta M. Riley Trust: registros financeiros e relação com a Watch Tower — Arquivo Aberto"
+  description="Investigação documental sobre distribuições da Henrietta M. Riley Trust à Watch Tower e posições históricas em empresas de defesa e tabaco, com limites e lacunas da documentação."
+>
+  <article class="investigation">
+    <header class="page-intro section-wrap investigation-header">
+      <a class="breadcrumb" href={`${baseUrl}investigacoes/`}>← Investigações</a>
+      <p class="eyebrow">Investigação documental · Finanças e patrimônio</p>
+      <h1>O que os registros financeiros revelam sobre a Henrietta M. Riley Trust e a Watch Tower</h1>
+      <p class="dek">Documentos fiscais dos Estados Unidos registram apoio financeiro à organização religiosa e posições históricas em empresas de defesa e tabaco. O que esses registros demonstram — e o que não permitem concluir?</p>
+      <div class="article-meta" aria-label="Metadados da investigação">
+        <span>Arquivo Aberto · Equipe editorial</span>
+        <span>Publicado em 25 de dezembro de 2026</span>
+        <span>Atualizado em 25 de dezembro de 2026</span>
+      </div>
+      <div class="classification-row">
+        <span class="classification-label">Tipo</span><span>Investigação</span>
+        <span class="classification-label">Identificação</span><span>EIN 38-6043103</span>
+        <span class="classification-label">Período documental</span><span>2002–2016, com lacunas</span>
+      </div>
+    </header>
+
+    <div class="investigation-layout section-wrap">
+      <aside class="contents-nav" aria-label="Nesta investigação">
+        <p class="eyebrow">Nesta investigação</p>
+        <nav>
+          <a href="#resumo">Resumo</a>
+          <a href="#pergunta">Pergunta e método</a>
+          <a href="#estrutura">O trust e a Watch Tower</a>
+          <a href="#distribuicoes">Distribuições</a>
+          <a href="#carteira">Posições de carteira</a>
+          <a href="#limites">O que não foi comprovado</a>
+          <a href="#contraditorio">Contraditório</a>
+          <a href="#conclusao">Conclusão</a>
+          <a href="#fontes">Fontes</a>
+        </nav>
+      </aside>
+
+      <div class="investigation-body">
+        <section id="resumo" class="key-findings">
+          <p class="eyebrow">Em síntese</p>
+          <h2>O que a documentação permite afirmar</h2>
+          <ul>
+            <li>Há registros fiscais de distribuições recorrentes da Henrietta M. Riley Trust à Watch Tower em diferentes exercícios.</li>
+            <li>Os formulários identificam a Comerica Bank como trustee e, em exercícios específicos, a Watch Tower como <em>supported organization</em>.</li>
+            <li>Anexos financeiros registram posições em empresas associadas à indústria de defesa e em uma empresa de tabaco em datas determinadas.</li>
+            <li>Os documentos examinados não demonstram que a Watch Tower fosse proprietária dos ativos, escolhesse os títulos ou controlasse a carteira administrada pelo trustee.</li>
+            <li>Não foi comprovado investimento específico em produtos sanguíneos ou hemoderivados.</li>
+          </ul>
+        </section>
+
+        <p class="method-note"><strong>Nota de leitura:</strong> esta é uma reconstrução documental parcial. Os exercícios fiscais listados não formam uma série anual completa. Valores de distribuição, posições de carteira e movimentações de compra ou venda são grandezas diferentes e não devem ser confundidas.</p>
+
+        <section id="pergunta">
+          <h2>1. Pergunta e método</h2>
+          <p>Esta investigação examina a relação financeira entre a Henrietta M. Riley Trust (EIN 38-6043103) e a Watch Tower Bible and Tract Society, além de identificar o que os formulários fiscais e anexos de carteira disponíveis registram sobre determinados investimentos.</p>
+          <p>A pergunta central é: <strong>o que os documentos públicos permitem estabelecer sobre o apoio financeiro do trust à Watch Tower e sobre as posições de investimento mantidas pelo trust?</strong></p>
+          <p>Foram examinados formulários fiscais Form 990 e 990-PF, schedules anexos e demonstrativos financeiros atribuídos à Comerica. Publicações institucionais foram consultadas apenas para contextualizar orientações da organização; elas não substituem os registros financeiros.</p>
+          <p>Os documentos fiscais são fontes primárias quanto às informações declaradas ao Internal Revenue Service (IRS). Algumas cópias estão hospedadas em repositórios de terceiros, e essa condição é indicada nas referências. Fontes secundárias e discussões antigas foram tratadas como pistas, não como confirmação independente.</p>
+        </section>
+
+        <section id="estrutura">
+          <h2>2. O trust e a relação formal com a Watch Tower</h2>
+          <p>A entidade aparece nos formulários fiscais sob denominações como <em>H.M. Riley Trust for Watch Tower Bible</em> e <em>Henrietta M. Riley Trust</em>, identificada pelo EIN 38-6043103. A Comerica Bank aparece como trustee em formulários de diferentes exercícios. <a href="#fonte-AA-HMR-002">[AA-HMR-002]</a> <a href="#fonte-AA-HMR-007">[AA-HMR-007]</a></p>
+          <p>Os Schedules A dos exercícios encerrados em 30 de abril de 2012 e 2013 identificam a Watch Tower Bible and Tract como <em>supported organization</em> e indicam que ela constava do documento constitutivo do trust. Isso documenta uma relação formal de apoio segundo a classificação fiscal declarada. <a href="#fonte-AA-HMR-004">[AA-HMR-004]</a> <a href="#fonte-AA-HMR-005">[AA-HMR-005]</a></p>
+          <p>O Schedule I do exercício 2009–2010 informa que os recursos distribuídos se destinavam ao fundo operacional geral da Watch Tower e poderiam ser utilizados pela organização da maneira e para a finalidade que julgasse adequada. Essa informação consta da declaração fiscal do trust; não é uma declaração emitida diretamente pela Watch Tower. <a href="#fonte-AA-HMR-003">[AA-HMR-003]</a></p>
+          <p>O Schedule O do exercício 2013–2014 informa que o trust estava sob <em>probate administration</em>, que um relatório anual era submetido ao tribunal competente e que documentos fiscais e documentos do trust podiam ser solicitados pelo público. Isso descreve procedimentos administrativos, mas não substitui o instrumento constitutivo, o testamento ou as ordens judiciais. <a href="#fonte-AA-HMR-009">[AA-HMR-009]</a></p>
+          <div class="evidence-callout">
+            <strong>Limite da conclusão</strong>
+            <p>Os registros sustentam que a Watch Tower era destinatária de distribuições e organização apoiada pelo trust. Não demonstram, por si só, que ela detinha a propriedade jurídica dos ativos, selecionava cada investimento, controlava a Comerica ou tinha poder de veto sobre operações específicas.</p>
+          </div>
+        </section>
+
+        <section id="distribuicoes">
+          <h2>3. Distribuições registradas à Watch Tower</h2>
+          <p>Os formulários consultados registram os valores abaixo em exercícios fiscais encerrados em 30 de abril. A tabela reproduz apenas exercícios para os quais foi localizada e examinada documentação nesta etapa.</p>
+          <div class="table-wrap" role="region" aria-label="Distribuições registradas por exercício fiscal" tabindex="0">
+            <table>
+              <thead><tr><th>Exercício encerrado</th><th>Período fiscal</th><th>Valor registrado</th><th>Fonte</th></tr></thead>
+              <tbody>
+                <tr><td>30/04/2003</td><td>01/05/2002–30/04/2003</td><td>US$ 1.119.585</td><td><a href="#fonte-AA-HMR-001">001</a></td></tr>
+                <tr><td>30/04/2005</td><td>01/05/2004–30/04/2005</td><td>US$ 1.771.732</td><td><a href="#fonte-AA-HMR-018">018</a></td></tr>
+                <tr><td>30/04/2009</td><td>01/05/2008–30/04/2009</td><td>US$ 2.847.995</td><td><a href="#fonte-AA-HMR-002">002</a></td></tr>
+                <tr><td>30/04/2010</td><td>01/05/2009–30/04/2010</td><td>US$ 1.125.342</td><td><a href="#fonte-AA-HMR-003">003</a></td></tr>
+                <tr><td>30/04/2012</td><td>01/05/2011–30/04/2012</td><td>US$ 914.008</td><td><a href="#fonte-AA-HMR-004">004</a></td></tr>
+                <tr><td>30/04/2013</td><td>01/05/2012–30/04/2013</td><td>US$ 719.478</td><td><a href="#fonte-AA-HMR-005">005</a></td></tr>
+                <tr><td>30/04/2014</td><td>01/05/2013–30/04/2014</td><td>US$ 811.982</td><td><a href="#fonte-AA-HMR-006">006</a></td></tr>
+                <tr><td>30/04/2015</td><td>01/05/2014–30/04/2015</td><td>US$ 696.897</td><td><a href="#fonte-AA-HMR-007">007</a></td></tr>
+                <tr><td>30/04/2016</td><td>01/05/2015–30/04/2016</td><td>US$ 566.096</td><td><a href="#fonte-AA-HMR-008">008</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="caption">Valores nominais conforme os formulários consultados. Não constituem uma série anual completa nem representam o valor da carteira de investimentos.</p>
+          <p>Há uma ressalva específica para 2008–2009: os US$ 2.847.995 aparecem em rubricas de assistência ou despesas de programa. Por isso, o valor é descrito conforme o contexto do formulário, sem ser convertido automaticamente em uma doação convencional. Também não se deve somar os registros e apresentá-los como uma única transferência ou como total histórico definitivo.</p>
+        </section>
+
+        <section id="carteira">
+          <h2>4. Posições de carteira identificadas</h2>
+          <h3>4.1 Empresas relacionadas à indústria de defesa</h3>
+          <p>Os anexos de carteira identificam posições nas empresas abaixo em exercícios específicos. Os valores são os reportados nos documentos como valor de mercado ao fim do período; não representam custo histórico, lucro, receita das empresas ou dinheiro transferido à Watch Tower.</p>
+          <div class="table-wrap" role="region" aria-label="Posições em empresas relacionadas à indústria de defesa" tabindex="0">
+            <table>
+              <thead><tr><th>Exercício</th><th>Empresa</th><th>Valor informado</th></tr></thead>
+              <tbody>
+                <tr><td>2008–2009</td><td>L-3 Communications Holdings Inc.</td><td>US$ 28.556,25</td></tr>
+                <tr><td>2008–2009</td><td>Raytheon Company</td><td>US$ 15.830,50</td></tr>
+                <tr class="subtotal"><td colspan="2">Subtotal das posições identificadas</td><td>US$ 44.386,75</td></tr>
+                <tr><td>2014–2015</td><td>Boeing Co.</td><td>US$ 7.167</td></tr>
+                <tr><td>2014–2015</td><td>General Dynamics</td><td>US$ 4.120</td></tr>
+                <tr><td>2014–2015</td><td>Lockheed Martin</td><td>US$ 5.598</td></tr>
+                <tr><td>2014–2015</td><td>Northrop Grumman</td><td>US$ 4.621</td></tr>
+                <tr><td>2014–2015</td><td>United Technologies</td><td>US$ 10.238</td></tr>
+                <tr class="subtotal"><td colspan="2">Subtotal das posições identificadas</td><td>US$ 31.744</td></tr>
+                <tr><td>2015–2016</td><td>Boeing Co.</td><td>US$ 7.999</td></tr>
+                <tr><td>2015–2016</td><td>General Dynamics</td><td>US$ 6.971</td></tr>
+                <tr><td>2015–2016</td><td>Lockheed Martin</td><td>US$ 16.405</td></tr>
+                <tr><td>2015–2016</td><td>Northrop Grumman</td><td>US$ 5.223</td></tr>
+                <tr><td>2015–2016</td><td>Raytheon Company</td><td>US$ 4.170</td></tr>
+                <tr class="subtotal"><td colspan="2">Subtotal das posições identificadas</td><td>US$ 40.768</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><a href="#fonte-AA-HMR-002">[AA-HMR-002]</a> <a href="#fonte-AA-HMR-007">[AA-HMR-007]</a> <a href="#fonte-AA-HMR-008">[AA-HMR-008]</a></p>
+          <p>Os subtotais correspondem somente às posições identificadas nos documentos examinados. Não representam toda a exposição econômica do trust à indústria de defesa nem o total investido ao longo de cada exercício. As companhias citadas são diversificadas e podem desenvolver atividades civis e militares; não é correto tratar toda a receita ou operação de cada uma como exclusivamente militar.</p>
+
+          <h3>4.2 Tabaco: duas evidências que não devem ser confundidas</h3>
+          <p><strong>Philip Morris Companies Inc. — 2002.</strong> O Form 990 do exercício 2002–2003 registra uma operação de venda em 27 de junho de 2002. Isso comprova uma movimentação durante o exercício, não uma posição mantida no encerramento de 30 de abril de 2003. Um extrato Comerica reproduzido por terceiro, datado de 30 de abril de 2002, também lista Philip Morris Companies Inc. entre as posições; a procedência e a integridade dessa cópia ainda precisam ser verificadas. <a href="#fonte-AA-HMR-001">[AA-HMR-001]</a></p>
+          <p><strong>Philip Morris International Inc. — 2009–2010.</strong> O extrato de carteira lista 445 ações/unidades reportadas e valor de mercado de <strong>US$ 21.840,60 em 30 de abril de 2010</strong>. Esta é uma evidência de posição no encerramento daquele exercício. <a href="#fonte-AA-HMR-003">[AA-HMR-003]</a></p>
+          <p>Philip Morris Companies Inc. e Philip Morris International Inc. são entidades corporativas distintas e estão identificadas separadamente. Uma alegação secundária sobre Reynolds American em 2008 permanece sem confirmação por documento primário recuperado e conferido.</p>
+
+          <h3>4.3 O que o formulário de 2004–2005 acrescenta</h3>
+          <p>O Form 990 desse exercício registra US$ 1.771.732 em suporte à Watch Tower, US$ 1.890.754 em aluguéis brutos descritos como royalties de óleo e gás e US$ 1.511.412 de renda líquida de aluguéis. O formulário também apresenta receita total de US$ 1.613.009, despesas totais de US$ 1.774.331, resultado negativo de US$ 161.322 e ativos líquidos finais de US$ 2.028.215.</p>
+          <p>O demonstrativo de títulos registra, a custo, ações corporativas de US$ 875.916, títulos corporativos de US$ 251.814, fundos mútuos de US$ 613.400 e títulos do governo dos Estados Unidos de US$ 100.848. A cópia está hospedada no Scribd, e a extração de texto do anexo de vendas está parcialmente corrompida. Não atribuímos emissores ou operações específicas com base nesse trecho defeituoso. <a href="#fonte-AA-HMR-018">[AA-HMR-018]</a></p>
+        </section>
+
+        <section id="limites">
+          <h2>5. O que não foi comprovado e quais lacunas permanecem</h2>
+          <h3>Investimentos em sangue ou hemoderivados</h3>
+          <p>Um extrato de 2011–2012 classifica US$ 102.385,38 no setor de saúde, equivalentes a 13,3% da carteira de ações apresentada naquele resumo setorial. Outros formulários listam empresas médicas e farmacêuticas. Isso não comprova investimento específico em produtos sanguíneos ou hemoderivados.</p>
+          <p>Para sustentar essa conclusão seria necessário identificar a empresa e a participação mantida no período, o produto ou segmento derivado do sangue, a atividade econômica correspondente e a relevância dessa atividade para a exposição do investimento. <strong>Conclusão atual: não comprovado.</strong></p>
+
+          <h3>Reconstrução incompleta</h3>
+          <p>Os exercícios 2005–2006 e 2006–2007 não foram recuperados em cópias públicas acessíveis e conferidas. Também não há reconstrução anual completa para 2003–2004 e 2007–2008. Compilações secundárias mencionam possíveis posições em outras empresas, mas essas referências permanecem pistas até que os anexos originais sejam localizados e conferidos.</p>
+          <p>A ausência de um título em um exercício não prova que ele nunca tenha sido mantido. Da mesma forma, uma operação de compra ou venda durante o ano não comprova que a posição existia no encerramento.</p>
+
+          <h3>Documentos jurídicos do trust</h3>
+          <p>O instrumento constitutivo, o testamento, as ordens judiciais e eventuais alterações do trust não foram obtidos. Sem esses documentos, não é possível definir integralmente os direitos e poderes jurídicos das partes ou a extensão de eventual influência da organização beneficiária.</p>
+        </section>
+
+        <section id="contraditorio">
+          <h2>6. Posicionamento institucional e contraditório</h2>
+          <p>Nas fontes públicas consultadas, não localizamos uma manifestação específica da Watch Tower sobre a Henrietta M. Riley Trust, a natureza jurídica da relação de apoio ou as posições de carteira aqui identificadas.</p>
+          <p>As publicações institucionais consultadas tratam de emprego relacionado ao tabaco, emprego que exige porte de arma e neutralidade religiosa. Elas não esclarecem diretamente como a organização interpreta essas orientações em relação a investimentos financeiros realizados por um trust administrado por terceiro. <a href="#fonte-AA-HMR-010">[AA-HMR-010]</a> <a href="#fonte-AA-HMR-011">[AA-HMR-011]</a> <a href="#fonte-AA-HMR-012">[AA-HMR-012]</a> <a href="#fonte-AA-HMR-013">[AA-HMR-013]</a></p>
+          <p><strong>O contato formal ainda não foi enviado.</strong> Portanto, não afirmamos que a organização foi procurada, recusou-se a responder ou deixou de se manifestar após receber perguntas. O canal institucional brasileiro identificado está listado nas fontes para eventual encaminhamento de um pedido de posicionamento. <a href="#fonte-AA-HMR-014">[AA-HMR-014]</a></p>
+        </section>
+
+        <section id="conclusao">
+          <h2>7. Conclusão</h2>
+          <p>A documentação examinada sustenta que a Henrietta M. Riley Trust manteve uma relação formal de apoio financeiro à Watch Tower e registrou distribuições à organização em diferentes exercícios fiscais. Os formulários também identificam a Comerica como trustee e, em exercícios específicos, classificam a Watch Tower como organização apoiada.</p>
+          <p>Os anexos financeiros documentam posições históricas em empresas relacionadas à indústria de defesa e em Philip Morris International. Esses registros dizem respeito à carteira do trust em períodos determinados. Não demonstram, por si sós, que a Watch Tower era proprietária dos ativos, escolhia os investimentos ou controlava as decisões do trustee.</p>
+          <p>Não há, no conjunto documental examinado, comprovação de investimento específico em hemoderivados. A reconstrução também permanece parcial, com exercícios sem documentação recuperada e documentos jurídicos fundamentais ainda ausentes.</p>
+          <p>A conclusão, portanto, deve permanecer delimitada: <strong>há evidência de apoio financeiro à Watch Tower e de determinadas posições históricas na carteira de um trust que a apoiava; a documentação disponível não autoriza atribuir automaticamente à Watch Tower a propriedade dos ativos ou as decisões individuais de investimento.</strong></p>
+        </section>
+
+        <section id="fontes" class="sources-section">
+          <h2>Fontes e documentos consultados</h2>
+          <p>Os links abaixo levam a cópias digitais ou páginas dos emissores. A natureza primária do formulário não significa que o servidor hospedeiro seja o próprio IRS. A hospedagem e as limitações de cada cópia devem ser consideradas na leitura.</p>
+          <ol class="sources-list">
+            {sources.map((source) => (
+              <li id={`fonte-${source.id}`}>
+                <span class="source-id">{source.id}</span>
+                <div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.detail}</p></div>
+              </li>
+            ))}
+          </ol>
+          <p class="source-note">Outras pistas secundárias e registros ainda não validados foram mantidos no inventário interno da investigação e não são usados aqui como comprovação de posições ou valores. A documentação pública poderá ser ampliada à medida que novos originais forem localizados e conferidos.</p>
+        </section>
+
+        <section class="update-note" aria-label="Histórico de atualização">
+          <p class="eyebrow">Transparência editorial</p>
+          <h2>Sobre esta investigação</h2>
+          <p>Esta página apresenta o estado da apuração documental em 25 de dezembro de 2026. O Arquivo Aberto poderá corrigir ou atualizar o conteúdo caso sejam localizados novos documentos, recebidos esclarecimentos ou identificados erros. Alterações que afetem a interpretação, as evidências ou as conclusões serão registradas nesta seção.</p>
+          <p><strong>Versão editorial inicial:</strong> 1.0 · 25/12/2026.</p>
+        </section>
+      </div>
+    </div>
+  </article>
+  <style>
+    .investigation { padding-bottom: 80px; }
+    .investigation-header { padding-bottom: 42px; }
+    .investigation-header h1 { max-width: 920px; font-size: clamp(38px, 5.2vw, 62px); }
+    .investigation-header .dek { max-width: 820px; }
+    .article-meta, .classification-row { display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--muted); font: 12px/1.5 var(--font-interface); }
+    .article-meta { margin-top: 28px; }
+    .classification-row { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .classification-label { color: var(--accent-ink); font-weight: 700; }
+    .investigation-layout { display: grid; grid-template-columns: 190px minmax(0, 820px); gap: clamp(32px, 6vw, 90px); align-items: start; }
+    .contents-nav { position: sticky; top: 24px; padding-top: 10px; }
+    .contents-nav .eyebrow { margin-bottom: 12px; }
+    .contents-nav nav { display: grid; gap: 8px; }
+    .contents-nav a { color: var(--muted); font: 12px/1.45 var(--font-interface); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; }
+    .contents-nav a:hover { color: var(--text); text-decoration-color: var(--ochre); }
+    .investigation-body { min-width: 0; font: 18px/1.72 var(--font-editorial); }
+    .investigation-body section { margin: 0 0 58px; scroll-margin-top: 28px; }
+    .investigation-body h2 { margin: 0 0 18px; font: 700 clamp(25px, 3vw, 32px)/1.2 var(--font-interface); letter-spacing: -.035em; }
+    .investigation-body h3 { margin: 30px 0 10px; font: 700 20px/1.3 var(--font-interface); letter-spacing: -.02em; }
+    .investigation-body p { margin: 0 0 18px; }
+    .investigation-body a { color: var(--accent-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent-ink) 40%, transparent); text-underline-offset: 3px; }
+    .key-findings { padding: 30px 34px; background: var(--surface); border: 1px solid var(--border); }
+    .key-findings .eyebrow { margin-bottom: 10px; }
+    .key-findings h2 { font-size: 25px; }
+    .key-findings ul { margin: 0; padding-left: 22px; }
+    .key-findings li { margin: 9px 0; }
+    .method-note, .evidence-callout, .update-note { padding: 24px 28px; background: var(--surface); border-left: 3px solid var(--ochre); }
+    .method-note { margin: 28px 0 58px !important; font: 16px/1.6 var(--font-interface); }
+    .evidence-callout { margin: 24px 0; font: 16px/1.6 var(--font-interface); }
+    .evidence-callout p { margin: 8px 0 0; }
+    .table-wrap { overflow-x: auto; margin: 22px 0 12px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font: 13px/1.45 var(--font-interface); }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--surface); color: var(--muted); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+    td:last-child, th:last-child { white-space: nowrap; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .subtotal td { background: var(--surface); font-weight: 700; }
+    .caption, .source-note { color: var(--muted); font: 13px/1.55 var(--font-interface); }
+    .sources-section { padding-top: 24px; border-top: 1px solid var(--border); }
+    .sources-list { display: grid; gap: 18px; padding-left: 22px; }
+    .sources-list li { padding-left: 4px; }
+    .source-id { display: block; margin-bottom: 3px; color: var(--accent-ink); font: 700 11px var(--font-interface); letter-spacing: .08em; }
+    .sources-list a { font: 600 15px/1.45 var(--font-interface); }
+    .sources-list p { margin: 5px 0 0; color: var(--muted); font: 13px/1.5 var(--font-interface); }
+    .update-note { margin-top: 56px !important; }
+    .update-note h2 { margin-bottom: 12px; font-size: 23px; }
+    .update-note p { font: 15px/1.6 var(--font-interface); }
+    @media (max-width: 900px) {
+      .investigation-layout { grid-template-columns: 1fr; gap: 24px; }
+      .contents-nav { position: static; padding: 18px 20px; border: 1px solid var(--border); background: var(--surface); }
+      .contents-nav nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
+    }
+    @media (max-width: 600px) {
+      .investigation-header h1 { font-size: 39px; }
+      .article-meta, .classification-row { display: grid; gap: 6px; }
+      .investigation-body { font-size: 17px; }
+      .key-findings { padding: 24px 20px; }
+      .method-note, .evidence-callout, .update-note { padding: 20px; }
+      .contents-nav nav { grid-template-columns: 1fr 1fr; }
+      th, td { padding: 10px; }
+    }
+  </style>
+</BaseLayout>
