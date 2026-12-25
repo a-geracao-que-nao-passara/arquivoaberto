@@ -57,14 +57,16 @@ O Schedule I anexado ao Form 990 do exercício 2009–2010 informa que os recurs
 
 Essa explicação consta da declaração fiscal do trust, apresentada por seu administrador. É uma evidência importante sobre a natureza das distribuições, mas não deve ser atribuída como declaração pública feita diretamente pela Watch Tower.
 
-Fonte: AA-HMR-003.
+Além disso, os Schedules A dos exercícios encerrados em 30/04/2012 e 30/04/2013 identificam a Watch Tower como *supported organization* e indicam que ela constava do documento constitutivo do trust. Essa informação dá maior precisão à relação formal de apoio, mas não prova propriedade dos ativos nem controle sobre a carteira.
+
+Fontes: AA-HMR-003, AA-HMR-004, AA-HMR-005 e AA-HMR-017.
 
 ## 4. Questões que devem ser encaminhadas à organização
 
 Para assegurar contraditório efetivo, solicitar resposta institucional às perguntas abaixo:
 
 1. A Watch Tower Bible and Tract Society of Pennsylvania ou outra entidade jurídica das Testemunhas de Jeová recebeu distribuições da Henrietta M. Riley Trust (EIN 38-6043103)?
-2. Qual é a natureza jurídica da relação entre a Watch Tower e o trust: beneficiária designada no instrumento, organização apoiada, destinatária de grants ou outra condição?
+2. Qual é a natureza jurídica da relação entre a Watch Tower e o trust? Os formulários fiscais a identificam como *supported organization* e indicam que ela consta do documento constitutivo. Essa classificação corresponde à condição de beneficiária no instrumento ou existe outra definição jurídica?
 3. A Watch Tower possui, possuiu ou exerceu algum direito de propriedade, controle, indicação, orientação ou veto sobre os ativos do trust?
 4. A Watch Tower tinha influência sobre a escolha da Comerica Bank como trustee ou sobre a política de investimento?
 5. A organização tinha conhecimento das posições em empresas como L-3 Communications, Raytheon, Boeing, General Dynamics, Lockheed Martin, Northrop Grumman e United Technologies registradas nos exercícios indicados?
