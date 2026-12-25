@@ -69,3 +69,15 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Agrupadas as fontes por natureza: registros fiscais e financeiros, publicações institucionais e referência ainda não validada.
 - Removida a identificação genérica da equipe editorial nos metadados.
 - Os chips de área e tipo editorial apontam para as listagens existentes. O índice de tags individuais ainda não está implementado e não foi simulado com links inexistentes.
+
+
+## 25/12/2026 — Marco 5: recursos de leitura acessível e navegação por evidências
+
+- Reduzidas as tags exibidas no cabeçalho para Investigação, Finanças, Investimentos, Tabaco e Indústria de defesa; removida a tag de posicionamento institucional/contraditório.
+- Adicionados popovers explicativos para termos técnicos ou pouco familiares: trust, trustee, supported organization, probate administration e Form 990; incluída explicação contextual sobre quantidade de ações.
+- As classificações de relevância temática e relevância pública passaram a abrir explicações sob demanda, com fundo de destaque para a faixa de metadados. O parágrafo explicativo permanente foi removido.
+- Título e descrição passaram a ocupar a largura disponível e foram centralizados para corrigir a composição visual observada no screenshot.
+- A palavra “Sim” na resposta principal recebeu destaque vermelho, sem alterar o conteúdo da afirmação.
+- A seção de indústria de defesa ganhou explicação direta sobre fabricantes e fornecedores de equipamentos militares, uso por forças armadas e emprego desses produtos em conflitos, mantendo a ressalva sobre atividades civis das empresas.
+- Inseridos ícones de acesso rápido às fontes junto a afirmações selecionadas.
+- O grupo de referências foi renomeado para “Publicações da Torre de Vigia”.
