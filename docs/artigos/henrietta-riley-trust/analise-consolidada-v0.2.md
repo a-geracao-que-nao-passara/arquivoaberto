@@ -56,7 +56,7 @@ Os formulários consultados registram os seguintes valores:
 **Leitura correta dos números:**
 - Os valores são registros de exercícios fiscais distintos, todos encerrados em 30 de abril.
 - A tabela não representa uma série anual completa: existem exercícios intermediários sem formulário recuperado e conferido.
-- O Form 990 de 2008–2009 identifica a Watch Tower como destinatária de US$ 2.847.995 em dinheiro na Schedule I, Part II (cash grant), com finalidade de apoio à Watch Tower. O mesmo valor aparece na Part III como despesa de serviço de programa. A Schedule I, Part IV informa que os recursos se destinavam ao fundo operacional geral da organização. Portanto, o valor é uma concessão em dinheiro expressamente registrada, não apenas uma rubrica genérica de despesa.
+- O Form 990 de 2008–2009 identifica a Watch Tower como destinatária de US$ 2.847.995 em dinheiro na Schedule I, Part II (cash grant), com finalidade de apoio à Watch Tower. O mesmo valor aparece na Part III como despesa de serviço de programa. A Schedule I, Part IV informa que os recursos se destinavam ao fundo operacional geral da organização. Portanto, o valor é um repasse em dinheiro expressamente registrado, não apenas uma rubrica genérica de despesa.
 - Os valores não devem ser somados e apresentados como se fossem uma única transferência, nem confundidos com o valor da carteira de investimentos.
 
 ### 3.2 Natureza do apoio
