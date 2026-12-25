@@ -81,3 +81,15 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A seção de indústria de defesa ganhou explicação direta sobre fabricantes e fornecedores de equipamentos militares, uso por forças armadas e emprego desses produtos em conflitos, mantendo a ressalva sobre atividades civis das empresas.
 - Inseridos ícones de acesso rápido às fontes junto a afirmações selecionadas.
 - O grupo de referências foi renomeado para “Publicações da Torre de Vigia”.
+
+
+## 25/12/2026 — Marco 6: distinção entre ensinamento institucional, evidência e contraditório
+
+- Acrescentado ao cabeçalho o estado do contraditório: “manifestação específica não localizada”, com acesso direto à seção correspondente. A redação não sugere que a organização tenha sido formalmente contatada; o texto esclarece que o pedido ainda não foi enviado.
+- Ajustado o título da síntese inicial para uma pergunta clara e sem construção ambígua.
+- Os ícones de citação junto às afirmações passaram a abrir diretamente as páginas ou cópias digitais das fontes em nova aba. As referências completas ao final continuam preservadas.
+- A seção “Fontes e documentos consultados” passou a ficar recolhida por padrão e pode ser expandida pelo leitor.
+- Criada a seção transversal “O que a organização afirma × o que as evidências mostram”, conforme o blueprint de arquitetura da informação. Ela compara orientações publicadas sobre emprego relacionado ao tabaco, porte de armas e neutralidade com os registros financeiros do trust.
+- A comparação explicita que as orientações institucionais consultadas tratam principalmente de emprego e conduta pessoal; não foi localizada nelas uma regra específica para investimentos de um trust administrado por terceiro. A investigação aponta uma questão legítima para esclarecimento, mas não afirma contradição normativa comprovada nem controle da carteira pela Watch Tower.
+- Renumeradas as seções seguintes para acomodar a nova comparação.
+- Corrigida a explicação dos formulários: Form 990 e Form 990-PF agora são apresentados separadamente, cada um com seu ícone de informação após o termo correspondente. O segundo é identificado como declaração específica de fundações privadas nos Estados Unidos.
