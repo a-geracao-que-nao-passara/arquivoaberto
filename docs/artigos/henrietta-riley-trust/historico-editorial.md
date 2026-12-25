@@ -93,3 +93,12 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A comparação explicita que as orientações institucionais consultadas tratam principalmente de emprego e conduta pessoal; não foi localizada nelas uma regra específica para investimentos de um trust administrado por terceiro. A investigação aponta uma questão legítima para esclarecimento, mas não afirma contradição normativa comprovada nem controle da carteira pela Watch Tower.
 - Renumeradas as seções seguintes para acomodar a nova comparação.
 - Corrigida a explicação dos formulários: Form 990 e Form 990-PF agora são apresentados separadamente, cada um com seu ícone de informação após o termo correspondente. O segundo é identificado como declaração específica de fundações privadas nos Estados Unidos.
+
+
+## 25/12/2026 — Marco 7: ajustes finais de leitura e navegação
+
+- Reformulada a pergunta do resumo para uma pergunta de resposta binária: “A Watch Tower recebeu recursos desse trust?”. A resposta começa com “Sim.” e explica, em seguida, tanto as distribuições à organização quanto os investimentos mantidos pelo trust.
+- No cabeçalho, o contraditório foi resumido para “não encontrado” e o período documental foi movido para depois desse status.
+- Ampliada a largura do cabeçalho e do corpo do artigo para remover limites estreitos herdados dos estilos de página e do grid de conteúdo; a descrição permanece alinhada à esquerda.
+- Revisado o sumário lateral para refletir a ordem e os títulos das seções atuais, incluindo a comparação entre ensinamentos institucionais e evidências.
+- Revisados os ícones de informação no texto: removidos rótulos como “O que significa?” e “O que isso quer dizer?”, mantendo apenas o ícone imediatamente após o termo explicado, em linha com o texto. As explicações continuam disponíveis ao abrir o ícone.
