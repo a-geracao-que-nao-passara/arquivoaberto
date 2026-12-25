@@ -107,7 +107,7 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
     const submitButton = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
     const submitLabel = form?.querySelector<HTMLElement>("[data-submit-label]");
 
-    form?.querySelectorAll("input, select, textarea").forEach((field) => {
+    form?.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>("input, select, textarea").forEach((field) => {
       field.addEventListener("input", () => field.setCustomValidity(""));
       field.addEventListener("change", () => field.setCustomValidity(""));
     });
