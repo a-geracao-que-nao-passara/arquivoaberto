@@ -115,3 +115,10 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Adicionado à seção de links comunitários o vídeo indicado pelo usuário: https://www.youtube.com/watch?v=kKozgVKCosA. Como os metadados do vídeo não puderam ser recuperados, o item foi identificado de forma neutra, sem atribuir título, autoria ou conteúdo não verificados.
 - Analisado o HAR fornecido. A inspeção do HTML efetivamente entregue pelo Astro mostrou que os elementos `<details class="inline-tip">` eram irmãos do parágrafo, não filhos dele: cada tooltip continha um `<p>` aninhado dentro do parágrafo externo. Essa estrutura HTML inválida fazia o navegador encerrar o parágrafo antes do ícone, movendo-o para a linha seguinte. Portanto, o problema não era apenas de `white-space` ou alinhamento CSS.
 - Corrigida a estrutura dos três tooltips: o conteúdo explicativo interno passou de `<p>` para `<span class="tip-text">`, preservando o elemento de bloco visual via CSS e eliminando o parágrafo aninhado inválido. O `<details>` permanece inline ao lado do termo.
+
+## 25/12/2026 — Marco 9: modais de contexto e ícones inline nativos
+
+- O texto introdutório de “Fontes e documentos consultados” foi movido para um modal nativo, aberto por um botão dentro da seção. A lista de referências permanece recolhível e inalterada.
+- O texto introdutório de “Discussões e links da comunidade” também foi movido para modal, mantendo os grupos de links no disclosure recolhível.
+- Os sete ícones de informação foram reimplementados sem `<details>`: agora usam um conjunto de elementos inline (`span`, `button` e `span`), com explicação exibida por foco ou hover. Isso evita que o parser HTML/Astro encerre parágrafos antes do ícone, problema confirmado no HAR anterior.
+- O vídeo do canal Betelita Oficial foi identificado com o título fornecido pelo usuário e recebeu uma descrição neutra, sem atribuir ao vídeo conclusões não verificadas.
