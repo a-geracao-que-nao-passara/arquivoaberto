@@ -132,3 +132,5 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Os popovers de informação passaram a usar contêiner inline posicionado, abertura por clique, fechamento ao clicar fora ou pressionar Escape e atualização de `aria-expanded`.
 - Incluída citação direta do formulário de 2011–2012 junto à afirmação sobre o setor de saúde.
 - A revisão ainda registra uma pendência de navegação: as tags temáticas Tabaco e Indústria de defesa apontam para a listagem geral de investigações, pois páginas de listagem filtrada por tag ainda não existem. Não criar destinos fictícios.
+
+- Ajustado o título para “Watch Tower recebeu recursos de um trust com investimentos em tabaco e defesa”, corrigindo a construção sem artigo e mantendo a mensagem principal.
