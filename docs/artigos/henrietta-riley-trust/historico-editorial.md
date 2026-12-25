@@ -142,3 +142,5 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A conclusão e a apresentação do contraditório agora distinguem expressamente emprego, atividade comercial sob controle direto e investimento passivo administrado por terceiro.
 
 - O resumo visual passou a destacar o repasse em dinheiro de US$ 2.847.995 registrado no exercício 2008–2009, com ligação direta ao Form 990. A escolha substitui o exemplo anterior de US$ 1.771.732 em 2004–2005 por ser o maior repasse em dinheiro claramente identificado nos formulários examinados.
+
+- Os sete acionadores de informação agora relacionam explicitamente cada botão ao conteúdo explicativo por `aria-controls` e `aria-describedby`, complementando o estado `aria-expanded` atualizado por clique.
