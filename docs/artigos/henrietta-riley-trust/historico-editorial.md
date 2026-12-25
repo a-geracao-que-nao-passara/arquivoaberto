@@ -122,3 +122,13 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - O texto introdutório de “Discussões e links da comunidade” também foi movido para modal, mantendo os grupos de links no disclosure recolhível.
 - Os sete ícones de informação foram reimplementados sem `<details>`: agora usam um conjunto de elementos inline (`span`, `button` e `span`), com explicação exibida por foco ou hover. Isso evita que o parser HTML/Astro encerre parágrafos antes do ícone, problema confirmado no HAR anterior.
 - O vídeo do canal Betelita Oficial foi identificado com o título fornecido pelo usuário e recebeu uma descrição neutra, sem atribuir ao vídeo conclusões não verificadas.
+
+## 25/12/2026 — Marco 9: revisão pré-publicação e conferência de fontes
+
+- Conferido diretamente o Form 990 de 2008–2009: a Schedule I, Part II lista US$ 2.847.995 como concessão em dinheiro (*cash grant*) à Watch Tower; a Part IV informa que os recursos se destinavam ao fundo operacional geral. O mesmo valor aparece na Part III como despesa de serviço de programa. A redação pública e a análise interna foram corrigidas para refletir essa classificação explícita.
+- Corrigidos os links das publicações institucionais de 1974 e neutralidade: ambos agora apontam para páginas oficiais em português brasileiro.
+- A lista de fontes separa publicações da Torre de Vigia do canal de contato institucional.
+- Revisados os links comunitários: substituído um link Reddit não validado; explicitadas as alegações não comprovadas do tópico sobre Raytheon/Boeing; contextualizada a hipótese especulativa do tópico sobre Pfizer/J&J; acrescentada ressalva sobre formulações de propriedade no artigo JWfacts.
+- Os popovers de informação passaram a usar contêiner inline posicionado, abertura por clique, fechamento ao clicar fora ou pressionar Escape e atualização de `aria-expanded`.
+- Incluída citação direta do formulário de 2011–2012 junto à afirmação sobre o setor de saúde.
+- A revisão ainda registra uma pendência de navegação: as tags temáticas Tabaco e Indústria de defesa apontam para a listagem geral de investigações, pois páginas de listagem filtrada por tag ainda não existem. Não criar destinos fictícios.
