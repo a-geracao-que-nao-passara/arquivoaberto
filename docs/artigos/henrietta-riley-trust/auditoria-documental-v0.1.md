@@ -19,6 +19,7 @@ Os exercícios fiscais da entidade terminam em 30 de abril. Portanto, “ano fis
 | Exercício fiscal encerrado | Valor registrado | Beneficiário / descrição | Documento |
 |---|---:|---|---|
 | 30/04/2003 | US$ 1.119.585 | “SUPPORT WATCH TOWER BIBLE” | AA-HMR-001 |
+| 30/04/2005 | US$ 1.771.732 | Support of Watch Tower Bible & Tract Society | AA-HMR-018 |
 | 30/04/2009 | US$ 2.847.995 | Apoio à Watch Tower Bible & Tract Society; despesas/grants de programa | AA-HMR-002 |
 | 30/04/2010 | US$ 1.125.342 | Watch Tower Bible; suporte à sociedade | AA-HMR-003 |
 | 30/04/2012 | US$ 914.008 | Watch Tower Bible & Tract Society | AA-HMR-004 |
