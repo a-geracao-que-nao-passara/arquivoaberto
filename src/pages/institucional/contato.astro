@@ -18,7 +18,7 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
         <h2>Envie sua mensagem</h2>
         <p>Preencha os campos abaixo. O nome e o e-mail são opcionais; sem um endereço de retorno, não será possível responder diretamente à mensagem.</p>
       </div>
-      <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <form id="contact-form" class="contact-form" novalidate action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="8c050c79-eae0-4686-86d8-b64bca30135f" />
         <input type="hidden" name="subject" value="Nova mensagem — Arquivo Aberto" />
         <input type="hidden" name="from_name" value="Formulário de contato — Arquivo Aberto" />
@@ -64,12 +64,6 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
 
     <aside class="contact-aside">
       <div class="contact-aside-block">
-        <p class="eyebrow">Privacidade</p>
-        <h2>Seus dados e sua mensagem</h2>
-        <p>Os dados serão usados para analisar e responder à mensagem. O serviço de formulário pode processar informações técnicas para operar e prevenir abusos; por isso, não há garantia de anonimato ou confidencialidade absolutos.</p>
-        <a class="text-link" href={privacyUrl}>Leia a Política de Privacidade ↗</a>
-      </div>
-      <div class="contact-aside-block">
         <p class="eyebrow">Antes de enviar</p>
         <h2>Cuidados importantes</h2>
         <ul>
@@ -78,6 +72,12 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
           <li>Não envie informações que possam expor vítimas ou pessoas vulneráveis.</li>
           <li>O Arquivo Aberto não é um serviço de emergência nem um canal oficial de denúncias.</li>
         </ul>
+      </div>
+      <div class="contact-aside-block">
+        <p class="eyebrow">Privacidade</p>
+        <h2>Seus dados e sua mensagem</h2>
+        <p>Os dados serão usados para analisar e responder à mensagem. O serviço de formulário pode processar informações técnicas para operar e prevenir abusos; por isso, não há garantia de anonimato ou confidencialidade absolutos.</p>
+        <a class="text-link" href={privacyUrl}>Leia a Política de Privacidade ↗</a>
       </div>
     </aside>
   </section>
@@ -96,7 +96,7 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
       </div>
       <div>
         <h3>Direito de resposta</h3>
-        <p>Solicitações de direito de resposta ou apresentação de manifestação devem ser encaminhadas exclusivamente pelo mecanismo disponível na página do artigo relacionado. Esse canal permite identificar o conteúdo e contextualizar a solicitação. Cada manifestação será analisada conforme critérios editoriais; o envio não implica publicação automática nem concordância editorial.</p>
+        <p>Solicitações de direito de resposta devem ser feitas pelo mecanismo disponível na página do artigo relacionado. Cada pedido será analisado conforme os critérios editoriais, sem garantia de publicação.</p>
       </div>
     </div>
   </section>
@@ -107,8 +107,28 @@ const privacyUrl = `${baseUrl}institucional/privacidade/`;
     const submitButton = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
     const submitLabel = form?.querySelector<HTMLElement>("[data-submit-label]");
 
+    form?.querySelectorAll("input, select, textarea").forEach((field) => {
+      field.addEventListener("input", () => field.setCustomValidity(""));
+      field.addEventListener("change", () => field.setCustomValidity(""));
+    });
+
     form?.addEventListener("submit", async (event) => {
       event.preventDefault();
+      const fields = Array.from(form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>("input, select, textarea"));
+      for (const field of fields) {
+        field.setCustomValidity("");
+        if (field.validity.valueMissing) {
+          field.setCustomValidity(field instanceof HTMLSelectElement
+            ? "Selecione um assunto."
+            : field.type === "checkbox"
+              ? "Marque esta opção para continuar."
+              : "Preencha este campo.");
+        } else if (field.validity.typeMismatch && field.type === "email") {
+          field.setCustomValidity("Informe um endereço de e-mail válido.");
+        } else if (field.validity.tooShort) {
+          field.setCustomValidity("A mensagem deve ter pelo menos 10 caracteres.");
+        }
+      }
       if (!form.reportValidity() || !status || !submitButton || !submitLabel) return;
       status.textContent = "Enviando sua mensagem...";
       status.dataset.state = "sending";
