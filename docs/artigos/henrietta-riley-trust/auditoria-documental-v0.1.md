@@ -37,6 +37,7 @@ Os exercícios fiscais da entidade terminam em 30 de abril. Portanto, “ano fis
 - O valor de US$ 1.119.585 está confirmado para o exercício de 01/05/2002 a 30/04/2003.
 - O valor de US$ 2.847.995 em 2008–2009 é declarado como assistência/grants de programa em favor da Watch Tower; a descrição da atividade e a demonstração de programa devem ser lidas em conjunto.
 - O formulário de 2013–2014 registra US$ 811.982 de apoio; o Schedule O informa que o trust estava sob probate administration.
+- O Form 990 de 2004–2005, localizado em cópia pública hospedada no Scribd, registra US$ 1.771.732 de suporte à Watch Tower, US$ 1.890.754 em aluguéis brutos identificados como royalties de óleo e gás, US$ 1.511.412 de renda líquida de aluguéis e receita total de US$ 1.613.009. A hospedagem é de terceiro; o formulário em si é o documento fiscal primário.
 
 ## 3. Administração e natureza da estrutura
 
@@ -123,7 +124,15 @@ Isso não demonstra investimento em hemoderivados. Para sustentar essa alegaçã
 6. Tratar os anexos de extratos Comerica como registros primários reproduzidos em declarações fiscais, distinguindo-os de compilações e reportagens.
 7. Não inferir participação em hemoderivados a partir de ações de empresas do setor médico.
 
-## 8. Próximas verificações necessárias
+## 8. Exercícios intermediários: resultado da busca pública
+
+Foi localizado o Form 990 referente a 01/05/2004–30/04/2005. Ele está disponível em cópia hospedada pelo Scribd, com identificação do trust, EIN e período fiscal visíveis. O formulário informa US$ 1.771.732 em suporte à Watch Tower e receitas relevantes de royalties de óleo e gás. Os anexos de carteira ainda precisam ser transcritos página a página.
+
+Para os exercícios encerrados em abril de 2006 e abril de 2007, foram encontrados links históricos e referências secundárias a cópias que circularam no antigo portal do Foundation Center/NCCS. Os links antigos não foram recuperados em forma acessível nesta rodada. As referências secundárias apontam L-3 Communications, General Electric, United Technologies e Armor Holdings, mas esses nomes permanecem como pistas, não como constatações confirmadas por formulário primário conferido.
+
+Uma compilação secundária também relata compra de Raytheon em novembro de 2007 e de Reynolds American em março de 2008, com venda desta última até junho de 2008. Sem os anexos originais, não é possível fixar a quantidade, o valor, a conta abrangida ou a data exata de saída. Não inserir esses dados na narrativa factual até nova conferência.
+
+## 9. Próximas verificações necessárias
 
 - Recuperar as declarações e anexos dos exercícios de 2003–2004 a 2007–2008.
 - Obter o exercício encerrado em 30/04/2002 para verificar a posição de Philip Morris na data de encerramento.
