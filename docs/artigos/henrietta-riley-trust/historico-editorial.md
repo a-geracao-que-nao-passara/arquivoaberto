@@ -56,3 +56,16 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A página não afirma que a Watch Tower controlava os investimentos nem que houve pedido formal de posicionamento; registra expressamente que o contato ainda não foi enviado.
 - A publicação foi criada na branch `content/investigacao-henrietta-riley-trust`; não houve alteração direta na branch de produção.
 - Próxima verificação: executar `npm run check` e `npm run build` no ambiente do projeto, revisar visualmente os breakpoints e validar os links e a navegação antes de integrar à produção.
+
+
+## 25/12/2026 — Marco 4: revisão de clareza e hierarquia editorial
+
+- Encurtado o título e reescrita a descrição para explicitar desde a chamada que a Watch Tower recebeu recursos de um trust cuja carteira incluía ações de empresas de tabaco e do setor de defesa.
+- Reestruturada a síntese inicial em linguagem acessível, destacando separadamente o recebimento de recursos, os investimentos em tabaco e defesa e a ausência de comprovação de investimento em sangue/hemoderivados.
+- Explicitado que os documentos não demonstram que as transferências vieram diretamente da venda ou do rendimento dessas ações específicas, nem que a Watch Tower controlava a carteira.
+- Substituída a expressão técnica “posições de carteira” por formulações como “ações que o trust mantinha” e explicado o termo *supported organization*.
+- Adicionadas classificações públicas de relevância temática (Específica) e relevância pública (Relevante), com justificativas; prioridade editorial permanece interna.
+- Destacados visualmente o tipo editorial Investigação, o resumo inicial e a conclusão em linguagem simples.
+- Agrupadas as fontes por natureza: registros fiscais e financeiros, publicações institucionais e referência ainda não validada.
+- Removida a identificação genérica da equipe editorial nos metadados.
+- Os chips de área e tipo editorial apontam para as listagens existentes. O índice de tags individuais ainda não está implementado e não foi simulado com links inexistentes.
