@@ -1,0 +1,131 @@
+# Auditoria documental — Henrietta M. Riley Trust
+
+**Versão:** 0.1 — auditoria em andamento  
+**Data:** 25/12/2026  
+**EIN:** 38-6043103
+
+## 1. Resultado executivo
+
+A auditoria encontrou declarações fiscais e anexos financeiros primários que confirmam uma relação financeira recorrente entre a Henrietta M. Riley Trust e a Watch Tower Bible and Tract Society. Os documentos descrevem a finalidade do trust como apoio à Watch Tower e registram distribuições em diferentes exercícios.
+
+Também foram localizados anexos de carteira da Comerica com posições em empresas ligadas à indústria de defesa e, em 2009–2010, em Philip Morris International.
+
+Esses registros não demonstram que a Watch Tower fosse proprietária legal dos ativos, que escolhesse as ações ou que controlasse o administrador fiduciário. O instrumento constitutivo do trust e a documentação judicial ainda não foram obtidos.
+
+## 2. Distribuições identificadas
+
+Os exercícios fiscais da entidade terminam em 30 de abril. Portanto, “ano fiscal 2015”, por exemplo, corresponde ao período de 01/05/2015 a 30/04/2016.
+
+| Exercício fiscal encerrado | Valor registrado | Beneficiário / descrição | Documento |
+|---|---:|---|---|
+| 30/04/2003 | US$ 1.119.585 | “SUPPORT WATCH TOWER BIBLE” | AA-HMR-001 |
+| 30/04/2009 | US$ 2.847.995 | Apoio à Watch Tower Bible & Tract Society; despesas/grants de programa | AA-HMR-002 |
+| 30/04/2010 | US$ 1.125.342 | Watch Tower Bible; suporte à sociedade | AA-HMR-003 |
+| 30/04/2012 | US$ 914.008 | Watch Tower Bible & Tract Society | AA-HMR-004 |
+| 30/04/2013 | US$ 719.478 | Watch Tower Bible and Tract | AA-HMR-005 |
+| 30/04/2014 | US$ 811.982 | Apoio à Watch Tower Bible and Tract Society | AA-HMR-006 |
+| 30/04/2015 | US$ 696.897 | Watch Tower Bible & Tract Society; “GENERAL SUPPORT” | AA-HMR-007 |
+| 30/04/2016 | US$ 566.096 | Watch Tower Bible & Tract Society; “GENERAL SUPPORT” | AA-HMR-008 |
+
+**Cuidado de interpretação:** valores de exercícios diferentes não devem ser somados como se fossem uma única doação contemporânea. São fluxos registrados em anos fiscais distintos. A série acima ainda não é uma série anual completa; há exercícios intermediários sem formulários conferidos.
+
+### Correções e qualificações
+
+- O valor de US$ 696.897 está confirmado no Form 990-PF do exercício 2014–2015, não deve ser descrito genericamente como “exercício de 2014” sem informar o intervalo exato.
+- O valor de US$ 566.096 está confirmado no Form 990-PF do exercício 2015–2016.
+- O valor de US$ 1.119.585 está confirmado para o exercício de 01/05/2002 a 30/04/2003.
+- O valor de US$ 2.847.995 em 2008–2009 é declarado como assistência/grants de programa em favor da Watch Tower; a descrição da atividade e a demonstração de programa devem ser lidas em conjunto.
+- O formulário de 2013–2014 registra US$ 811.982 de apoio; o Schedule O informa que o trust estava sob probate administration.
+
+## 3. Administração e natureza da estrutura
+
+### Fatos documentados
+
+1. O EIN 38-6043103 identifica a entidade em diversos formulários.
+2. Os formulários de 2008–2009 e 2009–2010 identificam expressamente a Comerica Bank como trustee.
+3. O Form 990-PF de 2014–2015 lista a Comerica Bank & Trust como responsável pelos livros e a Comerica Bank Trust N.A. como trustee.
+4. O Schedule O de 2013–2014 informa que o trust estava sob probate administration e que um relatório anual era submetido ao probate court para aprovação.
+5. O mesmo Schedule O informa que a declaração fiscal era enviada ao trustee antes do protocolo para revisão e aprovação.
+6. O Schedule O informa que declarações fiscais e documentos do trust eram disponibilizados ao público mediante solicitação por telefone ou correio.
+
+### O que ainda não está provado
+
+- Quem era o instituidor original do trust e quais eram os termos exatos do instrumento.
+- Quem possui título jurídico sobre os ativos em cada período.
+- Se a Watch Tower é beneficiária legal sob a definição do instrumento, beneficiária de distribuições discricionárias ou organização apoiada por uma entidade beneficente.
+- Se a Watch Tower tinha algum direito de indicar, orientar ou substituir o trustee.
+- Quem tinha poder de escolher os ativos da carteira e quais eram as restrições do mandato de investimento.
+
+Por isso, o texto deve preferir “organização destinatária das distribuições”, “organização apoiada” ou “beneficiária das distribuições documentadas”. O termo jurídico “beneficiária do trust” só deve ser usado após a leitura do instrumento constitutivo.
+
+## 4. Evidência documental sobre o tabaco
+
+A minuta v0.1 tratava a participação em Philip Morris como não confirmada. Essa formulação precisa ser atualizada.
+
+- No Form 990 do exercício 2002–2003, o anexo de movimentações da carteira registra uma operação de venda de ações de **Philip Morris Companies Inc.** em 27/06/2002. O documento prova a existência de uma operação envolvendo o título durante o exercício, mas não permite, por si só, afirmar que a ação constava da carteira em 30/04/2002.
+- No Form 990 do exercício 2009–2010, o demonstrativo de carteira da Comerica lista **Philip Morris International Inc.**, ticker PM, 445 unidades/ações reportadas e valor de mercado de US$ 21.840,60 em 30/04/2010.
+
+A segunda evidência é direta quanto à posição no encerramento do exercício. A primeira é uma movimentação de venda, não uma posição de fim de ano. São empresas juridicamente distintas em períodos diferentes e não devem ser fundidas sob um único nome.
+
+## 5. Evidência documental sobre empresas do setor de defesa
+
+### Exercício 2008–2009
+
+O extrato Comerica anexado ao Form 990 lista:
+
+- L-3 Communications Holdings Inc.: valor de mercado de US$ 28.556,25;
+- Raytheon Company: valor de mercado de US$ 15.830,50.
+
+### Exercício 2014–2015
+
+O Form 990-PF lista, entre outras ações:
+
+| Empresa | Valor de mercado no fim do exercício |
+|---|---:|
+| Boeing Co. | US$ 7.167 |
+| General Dynamics | US$ 4.120 |
+| Lockheed Martin | US$ 5.598 |
+| Northrop Grumman | US$ 4.621 |
+| United Technologies | US$ 10.238 |
+| **Total dessas cinco posições** | **US$ 31.744** |
+
+### Exercício 2015–2016
+
+O Form 990-PF lista:
+
+| Empresa | Valor de mercado no fim do exercício |
+|---|---:|
+| Boeing Co. | US$ 7.999 |
+| General Dynamics | US$ 6.971 |
+| Lockheed Martin | US$ 16.405 |
+| Northrop Grumman | US$ 5.223 |
+| Raytheon Company | US$ 4.170 |
+| **Total dessas cinco posições** | **US$ 40.768** |
+
+**Correção importante da pesquisa inicial:** a carteira do exercício 2015–2016 contém, sim, Raytheon Company. A soma anterior de US$ 36.598 correspondia apenas às quatro posições Boeing, General Dynamics, Lockheed Martin e Northrop Grumman; ela excluía Raytheon, cujo valor de mercado era US$ 4.170. O total das cinco posições identificadas é US$ 40.768.
+
+Os valores acima são valores de mercado informados no encerramento do exercício, não o custo original das ações, o valor total investido no setor ao longo do ano ou o valor recebido pela Watch Tower.
+
+## 6. Sangue, hemoderivados e empresas médicas
+
+Os documentos de 2009–2010 e 2015–2016 listam ações de empresas de saúde, farmacêuticas, laboratórios e distribuição médica. Entre os exemplos estão Gilead Sciences, Johnson & Johnson, Laboratory Corporation of America, McKesson, Merck, Regeneron, Thermo Fisher e Universal Health Services.
+
+Isso não demonstra investimento em hemoderivados. Para sustentar essa alegação seria necessário identificar uma empresa, o produto específico derivado de sangue, a atividade econômica relevante e a posição efetivamente mantida no período. Até agora, essa cadeia de prova não foi estabelecida.
+
+## 7. O que deve ser retirado ou corrigido na próxima versão da minuta
+
+1. Substituir a frase de que Philip Morris ainda não tem confirmação documental: existe registro de operação envolvendo Philip Morris Companies Inc. em 2002–2003 e posição em Philip Morris International em 2009–2010.
+2. Corrigir a carteira 2015–2016: Raytheon está presente; o total das cinco empresas identificadas é US$ 40.768, não US$ 36.598.
+3. Informar os intervalos fiscais completos para os valores de distribuição.
+4. Não afirmar que a Watch Tower é proprietária do trust ou dos ativos.
+5. Não usar “beneficiária legal” sem o instrumento constitutivo.
+6. Tratar os anexos de extratos Comerica como registros primários reproduzidos em declarações fiscais, distinguindo-os de compilações e reportagens.
+7. Não inferir participação em hemoderivados a partir de ações de empresas do setor médico.
+
+## 8. Próximas verificações necessárias
+
+- Recuperar as declarações e anexos dos exercícios de 2003–2004 a 2007–2008.
+- Obter o exercício encerrado em 30/04/2002 para verificar a posição de Philip Morris na data de encerramento.
+- Solicitar à Comerica cópia do instrumento constitutivo, documentos de probate e relatórios anuais do tribunal.
+- Recuperar todos os anexos de carteira, não apenas os nomes de empresas já citados por terceiros.
+- Conferir se a entidade continua ativa e como mudou sua forma de declaração após 2015–2016.
