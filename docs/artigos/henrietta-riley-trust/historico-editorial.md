@@ -46,3 +46,13 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Corrigido o subtotal de posições identificadas em empresas de defesa no exercício 2015–2016 para US$ 40.768, incluindo Raytheon.
 - O inventário recebeu as referências AA-HMR-019 a AA-HMR-021, classificadas como extrato reproduzido por terceiro e pistas secundárias. URLs específicas não verificadas não foram transformadas em links.
 - Nenhuma página Astro foi criada ou alterada nesta etapa. A minuta v0.1 e os documentos históricos foram preservados.
+
+
+## 25/12/2026 — Marco 3: primeira página editorial
+
+- Criada a página Astro `src/pages/investigacoes/henrietta-m-riley-trust.astro`, com estrutura de investigação documental, resumo dos achados, pergunta e método, contexto fiduciário, distribuições, posições de carteira, limitações, contraditório, conclusão e referências.
+- Adicionada a investigação ao índice público `src/pages/investigacoes/index.astro`.
+- A redação preserva as distinções entre apoio financeiro e propriedade dos ativos, entre posições de carteira e movimentações, e entre evidências confirmadas e pistas não validadas.
+- A página não afirma que a Watch Tower controlava os investimentos nem que houve pedido formal de posicionamento; registra expressamente que o contato ainda não foi enviado.
+- A publicação foi criada na branch `content/investigacao-henrietta-riley-trust`; não houve alteração direta na branch de produção.
+- Próxima verificação: executar `npm run check` e `npm run build` no ambiente do projeto, revisar visualmente os breakpoints e validar os links e a navegação antes de integrar à produção.
