@@ -70,6 +70,7 @@ const sources = [
           <a href="#conclusao">Conclusão detalhada</a>
           <a href="#conclusao-rapida">Conclusão em resumo</a>
           <a href="#fontes">Fontes e documentos</a>
+          <a href="#comunidade">Discussões e links da comunidade</a>
         </nav>
       </aside>
 
@@ -261,6 +262,51 @@ const sources = [
           </details>
         </section>
 
+        <section id="comunidade" class="community-section">
+          <details class="sources-disclosure community-disclosure">
+            <summary><span>Discussões e links da comunidade</span><span class="disclosure-hint">Abrir links +</span></summary>
+            <p>Esta seleção reúne discussões públicas, vídeos e leituras independentes sobre o Henrietta M. Riley Trust e os investimentos associados à Watch Tower. São materiais de terceiros, com diferentes perspectivas e níveis de qualidade. Eles ajudam a conhecer o debate, mas não substituem os documentos fiscais e não devem ser tratados, por si só, como comprovação dos fatos apresentados nesta investigação.</p>
+
+            <div class="source-group">
+              <h3>Discussões no Reddit</h3>
+              <ol class="community-list">
+                <li>
+                  <a href="https://www.reddit.com/r/JehovahsWitnesses/comments/1r9txpf/" target="_blank" rel="noopener noreferrer">Uma discussão sobre o trust e a origem dos recursos ↗</a>
+                  <p>Participantes discutem se é adequado uma organização religiosa receber recursos de um trust cuja carteira inclui empresas de tabaco e defesa. O tópico também levanta dúvidas sobre a diferença entre beneficiário e administrador dos investimentos. Discussão em inglês.</p>
+                </li>
+                <li>
+                  <a href="https://www.reddit.com/r/exjw/comments/1g0ozks/watchtower_owns_stock_in_raytheon_and_boeing/" target="_blank" rel="noopener noreferrer">Debate sobre ações de empresas de defesa e o papel do trust ↗</a>
+                  <p>Discussão com questionamentos sobre a relação entre a Watch Tower e as ações registradas, incluindo comentários que apresentam ressalvas sobre os poderes do beneficiário e a administração do trust. Discussão em inglês; opiniões dos participantes não equivalem a parecer jurídico.</p>
+                </li>
+                <li>
+                  <a href="https://www.reddit.com/r/exjw/comments/1f05fzq/" target="_blank" rel="noopener noreferrer">Discussão sobre o Henrietta M. Riley Trust ↗</a>
+                  <p>Debate comunitário sobre a estrutura do trust, sua finalidade e os registros financeiros. Discussão em inglês; afirmações dos participantes devem ser conferidas nos documentos originais.</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="source-group">
+              <h3>Vídeos</h3>
+              <ol class="community-list">
+                <li>
+                  <a href="https://www.youtube.com/watch?v=yf9Pbmo3ESs" target="_blank" rel="noopener noreferrer">Watchtower's SLUSH FUND Exposed — The Henrietta M. Riley Trust Fund ↗</a>
+                  <p>Vídeo do canal PIMO Anonymous, publicado em 2023, que apresenta uma leitura crítica do trust e de investimentos atribuídos a ele. O título e a abordagem são opinativos; confira os documentos fiscais antes de aceitar suas conclusões. Conteúdo em inglês.</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="source-group">
+              <h3>Artigos e leituras independentes</h3>
+              <ol class="community-list">
+                <li>
+                  <a href="https://jwfacts.com/watchtower/donations-money-solicitation.php" target="_blank" rel="noopener noreferrer">Donations and Watchtower Finances — JWfacts ↗</a>
+                  <p>Artigo mais amplo sobre doações, patrimônio e investimentos da organização. Inclui referências a estruturas de investimento e ao Henrietta M. Riley Trust, mas não substitui a análise específica dos formulários feita nesta página. Conteúdo em inglês.</p>
+                </li>
+              </ol>
+            </div>
+          </details>
+        </section>
+
         <section class="update-note" aria-label="Histórico de atualização">
           <p class="eyebrow">Transparência editorial</p>
           <h2>Sobre esta investigação</h2>
@@ -293,8 +339,16 @@ const sources = [
     .term-tip summary::-webkit-details-marker { display: none; }
     .tip-content { position: absolute; z-index: 30; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: min(290px, 80vw); padding: 13px 15px; border: 1px solid var(--border); border-radius: 9px; background: var(--bg); box-shadow: 0 12px 30px #0003; white-space: normal; font: 13px/1.5 var(--font-interface); }
     .inline-tip { display: inline-block; position: relative; margin-left: 3px; vertical-align: baseline; font: 13px/1.4 var(--font-interface); }
-    .term-with-tip { display: inline; white-space: normal; }
+    .term-with-tip { display: inline; white-space: nowrap; }
     .term-with-tip > .inline-tip, .term-with-tip > .term-tip { display: inline-block; white-space: nowrap; vertical-align: baseline; }
+    .term-with-tip > .inline-tip summary, .term-with-tip > .term-tip summary { display: inline-flex; align-items: center; vertical-align: baseline; }
+    .term-with-tip > .inline-tip .info-icon, .term-with-tip > .term-tip .info-icon { vertical-align: baseline; }
+    .community-section { margin-top: 0; }
+    .community-disclosure .source-group { margin: 22px 0; }
+    .community-list { display: grid; gap: 16px; margin: 0; padding-left: 22px; }
+    .community-list li { padding-left: 4px; }
+    .community-list a { font: 600 15px/1.45 var(--font-interface); }
+    .community-list p { margin: 5px 0 0; color: var(--muted); font: 13px/1.55 var(--font-interface); }
     .inline-tip summary { display: inline-flex; align-items: center; justify-content: center; cursor: pointer; list-style: none; color: var(--accent-ink); font-size: 0; line-height: 1; vertical-align: baseline; }
     .inline-tip summary::-webkit-details-marker { display: none; }
     .inline-tip .info-icon { display: inline-grid; flex: 0 0 17px; }
