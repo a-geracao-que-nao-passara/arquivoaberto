@@ -109,3 +109,9 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - A seção reúne três discussões do Reddit, um vídeo do YouTube e um artigo independente de contexto geral. Os materiais são identificados como conteúdo de terceiros, com indicação de idioma e ressalvas sobre opiniões e alegações não verificadas.
 - A seção foi adicionada também ao sumário lateral. Sua finalidade é dar acesso ao debate público sem confundir discussões comunitárias com fontes documentais da investigação.
 - Corrigido o estilo de `.term-with-tip`: uma regra posterior estava sobrescrevendo o `white-space: nowrap`, permitindo que o navegador quebrasse a linha entre o termo e seu ícone de informação. A regra final agora mantém termo e ícone no mesmo conjunto inline; os popups continuam com texto normal e quebrável.
+
+## 25/12/2026 — Marco 9: correção estrutural dos tooltips e novo vídeo comunitário
+
+- Adicionado à seção de links comunitários o vídeo indicado pelo usuário: https://www.youtube.com/watch?v=kKozgVKCosA. Como os metadados do vídeo não puderam ser recuperados, o item foi identificado de forma neutra, sem atribuir título, autoria ou conteúdo não verificados.
+- Analisado o HAR fornecido. A inspeção do HTML efetivamente entregue pelo Astro mostrou que os elementos `<details class="inline-tip">` eram irmãos do parágrafo, não filhos dele: cada tooltip continha um `<p>` aninhado dentro do parágrafo externo. Essa estrutura HTML inválida fazia o navegador encerrar o parágrafo antes do ícone, movendo-o para a linha seguinte. Portanto, o problema não era apenas de `white-space` ou alinhamento CSS.
+- Corrigida a estrutura dos três tooltips: o conteúdo explicativo interno passou de `<p>` para `<span class="tip-text">`, preservando o elemento de bloco visual via CSS e eliminando o parágrafo aninhado inválido. O `<details>` permanece inline ao lado do termo.
