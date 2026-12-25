@@ -36,3 +36,13 @@ O artigo pode evoluir com base exclusivamente em fontes públicas disponíveis. 
 - Confirmar posições intermediárias citadas apenas por fontes secundárias.
 - Manter separadas as posições de carteira no encerramento e as operações de compra/venda durante o exercício.
 - Preparar, em etapa posterior e sem bloquear a redação, pedido documental à Comerica e pedido de posicionamento à Watch Tower.
+
+
+## 25/12/2026 — Marco 2: consolidação analítica v0.2
+
+- Criado `analise-consolidada-v0.2.md`, reunindo a relação formal de apoio, as distribuições identificadas, a reconstrução parcial das carteiras, as evidências sobre tabaco e defesa, as lacunas sobre hemoderivados, o contraditório e as limitações.
+- Mantida a distinção entre posições no encerramento do exercício e movimentações de compra/venda durante o período.
+- Incorporado o exercício 2004–2005, com ressalva sobre a cópia hospedada no Scribd e a extração parcialmente corrompida do anexo de vendas.
+- Corrigido o subtotal de posições identificadas em empresas de defesa no exercício 2015–2016 para US$ 40.768, incluindo Raytheon.
+- O inventário recebeu as referências AA-HMR-019 a AA-HMR-021, classificadas como extrato reproduzido por terceiro e pistas secundárias. URLs específicas não verificadas não foram transformadas em links.
+- Nenhuma página Astro foi criada ou alterada nesta etapa. A minuta v0.1 e os documentos históricos foram preservados.
