@@ -33,9 +33,9 @@ const query = Astro.url.searchParams.get("q") ?? "";
   .search-tools select:disabled { opacity: .55; }
   .search-count { margin-left: auto; color: var(--muted); }
   .search-results { display: grid; gap: 0; max-width: 900px; margin: 18px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
-  .search-result { padding: 22px 0; border-bottom: 1px solid var(--border); }
-  .search-result-title { color: var(--accent-ink); font: 700 19px/1.35 var(--font-interface); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; }
-  .search-result-title:hover { text-decoration-color: currentColor; }
-  .search-result-excerpt { margin: 9px 0 0; color: var(--muted); font: 15px/1.65 var(--font-interface); }
+  .search-results :global(.search-result) { padding: 22px 0; border-bottom: 1px solid var(--border); }
+  .search-results :global(.search-result-title) { display: inline-block; color: var(--text); font: 700 19px/1.4 var(--font-interface); letter-spacing: -0.02em; text-decoration: none; }
+  .search-results :global(.search-result-title:hover) { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 4px; }
+  .search-results :global(.search-result-excerpt) { margin: 9px 0 0; color: var(--muted); font: 14px/1.65 var(--font-interface); }
   @media (max-width: 600px) { .search-count { width: 100%; margin-left: 0; } }
 </style>
