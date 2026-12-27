@@ -1,6 +1,7 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import BackToTop from "../components/BackToTop.astro";
 import "../styles/global.css";
 
 interface Props {
@@ -42,6 +43,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
       <slot />
     </main>
     <Footer />
+    <BackToTop />
     <script is:inline define:vars={{ basePath }}>
       // GitHub Pages project sites live below /<repository>/.
       // Prefix root-relative URLs only when Astro has not already applied BASE_URL.
