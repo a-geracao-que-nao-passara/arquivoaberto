@@ -1,0 +1,242 @@
+---
+interface Props {
+  pageTitle: string;
+  pagePath: string;
+}
+
+const { pageTitle, pagePath } = Astro.props;
+const baseUrl = import.meta.env.BASE_URL;
+const privacyUrl = `${baseUrl}institucional/privacidade/`;
+---
+
+<section class="article-feedback" aria-label="Participação e manifestação sobre esta investigação">
+  <p class="eyebrow">Participação e transparência</p>
+  <h3>Encontrou um erro, tem informações ou deseja se manifestar?</h3>
+  <p>O Arquivo Aberto recebe correções, contestações fundamentadas, contribuições documentais e solicitações de direito de resposta. Escolha o tipo de manifestação para acessar o formulário correspondente.</p>
+  <div class="feedback-actions">
+    <button class="button feedback-open" type="button" data-feedback-open>Enviar manifestação</button>
+  </div>
+</section>
+
+<dialog class="feedback-dialog" aria-labelledby="feedback-title">
+  <div class="feedback-dialog-inner">
+    <div class="feedback-dialog-header">
+      <div>
+        <p class="eyebrow">Arquivo Aberto · Participação</p>
+        <h2 id="feedback-title">Sobre esta investigação</h2>
+      </div>
+      <button class="feedback-close" type="button" data-feedback-close aria-label="Fechar formulário">×</button>
+    </div>
+
+    <p class="feedback-context">Página relacionada: <strong>{pageTitle}</strong></p>
+    <p class="feedback-intro">Selecione o motivo do contato. A manifestação será encaminhada ao fluxo editorial correspondente; o envio não implica publicação automática nem concordância com seu conteúdo.</p>
+
+    <form class="feedback-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="166955d7-2999-4071-b426-14da2ffda8e7" data-feedback-key />
+      <input type="hidden" name="subject" value="Nova manifestação — Arquivo Aberto" />
+      <input type="hidden" name="from_name" value="Formulário de participação — Arquivo Aberto" />
+      <input type="hidden" name="page_title" value={pageTitle} />
+      <input type="hidden" name="page_url" value={pagePath} />
+      <input type="hidden" name="form_origin" value="Feedback contextual de artigo" />
+      <input type="checkbox" name="botcheck" class="feedback-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <div class="feedback-field">
+        <label for="feedback-type">Tipo de manifestação <span class="required">obrigatório</span></label>
+        <select id="feedback-type" name="tipo_solicitacao" required>
+          <option value="Correção">Correção de informação</option>
+          <option value="Contestação">Contestação de afirmação ou interpretação</option>
+          <option value="Contribuição documental">Contribuição documental ou informativa</option>
+          <option value="Direito de resposta">Direito de resposta</option>
+        </select>
+      </div>
+
+      <div class="feedback-field">
+        <label for="feedback-name">Nome <span data-contact-required>(opcional)</span></label>
+        <input id="feedback-name" name="name" type="text" autocomplete="name" maxlength="120" />
+      </div>
+      <div class="feedback-field">
+        <label for="feedback-organization">Organização ou instituição <span>(opcional)</span></label>
+        <input id="feedback-organization" name="organization" type="text" maxlength="180" />
+      </div>
+      <div class="feedback-field" data-role-field hidden>
+        <label for="feedback-role">Cargo ou vínculo com a pessoa/instituição mencionada</label>
+        <input id="feedback-role" name="role_or_relationship" type="text" maxlength="180" />
+      </div>
+      <div class="feedback-field">
+        <label for="feedback-email">E-mail <span data-contact-required>(opcional)</span></label>
+        <input id="feedback-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" />
+        <small data-email-help>Informe um endereço caso deseje receber retorno. O e-mail não será publicado.</small>
+      </div>
+      <div class="feedback-field" data-reference-field>
+        <label for="feedback-reference">Trecho, seção ou afirmação relacionada <span>(opcional)</span></label>
+        <input id="feedback-reference" name="trecho_relacionado" type="text" maxlength="500" placeholder="Identifique o trecho ou a seção, se possível." />
+      </div>
+      <div class="feedback-field">
+        <label for="feedback-message" data-message-label>Descreva sua manifestação <span class="required">obrigatório</span></label>
+        <textarea id="feedback-message" name="message" rows="7" minlength="10" maxlength="12000" required placeholder="Explique com clareza o que deseja comunicar..."></textarea>
+        <small data-message-help>Se possível, indique os fatos, o contexto e os motivos da sua manifestação.</small>
+      </div>
+      <div class="feedback-field" data-source-field>
+        <label for="feedback-source">Link de fonte, documento ou material de apoio <span>(opcional)</span></label>
+        <input id="feedback-source" name="source_url" type="url" inputmode="url" maxlength="2000" placeholder="https://..." />
+        <small>Para compartilhar documentos, informe um link acessível. Não envie material sigiloso ou dados pessoais desnecessários.</small>
+      </div>
+
+      <div class="feedback-consent">
+        <input id="feedback-consent" name="consentimento" type="checkbox" value="Concordo com o tratamento dos dados para análise e atendimento desta manifestação." required />
+        <label for="feedback-consent">Concordo que os dados fornecidos sejam tratados para análise e atendimento desta manifestação. Consulte a <a href={privacyUrl} target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.</label>
+      </div>
+
+      <p class="feedback-warning">Não envie senhas, documentos de identificação, dados sensíveis de terceiros ou informações que possam expor vítimas. Este canal não é anônimo nem confidencial em termos absolutos e não é um serviço de emergência ou canal oficial de denúncias.</p>
+      <button class="button button-primary feedback-submit" type="submit"><span data-feedback-submit-label>Enviar manifestação</span><span aria-hidden="true">↗</span></button>
+      <p class="feedback-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</dialog>
+
+<script>
+  const feedbackDialog = document.querySelector<HTMLDialogElement>(".feedback-dialog");
+  const feedbackForm = feedbackDialog?.querySelector<HTMLFormElement>(".feedback-form");
+  const feedbackType = feedbackForm?.querySelector<HTMLSelectElement>("#feedback-type");
+  const feedbackKey = feedbackForm?.querySelector<HTMLInputElement>("[data-feedback-key]");
+  const feedbackName = feedbackForm?.querySelector<HTMLInputElement>("#feedback-name");
+  const feedbackEmail = feedbackForm?.querySelector<HTMLInputElement>("#feedback-email");
+  const feedbackMessage = feedbackForm?.querySelector<HTMLTextAreaElement>("#feedback-message");
+  const feedbackStatus = feedbackForm?.querySelector<HTMLElement>(".feedback-status");
+  const feedbackSubmit = feedbackForm?.querySelector<HTMLButtonElement>('button[type="submit"]');
+  const feedbackSubmitLabel = feedbackForm?.querySelector<HTMLElement>("[data-feedback-submit-label]");
+
+  document.querySelector<HTMLButtonElement>("[data-feedback-open]")?.addEventListener("click", () => feedbackDialog?.showModal());
+  feedbackDialog?.querySelector<HTMLButtonElement>("[data-feedback-close]")?.addEventListener("click", () => feedbackDialog.close());
+  feedbackDialog?.addEventListener("click", (event) => {
+    if (event.target === feedbackDialog) feedbackDialog.close();
+  });
+
+  function updateFeedbackFields() {
+    if (!feedbackForm || !feedbackType || !feedbackKey || !feedbackName || !feedbackEmail || !feedbackMessage) return;
+    const isReply = feedbackType.value === "Direito de resposta";
+    const labels = feedbackForm.querySelectorAll<HTMLElement>("[data-contact-required]");
+    labels.forEach((label) => label.textContent = isReply ? "obrigatório" : "opcional");
+    feedbackName.required = isReply;
+    feedbackEmail.required = isReply;
+    feedbackKey.value = isReply
+      ? "ce08662c-3f74-424f-a23e-2d02a4381c19"
+      : "166955d7-2999-4071-b426-14da2ffda8e7";
+    feedbackForm.querySelector<HTMLElement>("[data-role-field]")?.toggleAttribute("hidden", !isReply);
+    feedbackForm.querySelector<HTMLElement>("[data-reference-field]")?.toggleAttribute("hidden", isReply);
+    feedbackForm.querySelector<HTMLElement>("[data-source-field]")?.toggleAttribute("hidden", isReply);
+    const messageLabel = feedbackForm.querySelector<HTMLElement>("[data-message-label]");
+    const messageHelp = feedbackForm.querySelector<HTMLElement>("[data-message-help]");
+    if (isReply) {
+      if (messageLabel) messageLabel.innerHTML = 'Texto da resposta ou manifestação <span class="required">obrigatório</span>';
+      feedbackMessage.placeholder = "Apresente a resposta ou manifestação que deseja submeter à análise editorial...";
+      if (messageHelp) messageHelp.textContent = "Identifique claramente o conteúdo questionado e apresente a manifestação que deseja ver considerada.";
+    } else {
+      if (messageLabel) messageLabel.innerHTML = 'Descreva sua manifestação <span class="required">obrigatório</span>';
+      feedbackMessage.placeholder = "Explique com clareza o que deseja comunicar...";
+      if (messageHelp) messageHelp.textContent = "Se possível, indique os fatos, o contexto e os motivos da sua manifestação.";
+    }
+  }
+
+  feedbackType?.addEventListener("change", updateFeedbackFields);
+  updateFeedbackFields();
+
+  feedbackForm?.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>("input, textarea, select").forEach((field) => {
+    field.addEventListener("input", () => field.setCustomValidity(""));
+    field.addEventListener("change", () => field.setCustomValidity(""));
+  });
+
+  feedbackForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!feedbackForm || !feedbackStatus || !feedbackSubmit || !feedbackSubmitLabel) return;
+    const fields = Array.from(feedbackForm.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>("input, textarea, select"));
+    for (const field of fields) {
+      field.setCustomValidity("");
+      if (field.validity.valueMissing) {
+        field.setCustomValidity(field instanceof HTMLSelectElement
+          ? "Selecione o tipo de manifestação."
+          : field.type === "checkbox"
+            ? "Marque esta opção para continuar."
+            : "Preencha este campo.");
+      } else if (field.validity.typeMismatch && field.type === "email") {
+        field.setCustomValidity("Informe um endereço de e-mail válido.");
+      } else if (field.validity.typeMismatch && field.type === "url") {
+        field.setCustomValidity("Informe um link válido, começando por https://.");
+      } else if (field.validity.tooShort) {
+        field.setCustomValidity("A mensagem deve ter pelo menos 10 caracteres.");
+      }
+    }
+    if (!feedbackForm.reportValidity()) return;
+    feedbackStatus.textContent = "Enviando sua manifestação...";
+    feedbackStatus.dataset.state = "sending";
+    feedbackSubmit.disabled = true;
+    feedbackSubmitLabel.textContent = "Enviando...";
+    try {
+      const response = await fetch(feedbackForm.action, {
+        method: "POST",
+        body: new FormData(feedbackForm),
+        headers: { Accept: "application/json" },
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error(result.message || "Não foi possível enviar a manifestação.");
+      feedbackForm.reset();
+      updateFeedbackFields();
+      feedbackStatus.textContent = "Manifestação enviada. Obrigado por contribuir com a qualidade e a transparência do Arquivo Aberto.";
+      feedbackStatus.dataset.state = "success";
+    } catch (error) {
+      feedbackStatus.textContent = error instanceof Error
+        ? `${error.message} Tente novamente mais tarde.`
+        : "Não foi possível enviar a manifestação. Tente novamente mais tarde.";
+      feedbackStatus.dataset.state = "error";
+    } finally {
+      feedbackSubmit.disabled = false;
+      feedbackSubmitLabel.textContent = "Enviar manifestação";
+    }
+  });
+</script>
+
+<style>
+  .article-feedback { margin: 34px 0 10px; padding: 24px; border: 1px solid var(--border); border-left: 3px solid var(--ochre); background: var(--surface); }
+  .article-feedback .eyebrow { margin: 0 0 8px; color: var(--muted); font: 700 11px/1.4 var(--font-interface); letter-spacing: .1em; text-transform: uppercase; }
+  .article-feedback h3 { margin: 0 0 10px !important; font-size: 19px !important; }
+  .article-feedback p:not(.eyebrow) { max-width: 760px; font: 14px/1.65 var(--font-interface); color: var(--muted); }
+  .feedback-actions { margin-top: 18px; }
+  .feedback-open { border: 1px solid var(--border); color: var(--text); background: transparent; cursor: pointer; }
+  .feedback-dialog { width: min(680px, calc(100% - 28px)); max-width: 680px; max-height: min(88vh, 900px); padding: 0; border: 1px solid var(--border); border-radius: 14px; color: var(--text); background: var(--surface); box-shadow: 0 24px 80px rgba(0,0,0,.3); }
+  .feedback-dialog::backdrop { background: rgba(12, 18, 24, .72); backdrop-filter: blur(3px); }
+  .feedback-dialog-inner { padding: clamp(20px, 4vw, 34px); }
+  .feedback-dialog-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+  .feedback-dialog-header .eyebrow { margin: 0 0 7px; color: var(--muted); font: 700 11px/1.4 var(--font-interface); letter-spacing: .1em; text-transform: uppercase; }
+  .feedback-dialog-header h2 { margin: 0; font-size: 25px; }
+  .feedback-close { width: 38px; height: 38px; flex: 0 0 auto; border: 1px solid var(--border); border-radius: 50%; color: var(--text); background: transparent; font-size: 25px; line-height: 1; cursor: pointer; }
+  .feedback-context { margin: 18px 0 8px; padding: 11px 13px; border-radius: 7px; background: var(--surface-raised); font: 13px/1.5 var(--font-interface); }
+  .feedback-intro, .feedback-warning { color: var(--muted); font: 13px/1.6 var(--font-interface); }
+  .feedback-form { display: grid; gap: 16px; margin-top: 22px; }
+  .feedback-field { display: grid; gap: 7px; }
+  .feedback-field[hidden] { display: none; }
+  .feedback-field label { color: var(--text); font: 650 13px/1.4 var(--font-interface); }
+  .feedback-field label span { color: var(--muted); font-weight: 500; }
+  .feedback-field label .required { color: var(--ochre); }
+  .feedback-field input, .feedback-field select, .feedback-field textarea { width: 100%; min-width: 0; padding: 12px 13px; border: 1px solid var(--border); border-radius: 7px; color: var(--text); background: var(--bg); font: 14px/1.5 var(--font-interface); }
+  .feedback-field textarea { resize: vertical; }
+  .feedback-field input:focus, .feedback-field select:focus, .feedback-field textarea:focus { outline: 2px solid var(--ochre); outline-offset: 2px; border-color: transparent; }
+  .feedback-field small { color: var(--muted); font: 12px/1.5 var(--font-interface); }
+  .feedback-consent { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; }
+  .feedback-consent input { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--accent-ink); }
+  .feedback-consent label { color: var(--muted); font: 12px/1.6 var(--font-interface); }
+  .feedback-consent a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+  .feedback-warning { margin: 0; padding: 12px 14px; border-left: 3px solid var(--ochre); background: var(--surface-raised); }
+  .feedback-submit { width: fit-content; border: 0; cursor: pointer; }
+  .feedback-submit:disabled { cursor: wait; opacity: .65; }
+  .feedback-status { min-height: 1.5em; margin: -4px 0 0; font: 13px/1.5 var(--font-interface); }
+  .feedback-status[data-state="success"] { color: #24734b; }
+  .feedback-status[data-state="error"] { color: #b33d35; }
+  .feedback-honeypot { position: absolute !important; left: -5000px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; }
+  @media (max-width: 560px) {
+    .article-feedback { padding: 20px 17px; }
+    .feedback-dialog { width: calc(100% - 18px); max-height: 94vh; }
+    .feedback-dialog-inner { padding: 20px 16px; }
+    .feedback-dialog-header h2 { font-size: 21px; }
+    .feedback-submit { width: 100%; justify-content: center; }
+  }
+</style>
