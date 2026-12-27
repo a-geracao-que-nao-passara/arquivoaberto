@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 const query = Astro.url.searchParams.get("q") ?? "";
 ---
 <BaseLayout title="Buscar no acervo — Arquivo Aberto" description="Pesquise investigações, documentos, conceitos e conteúdos do Arquivo Aberto.">
-  <section class="page-intro section-wrap search-page" data-pagefind-ignore>
+  <section class="page-intro section-wrap search-page" data-pagefind-ignore data-search-base={import.meta.env.BASE_URL}>
     <p class="eyebrow">Descoberta · Acervo</p>
     <h1>Buscar no acervo</h1>
     <p>Encontre investigações, documentos, conceitos e outros conteúdos publicados no Arquivo Aberto.</p>
@@ -23,80 +23,7 @@ const query = Astro.url.searchParams.get("q") ?? "";
     <ol id="search-results" class="search-results" aria-label="Resultados da busca"></ol>
   </section>
 </BaseLayout>
-<script>
-  const form = document.querySelector<HTMLFormElement>("#site-search-form");
-  const input = document.querySelector<HTMLInputElement>("#site-search-query");
-  const typeSelect = document.querySelector<HTMLSelectElement>("#search-type");
-  const areaSelect = document.querySelector<HTMLSelectElement>("#search-area");
-  const status = document.querySelector<HTMLElement>("#search-status");
-  const count = document.querySelector<HTMLElement>("#search-count");
-  const resultsList = document.querySelector<HTMLOListElement>("#search-results");
-  const baseUrl = import.meta.env.BASE_URL;
-  let pagefind: any;
-
-  function setStatus(message: string) { if (status) status.textContent = message; }
-  function renderResults(results: any[]) {
-    if (!resultsList) return;
-    resultsList.replaceChildren();
-    for (const result of results) {
-      const item = document.createElement("li");
-      item.className = "search-result";
-      const link = document.createElement("a");
-      link.href = result.url;
-      link.className = "search-result-title";
-      link.textContent = result.meta?.title || result.url;
-      const excerpt = document.createElement("p");
-      excerpt.className = "search-result-excerpt";
-      excerpt.innerHTML = result.excerpt || "";
-      item.append(link, excerpt);
-      resultsList.append(item);
-    }
-  }
-  async function runSearch() {
-    if (!pagefind || !input || !typeSelect || !areaSelect) return;
-    const query = input.value.trim();
-    const params = new URLSearchParams();
-    if (query) params.set("q", query);
-    history.replaceState(null, "", params.size ? `${location.pathname}?${params}` : location.pathname);
-    if (!query) {
-      renderResults([]);
-      if (count) count.textContent = "";
-      setStatus("Digite um termo para pesquisar no acervo.");
-      return;
-    }
-    setStatus("Pesquisando…");
-    const filters: Record<string, string> = {};
-    if (typeSelect.value) filters.Tipo = typeSelect.value;
-    if (areaSelect.value) filters["Área temática"] = areaSelect.value;
-    const response = await pagefind.search(query, Object.keys(filters).length ? { filters } : {});
-    const loaded = await Promise.all(response.results.map((result: any) => result.data()));
-    renderResults(loaded);
-    if (count) count.textContent = `${response.results.length} resultado(s)`;
-    setStatus(response.results.length ? "" : "Nenhum resultado encontrado. Experimente outros termos.");
-  }
-  form?.addEventListener("submit", (event) => { event.preventDefault(); void runSearch(); });
-  typeSelect?.addEventListener("change", () => void runSearch());
-  areaSelect?.addEventListener("change", () => void runSearch());
-
-  try {
-    pagefind = await import(/* @vite-ignore */ `${baseUrl}pagefind/pagefind.js`);
-    await pagefind.options({ baseUrl });
-    await pagefind.init();
-    const filters = await pagefind.filters();
-    const populate = (select: HTMLSelectElement | null, key: string, label: string) => {
-      if (!select) return;
-      select.replaceChildren(new Option(label, ""));
-      for (const value of Object.keys(filters[key] || {}).sort((a, b) => a.localeCompare(b, "pt-BR"))) select.add(new Option(value, value));
-      select.disabled = select.options.length <= 1;
-    };
-    populate(typeSelect, "Tipo", "Todos os tipos");
-    populate(areaSelect, "Área temática", "Todas as áreas");
-    if (input?.value.trim()) await runSearch();
-    else setStatus("Digite um termo para pesquisar no acervo.");
-  } catch {
-    setStatus("O índice de busca ainda não está disponível. Tente novamente após a publicação do site.");
-  }
-</script>
+<script is:inline type="module" src={`${import.meta.env.BASE_URL}scripts/pagefind-search.js`}></script>
 <style>
   .search-page { min-height: 65vh; padding-bottom: 100px; }
   .search-page h1 { max-width: 900px; }
@@ -106,9 +33,9 @@ const query = Astro.url.searchParams.get("q") ?? "";
   .search-tools select:disabled { opacity: .55; }
   .search-count { margin-left: auto; color: var(--muted); }
   .search-results { display: grid; gap: 0; max-width: 900px; margin: 18px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
-  .search-result { padding: 22px 0; border-bottom: 1px solid var(--border); }
-  .search-result-title { color: var(--accent-ink); font: 700 19px/1.35 var(--font-interface); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; }
-  .search-result-title:hover { text-decoration-color: currentColor; }
-  .search-result-excerpt { margin: 9px 0 0; color: var(--muted); font: 15px/1.65 var(--font-interface); }
+  .search-results :global(.search-result) { padding: 22px 0; border-bottom: 1px solid var(--border); }
+  .search-results :global(.search-result-title) { display: inline-block; color: var(--text); font: 700 19px/1.4 var(--font-interface); letter-spacing: -0.02em; text-decoration: none; }
+  .search-results :global(.search-result-title:hover) { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 4px; }
+  .search-results :global(.search-result-excerpt) { margin: 9px 0 0; color: var(--muted); font: 14px/1.65 var(--font-interface); }
   @media (max-width: 600px) { .search-count { width: 100%; margin-left: 0; } }
 </style>
