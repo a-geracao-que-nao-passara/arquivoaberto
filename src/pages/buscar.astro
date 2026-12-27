@@ -31,7 +31,7 @@ const query = Astro.url.searchParams.get("q") ?? "";
   const status = document.querySelector<HTMLElement>("#search-status");
   const count = document.querySelector<HTMLElement>("#search-count");
   const resultsList = document.querySelector<HTMLOListElement>("#search-results");
-  const baseUrl = import.meta.env.BASE_URL;
+  const baseUrl = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/`;
   let pagefind: any;
 
   function setStatus(message: string) { if (status) status.textContent = message; }
@@ -93,8 +93,9 @@ const query = Astro.url.searchParams.get("q") ?? "";
     populate(areaSelect, "Área temática", "Todas as áreas");
     if (input?.value.trim()) await runSearch();
     else setStatus("Digite um termo para pesquisar no acervo.");
-  } catch {
-    setStatus("O índice de busca ainda não está disponível. Tente novamente após a publicação do site.");
+  } catch (error) {
+    console.error("Falha ao inicializar a busca do Pagefind:", error);
+    setStatus("Não foi possível carregar o índice de busca. Consulte o console para obter detalhes.");
   }
 </script>
 <style>
