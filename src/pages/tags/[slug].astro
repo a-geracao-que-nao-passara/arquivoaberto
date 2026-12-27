@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { tags } from "../../data/tags";
+
+export function getStaticPaths() {
+  return tags
+    .filter((tag) => tag.description.trim().length > 0 && tag.articles.length > 0)
+    .map((tag) => ({ params: { slug: tag.slug }, props: { tag } }));
+}
+
+const { tag } = Astro.props;
+const baseUrl = import.meta.env.BASE_URL;
+---
+<BaseLayout
+  title={`${tag.name} — Tags — Arquivo Aberto`}
+  description={tag.description}
+>
+  <section class="page-intro section-wrap tag-page">
+    <a class="breadcrumb" href={baseUrl}>← Início</a>
+    <p class="eyebrow">Tag</p>
+    <h1>{tag.name}</h1>
+    <p>{tag.description}</p>
+  </section>
+
+  <section class="section-wrap tag-results" aria-labelledby="tag-results-title">
+    <h2 id="tag-results-title">Artigos relacionados</h2>
+    <div class="tag-article-list">
+      {tag.articles.map((article) => (
+        <article class="tag-article">
+          <h3><a href={`${baseUrl}${article.href}`}>{article.title}</a></h3>
+          <p>{article.summary}</p>
+          <a class="text-link" href={`${baseUrl}${article.href}`}>Ler artigo ↗</a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <style>
+    .tag-page { padding-bottom: 44px; }
+    .tag-page h1 { max-width: 850px; }
+    .tag-page > p:not(.eyebrow) {
+      max-width: 780px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-family: var(--font-editorial);
+      font-size: 21px;
+      line-height: 1.55;
+    }
+    .tag-results { padding-bottom: 110px; }
+    .tag-results > h2 {
+      margin: 0 0 28px;
+      font-size: 23px;
+      letter-spacing: -.03em;
+    }
+    .tag-article-list { border-top: 1px solid var(--border); }
+    .tag-article {
+      max-width: 900px;
+      padding: 30px 0 34px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tag-article h3 {
+      margin: 0 0 12px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      letter-spacing: -.03em;
+    }
+    .tag-article h3 a:hover { color: var(--accent-ink); }
+    .tag-article p {
+      max-width: 760px;
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-family: var(--font-editorial);
+      font-size: 18px;
+      line-height: 1.55;
+    }
+  </style>
+</BaseLayout>
