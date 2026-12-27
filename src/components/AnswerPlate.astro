@@ -13,7 +13,7 @@ const variantClass = isPositive ? "answer-plate-yes" : "answer-plate-no";
   class:list={["answer-plate", variantClass]}
   aria-label={`${label}: ${answer}`}
 >
-  <span class="answer-plate-label">{label}</span>
+  <span class="answer-plate-label">{label}:</span>
   <strong>{answer.toLocaleUpperCase("pt-BR")}</strong>
 </span>
 
@@ -60,14 +60,10 @@ const variantClass = isPositive ? "answer-plate-yes" : "answer-plate-no";
     letter-spacing: .04em;
   }
 
-  .answer-plate-yes {
-    color: var(--success);
-    background: color-mix(in srgb, var(--success) 9%, var(--surface));
-  }
-
+  .answer-plate-yes,
   .answer-plate-no {
-    color: var(--alert);
-    background: color-mix(in srgb, var(--alert) 9%, var(--surface));
+    color: var(--ochre);
+    background: color-mix(in srgb, var(--ochre) 9%, var(--surface));
   }
 
   @media (max-width: 600px) {
