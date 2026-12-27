@@ -1,0 +1,84 @@
+---
+interface Props {
+  answer: "Sim" | "Não";
+  label?: string;
+}
+
+const { answer, label = "Resposta" } = Astro.props;
+const isPositive = answer === "Sim";
+const variantClass = isPositive ? "answer-plate-yes" : "answer-plate-no";
+---
+
+<span
+  class:list={["answer-plate", variantClass]}
+  role="text"
+  aria-label={`${label}: ${answer}`}
+>
+  <span class="answer-plate-label">{label}</span>
+  <strong>{answer.toLocaleUpperCase("pt-BR")}</strong>
+</span>
+
+<style>
+  .answer-plate {
+    display: inline-flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 66px;
+    margin: 0 9px 3px 0;
+    padding: 5px 10px 6px;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    vertical-align: middle;
+    font-family: var(--font-interface);
+    line-height: 1;
+    transform: rotate(-2deg);
+    box-shadow: 2px 2px 0 color-mix(in srgb, currentColor 28%, transparent);
+  }
+
+  .answer-plate::before,
+  .answer-plate::after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    border: 1px solid currentColor;
+    opacity: .28;
+    pointer-events: none;
+  }
+
+  .answer-plate-label {
+    margin-bottom: 3px;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .answer-plate strong {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: .04em;
+  }
+
+  .answer-plate-yes {
+    color: var(--success);
+    background: color-mix(in srgb, var(--success) 9%, var(--surface));
+  }
+
+  .answer-plate-no {
+    color: var(--alert);
+    background: color-mix(in srgb, var(--alert) 9%, var(--surface));
+  }
+
+  @media (max-width: 600px) {
+    .answer-plate {
+      min-width: 60px;
+      margin-right: 7px;
+    }
+
+    .answer-plate strong {
+      font-size: 17px;
+    }
+  }
+</style>
