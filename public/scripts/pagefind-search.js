@@ -7,6 +7,10 @@ const count = document.querySelector("#search-count");
 const resultsList = document.querySelector("#search-results");
 const searchPage = document.querySelector(".search-page");
 const baseUrl = searchPage?.dataset.searchBase || "/";
+
+// A página é estática: o termo da URL precisa ser lido no navegador.
+const initialQuery = new URLSearchParams(window.location.search).get("q");
+if (input && initialQuery !== null) input.value = initialQuery;
 let pagefind;
 
 function setStatus(message) {
