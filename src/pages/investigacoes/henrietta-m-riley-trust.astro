@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import AnswerPlate from "../../components/AnswerPlate.astro";
+import ArticleFeedback from "../../components/ArticleFeedback.astro";
 
 const baseUrl = import.meta.env.BASE_URL;
 const sources = [
@@ -221,6 +222,7 @@ const sources = [
           <p>Nas fontes públicas consultadas, não localizamos uma manifestação específica da Watch Tower sobre a Henrietta M. Riley Trust, a natureza jurídica da relação de apoio ou as posições de carteira aqui identificadas.</p>
           <p>As publicações institucionais consultadas tratam de atividades profissionais e comerciais relacionadas ao tabaco, emprego que exige porte de arma e neutralidade religiosa. Elas não esclarecem diretamente como a organização interpreta essas orientações em relação a investimentos financeiros realizados por um trust administrado por terceiro. <a href="#fonte-AA-HMR-010">[AA-HMR-010]</a> <a href="https://www.jw.org/pt/biblioteca/revistas/w20051101/Perguntas-dos-Leitores/" target="_blank" rel="noopener noreferrer">[AA-HMR-011]</a> <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/201974044?p=par&q=emprego" target="_blank" rel="noopener noreferrer">[AA-HMR-012]</a> <a href="https://www.jw.org/pt/testemunhas-de-jeova/perguntas-frequentes/neutralidade-politica/" target="_blank" rel="noopener noreferrer">[AA-HMR-013]</a> <a href="https://www.jw.org/pt/testemunhas-de-jeova/perguntas-frequentes/por-que-testemunhas-de-jeova-nao-participam-em-guerras/" target="_blank" rel="noopener noreferrer">[AA-HMR-015]</a></p>
           <p><strong>O contato formal ainda não foi enviado.</strong> Portanto, não afirmamos que a organização foi procurada, recusou-se a responder ou deixou de se manifestar após receber perguntas. O canal institucional brasileiro identificado está listado nas fontes para eventual encaminhamento de um pedido de posicionamento. <a href="#fonte-AA-HMR-014">[AA-HMR-014]</a></p>
+          <ArticleFeedback pageTitle="Watch Tower recebeu recursos de um trust com investimentos em tabaco e defesa" pagePath={Astro.url.pathname} />
         </section>
 
         <section id="conclusao">
