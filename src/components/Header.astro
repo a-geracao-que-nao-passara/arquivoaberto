@@ -8,7 +8,7 @@ const links = [
 ];
 const path = Astro.url.pathname;
 ---
-<header class="site-header">
+<header class="site-header" data-pagefind-ignore>
   <div class="header-inner">
     <a class="brand" href={baseUrl} aria-label="Arquivo Aberto — página inicial">
       <img src={`${baseUrl}marca/logotipo-horizontal-claro.svg`} alt="Arquivo Aberto" class="brand-logo brand-logo-light" />
@@ -20,7 +20,7 @@ const path = Astro.url.pathname;
       ))}
     </nav>
     <div class="header-actions">
-      <a class="search-link" href={`${baseUrl}buscar/`} aria-label="Buscar">⌕ <span>Buscar</span></a>
+      <a class="search-link" href={`${baseUrl}buscar/`}>⌕ <span>Buscar</span></a>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alterar tema">
         <span aria-hidden="true">◐</span>
         <span data-theme-label>Automático</span>
