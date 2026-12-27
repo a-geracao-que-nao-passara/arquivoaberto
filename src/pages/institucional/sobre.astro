@@ -1,18 +1,207 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 ---
-<BaseLayout title="Sobre o Arquivo Aberto">
+<BaseLayout
+  title="Sobre o Arquivo Aberto — Como utilizar a plataforma"
+  description="Conheça o Arquivo Aberto, entenda como navegar pelo acervo, consultar investigações e fontes e enviar correções, contribuições e manifestações."
+>
   <section class="page-intro section-wrap">
-    <p class="eyebrow">Institucional</p>
-    <h1>Sobre o Arquivo Aberto</h1>
-    <p>Uma plataforma independente de conhecimento, documentação e análise sobre as Testemunhas de Jeová.</p>
+    <p class="eyebrow">Institucional · Guia de utilização</p>
+    <h1>Conheça o Arquivo Aberto</h1>
+    <p>Uma plataforma independente de conhecimento sobre as Testemunhas de Jeová. Aqui você encontra explicações, investigações e caminhos para consultar as fontes, compreender o contexto e formar sua própria avaliação.</p>
   </section>
-  <article class="prose section-wrap">
-    <h2>Propósito</h2>
-    <p>Transformar informações dispersas em conhecimento organizado, acessível, contextualizado e fundamentado em fontes verificáveis.</p>
-    <h2>O que nos orienta</h2>
-    <p>Não dizer ao leitor o que pensar. Oferecer contexto, evidências e caminhos de verificação para que possa formar sua própria compreensão.</p>
-    <h2>Independência e respeito</h2>
-    <p>O Arquivo Aberto não representa a organização religiosa, grupos religiosos concorrentes ou movimentos antirreligiosos. A análise se concentra em ideias, declarações, políticas e instituições, sem hostilidade a pessoas que fazem parte delas.</p>
+
+  <nav class="about-index section-wrap" aria-label="Nesta página">
+    <span>Neste guia</span>
+    <a href="#projeto">O projeto</a>
+    <a href="#por-onde-comecar">Por onde começar</a>
+    <a href="#navegacao">Navegação</a>
+    <a href="#leitura">Como ler os conteúdos</a>
+    <a href="#participar">Participação</a>
+    <a href="#transparencia">Transparência</a>
+  </nav>
+
+  <article class="prose about-content section-wrap">
+    <section id="projeto">
+      <p class="eyebrow">O projeto</p>
+      <h2>Informação organizada para compreensão e verificação</h2>
+      <p>O Arquivo Aberto reúne, organiza, explica e analisa informações sobre a história, as doutrinas, a estrutura, as práticas e os impactos institucionais das Testemunhas de Jeová. A proposta é transformar informações dispersas em conhecimento acessível, contextualizado e fundamentado em fontes que possam ser consultadas.</p>
+      <p>O site não pretende dizer ao leitor o que pensar. Nosso objetivo é apresentar contexto, evidências, diferentes elementos relevantes e os limites do que foi possível verificar, para que cada pessoa possa formar sua própria compreensão.</p>
+
+      <div class="about-principles">
+        <div><span>01</span><h3>Independência</h3><p>Não representamos a organização religiosa, grupos religiosos concorrentes ou movimentos antirreligiosos.</p></div>
+        <div><span>02</span><h3>Rastreabilidade</h3><p>Buscamos permitir que o leitor localize e confira as fontes das informações relevantes.</p></div>
+        <div><span>03</span><h3>Proporcionalidade</h3><p>As conclusões devem corresponder à força das evidências disponíveis.</p></div>
+        <div><span>04</span><h3>Respeito</h3><p>Examinamos ideias, declarações, políticas e instituições sem hostilidade ou generalizações sobre os fiéis.</p></div>
+        <div><span>05</span><h3>Transparência</h3><p>Distinguimos fatos, alegações, indícios, análises e informações ainda não confirmadas.</p></div>
+        <div><span>06</span><h3>Correção contínua</h3><p>Podemos atualizar conteúdos e registrar correções relevantes quando novas informações justificarem mudanças.</p></div>
+      </div>
+    </section>
+
+    <section id="por-onde-comecar">
+      <p class="eyebrow">Primeiros passos</p>
+      <h2>Por onde começar?</h2>
+      <p>Você não precisa conhecer previamente a estrutura da organização nem a terminologia utilizada. Pode começar por uma dúvida, por um assunto de interesse ou por uma investigação específica.</p>
+      <div class="about-steps">
+        <div><span class="step-number">1</span><div><h3>Encontre um assunto</h3><p>Use <a href="/buscar/">Buscar</a> para procurar um termo ou acesse <a href="/explorar/">Explorar</a> para conhecer as áreas temáticas.</p></div></div>
+        <div><span class="step-number">2</span><div><h3>Entenda o contexto</h3><p>Comece pela explicação do tema. Consulte os conceitos, o histórico e as informações necessárias para compreender a questão.</p></div></div>
+        <div><span class="step-number">3</span><div><h3>Aprofunde a leitura</h3><p>Avance para investigações, análises e conteúdos relacionados. Os links internos ajudam a conectar assuntos que fazem parte de um mesmo contexto.</p></div></div>
+        <div><span class="step-number">4</span><div><h3>Confira as fontes</h3><p>Consulte as referências e os documentos indicados. Observe o que cada fonte demonstra e também o que ela não permite concluir.</p></div></div>
+      </div>
+    </section>
+
+    <section id="navegacao">
+      <p class="eyebrow">Explore a plataforma</p>
+      <h2>Principais áreas do site</h2>
+      <p>A navegação principal foi organizada para que você possa descobrir o conteúdo por diferentes caminhos, sem precisar conhecer a classificação interna do acervo.</p>
+      <div class="about-feature-list">
+        <a class="about-feature" href="/explorar/">
+          <span class="feature-icon" aria-hidden="true">⌕</span>
+          <div><h3>Explorar</h3><p>Conheça as sete áreas de conhecimento e encontre conteúdos por assunto: História e origem; Doutrinas e crenças; Organização e governança; Finanças e patrimônio; Sociologia e comportamento coletivo; Psicologia e experiência individual; e Direitos, proteção e integridade.</p><span class="feature-link">Conhecer as áreas <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="about-feature" href="/investigacoes/">
+          <span class="feature-icon" aria-hidden="true">◎</span>
+          <div><h3>Investigações</h3><p>Consulte apurações organizadas em torno de perguntas delimitadas, com contexto, documentos, fontes, análise e conclusões proporcionais às evidências. Cada investigação pode indicar também questões que não puderam ser comprovadas.</p><span class="feature-link">Ver investigações <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="about-feature" href="/documentos/">
+          <span class="feature-icon" aria-hidden="true">▤</span>
+          <div><h3>Documentos</h3><p>Área destinada à consulta de publicações institucionais, registros, pesquisas, relatórios e outras referências. A biblioteca está em construção e será ampliada progressivamente.</p><span class="feature-link">Acessar documentos <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="about-feature" href="/glossario/">
+          <span class="feature-icon" aria-hidden="true">Aa</span>
+          <div><h3>Glossário</h3><p>Recurso para compreender termos e expressões relacionados ao tema. Os verbetes serão adicionados gradualmente e conectados aos conteúdos em que aparecem.</p><span class="feature-link">Consultar glossário <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="about-feature" href="/buscar/">
+          <span class="feature-icon" aria-hidden="true">⌕</span>
+          <div><h3>Buscar</h3><p>Digite um tema, conceito ou documento para iniciar uma busca. A ferramenta ainda está em fase inicial e será ampliada à medida que o acervo crescer.</p><span class="feature-link">Buscar no acervo <span aria-hidden="true">↗</span></span></div>
+        </a>
+      </div>
+      <h3>Tags: encontre conteúdos que compartilham um assunto</h3>
+      <p>As tags são marcadores transversais que conectam conteúdos relacionados, mesmo quando pertencem a áreas ou categorias diferentes. Ao selecionar uma tag exibida em um artigo, você pode encontrar outros conteúdos associados ao mesmo tema. Tags complementam as categorias; não as substituem.</p>
+    </section>
+
+    <section id="leitura">
+      <p class="eyebrow">Leia com contexto</p>
+      <h2>Como os conteúdos são organizados</h2>
+      <p>Os conteúdos podem ter formatos diferentes. Um artigo explicativo apresenta conceitos e contexto; uma análise examina argumentos, práticas, políticas ou dados; uma investigação organiza uma apuração com pergunta, escopo, método e conjunto de evidências. Também poderão existir cronologias, perfis e verbetes.</p>
+      <h3>Três níveis de aprofundamento</h3>
+      <div class="about-reading-levels">
+        <div><span>Nível 1</span><h3>Entenda o assunto</h3><p>Introdução objetiva, linguagem acessível e contexto essencial para compreender a questão.</p></div>
+        <div><span>Nível 2</span><h3>Explore a análise</h3><p>Comparações, interpretação fundamentada, contexto histórico e discussão das implicações.</p></div>
+        <div><span>Nível 3</span><h3>Consulte as evidências</h3><p>Documentos, registros, pesquisas e referências para permitir a verificação independente.</p></div>
+      </div>
+
+      <h3>O que a organização afirma × o que as evidências mostram</h3>
+      <p>Esta é uma abordagem editorial que pode aparecer em diferentes áreas do site. Quando aplicada, procura:</p>
+      <ol>
+        <li>Apresentar a posição institucional com fidelidade, contexto e data.</li>
+        <li>Reunir documentos, registros, pesquisas e outras fontes relevantes.</li>
+        <li>Comparar afirmações e evidências, identificando convergências, contradições, lacunas e limites.</li>
+        <li>Indicar as fontes para que o leitor possa fazer sua própria conferência.</li>
+      </ol>
+      <h3>Como interpretar as classificações</h3>
+      <p>Ao longo dos conteúdos, é importante observar a natureza de cada informação:</p>
+      <ul>
+        <li><strong>Fato documentado:</strong> informação sustentada por fonte verificável, dentro dos limites do que ela permite afirmar.</li>
+        <li><strong>Indício:</strong> elemento que aponta para uma hipótese ou possibilidade, mas não estabelece uma conclusão isoladamente.</li>
+        <li><strong>Alegação ou denúncia:</strong> relato ou acusação atribuída a uma pessoa, entidade ou documento; sua existência não significa que esteja comprovada.</li>
+        <li><strong>Análise:</strong> interpretação construída a partir de fatos e fontes identificados.</li>
+        <li><strong>Não confirmado:</strong> informação cuja veracidade não pôde ser estabelecida com as fontes disponíveis.</li>
+      </ul>
+      <p>Uma fonte pode registrar que determinada declaração foi feita sem comprovar o conteúdo dessa declaração. Da mesma forma, um documento pode contextualizar uma questão sem resolvê-la. Por isso, procure considerar a origem, a data, o contexto e as limitações de cada referência.</p>
+      <h3>Fontes e documentos</h3>
+      <p>Priorizamos fontes primárias, como publicações oficiais, documentos originais e registros públicos, sem deixar de considerar pesquisas acadêmicas, materiais técnicos, reportagens e relatos pessoais. Cada fonte deve ser avaliada conforme autoria, método, independência, contexto e possibilidade de confirmação. Nem toda referência terá uma página própria na biblioteca; documentos centrais poderão receber registros individuais.</p>
+    </section>
+
+    <section id="participar">
+      <p class="eyebrow">Participe</p>
+      <h2>Contribua para a qualidade do acervo</h2>
+      <p>O leitor pode apontar problemas, compartilhar informações e apresentar manifestações sobre o conteúdo publicado. Não é necessário criar uma conta. Em páginas de conteúdo que oferecem o recurso, o botão de participação abre um formulário relacionado à página que você está lendo.</p>
+      <div class="about-participation">
+        <div><h3>Correção</h3><p>Avise sobre um possível erro factual, omissão relevante ou informação desatualizada. Se possível, indique o trecho e apresente uma fonte que ajude a verificar o ponto.</p></div>
+        <div><h3>Contribuição documental</h3><p>Compartilhe referências, documentos, dados ou contexto que possam contribuir para uma pesquisa ou revisão editorial.</p></div>
+        <div><h3>Contestação</h3><p>Questione uma afirmação ou interpretação publicada, explicando os motivos e apresentando os elementos que fundamentam sua manifestação.</p></div>
+        <div><h3>Direito de resposta</h3><p>Pessoas ou instituições diretamente mencionadas ou afetadas podem enviar uma manifestação para análise editorial por meio do fluxo próprio.</p></div>
+      </div>
+      <p>As manifestações são avaliadas editorialmente. O envio não implica publicação automática, alteração imediata do conteúdo ou concordância do projeto com o que foi apresentado. Quando pertinente, as correções materiais e atualizações relevantes devem ser identificadas no próprio conteúdo.</p>
+      <p>Para assuntos gerais, sugestões de pauta, colaboração ou questões administrativas, utilize a <a href="/institucional/contato/">página de contato</a>.</p>
+      <div class="about-note"><strong>Cuidados ao enviar informações:</strong> não encaminhe senhas, documentos de identificação, dados sensíveis de terceiros ou informações que possam expor vítimas. O formulário não é anônimo nem confidencial em termos absolutos e não é um serviço de emergência ou canal oficial de denúncias. Consulte a <a href="/institucional/privacidade/">Política de Privacidade</a> antes de enviar seus dados.</div>
+    </section>
+
+    <section id="transparencia">
+      <p class="eyebrow">Responsabilidade e limites</p>
+      <h2>Transparência sobre o projeto</h2>
+      <h3>Quem mantém o Arquivo Aberto?</h3>
+      <p>O Arquivo Aberto é mantido por pessoas que podem ainda fazer parte das Testemunhas de Jeová e que optam por não revelar publicamente suas identidades para reduzir o risco de ostracismo e outras consequências pessoais ou sociais. Por esse motivo, os conteúdos não apresentam assinaturas individuais ou pseudônimos. A ausência de identificação pessoal não elimina a responsabilidade editorial do projeto: buscamos manter fontes rastreáveis, critérios explícitos e canais de correção e manifestação.</p>
+      <p>Não prometemos anonimato absoluto a quem envia contribuições. Informações fornecidas pelos visitantes são tratadas conforme as condições e os limites descritos na Política de Privacidade.</p>
+      <h3>O que o Arquivo Aberto é — e o que não é</h3>
+      <ul>
+        <li>É uma plataforma independente de conhecimento, documentação e análise.</li>
+        <li>É um acervo organizado para conectar explicações, investigações e evidências.</li>
+        <li>Não é um canal de hostilidade contra fiéis nem um espaço de proselitismo religioso ou antirreligioso.</li>
+        <li>Não é um serviço de emergência, órgão de investigação oficial, serviço de aconselhamento ou canal de denúncia às autoridades.</li>
+        <li>Não substitui orientação jurídica, psicológica, médica ou atendimento por serviços públicos competentes.</li>
+      </ul>
+      <h3>Conheça também</h3>
+      <ul>
+        <li><a href="/institucional/metodologia/">Metodologia editorial</a> — critérios de pesquisa, avaliação de fontes e apresentação das evidências.</li>
+        <li><a href="/institucional/privacidade/">Política de Privacidade</a> — informações sobre dados enviados pelos formulários e seu tratamento.</li>
+        <li><a href="/institucional/contato/">Contato</a> — canais para assuntos gerais e comunicação com o projeto.</li>
+      </ul>
+    </section>
+
+    <section class="about-last-word">
+      <h2>Conhecimento para compreender, contextualizar e verificar.</h2>
+      <p>Explore os assuntos, leia as investigações e consulte as fontes. A avaliação final é sua.</p>
+      <a class="button button-primary" href="/explorar/">Começar a explorar <span aria-hidden="true">↗</span></a>
+    </section>
   </article>
+
+  <style>
+    .about-index { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 18px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); font: 12px/1.5 var(--font-interface); }
+    .about-index > span { color: var(--muted); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .about-index a { color: var(--text); text-decoration: none; }
+    .about-index a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 4px; }
+    .about-content { padding-bottom: 100px; }
+    .about-content > section { scroll-margin-top: 100px; margin-top: 66px; }
+    .about-content > section:first-child { margin-top: 0; }
+    .about-content .eyebrow { margin: 0 0 9px; color: var(--muted); font: 700 11px/1.4 var(--font-interface); letter-spacing: .11em; text-transform: uppercase; }
+    .about-content h2 { margin-top: 0; }
+    .about-content h3 { margin-top: 27px; }
+    .about-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin: 30px 0; border-top: 1px solid var(--border); }
+    .about-principles > div { padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .about-principles span, .about-reading-levels span { color: var(--ochre); font: 700 11px/1.4 var(--font-interface); letter-spacing: .1em; text-transform: uppercase; }
+    .about-principles h3, .about-reading-levels h3 { margin: 8px 0 6px; font-size: 18px; }
+    .about-principles p, .about-reading-levels p { margin: 0; color: var(--muted); font: 14px/1.65 var(--font-interface); }
+    .about-steps { display: grid; gap: 0; margin: 25px 0; border-top: 1px solid var(--border); }
+    .about-steps > div { display: grid; grid-template-columns: 42px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .step-number { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 50%; color: var(--accent-ink); font: 600 13px/1 var(--font-interface); }
+    .about-steps h3 { margin: 0 0 5px; }
+    .about-steps p { margin: 0; }
+    .about-feature-list { margin: 25px 0 32px; border-top: 1px solid var(--border); }
+    .about-feature { display: grid; grid-template-columns: 48px 1fr; gap: 18px; padding: 23px 0; border-bottom: 1px solid var(--border); color: inherit; text-decoration: none; }
+    .about-feature:hover h3, .about-feature:hover .feature-link { color: var(--accent-ink); }
+    .feature-icon { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--border); border-radius: 50%; color: var(--accent-ink); font: 600 17px/1 var(--font-interface); }
+    .about-feature h3 { margin: 0 0 6px; color: var(--text); font-size: 19px; }
+    .about-feature p { margin: 0; color: var(--muted); font: 14px/1.65 var(--font-interface); }
+    .feature-link { display: inline-block; margin-top: 12px; color: var(--text); font: 650 12px/1.4 var(--font-interface); }
+    .about-reading-levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 24px 0 30px; }
+    .about-reading-levels > div { padding: 18px 16px; border: 1px solid var(--border); }
+    .about-participation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 26px; margin: 24px 0; border-top: 1px solid var(--border); }
+    .about-participation > div { padding: 18px 0; border-bottom: 1px solid var(--border); }
+    .about-participation h3 { margin: 0 0 6px; font-size: 17px; }
+    .about-participation p { margin: 0; color: var(--muted); font: 14px/1.65 var(--font-interface); }
+    .about-note { margin: 26px 0; padding: 17px 19px; border-left: 3px solid var(--ochre); background: var(--surface); color: var(--muted); font: 13px/1.65 var(--font-interface); }
+    .about-note strong { color: var(--text); }
+    .about-last-word { margin-top: 70px; padding: 30px 0 0; border-top: 1px solid var(--border); }
+    .about-last-word h2 { max-width: 680px; font-size: clamp(26px, 4vw, 38px); }
+    .about-last-word p { color: var(--muted); }
+    .about-last-word .button { display: inline-flex; margin-top: 12px; text-decoration: none; }
+    @media (max-width: 700px) {
+      .about-principles, .about-participation { grid-template-columns: 1fr; }
+      .about-reading-levels { grid-template-columns: 1fr; gap: 10px; }
+      .about-index { gap: 9px 13px; }
+      .about-content > section { margin-top: 48px; }
+    }
+  </style>
 </BaseLayout>
