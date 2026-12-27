@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 const query = Astro.url.searchParams.get("q") ?? "";
 ---
 <BaseLayout title="Buscar no acervo — Arquivo Aberto" description="Pesquise investigações, documentos, conceitos e conteúdos do Arquivo Aberto.">
-  <section class="page-intro section-wrap search-page">
+  <section class="page-intro section-wrap search-page" data-pagefind-ignore>
     <p class="eyebrow">Descoberta · Acervo</p>
     <h1>Buscar no acervo</h1>
     <p>Encontre investigações, documentos, conceitos e outros conteúdos publicados no Arquivo Aberto.</p>
