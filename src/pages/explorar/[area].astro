@@ -1,40 +1,60 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
 import { areas } from "../../data/areas";
-export function getStaticPaths() {
+
+export async function getStaticPaths() {
   return areas.map((area) => ({ params: { area: area.slug }, props: { area } }));
 }
+
 const { area } = Astro.props;
+const articles = (await getCollection("articles", ({ data }) =>
+  data.status === "published" && data.area === area.slug
+)).sort((a, b) => {
+  const dateA = a.data.publishedAt?.getTime() ?? 0;
+  const dateB = b.data.publishedAt?.getTime() ?? 0;
+  return dateB - dateA;
+});
+const baseUrl = import.meta.env.BASE_URL;
 ---
+
 <BaseLayout title={`${area.title} — Arquivo Aberto`} description={area.description}>
   <section class="page-intro section-wrap">
-    <a class="breadcrumb" href="/explorar/">← Explorar</a>
+    <a class="breadcrumb" href={`${baseUrl}explorar/`}>← Explorar</a>
     <p class="eyebrow">Área de conhecimento</p>
     <h1>{area.title}</h1>
     <p>{area.description}</p>
   </section>
-  {area.slug === "financas-e-patrimonio" ? (
-    <section class="section-wrap area-content">
-      <article class="area-item">
-        <p class="eyebrow">Investimentos, fundos e participações · Investigação</p>
-        <h2><a href="/investigacoes/henrietta-m-riley-trust/">Watch Tower recebeu recursos de um trust com investimentos em tabaco e defesa</a></h2>
-        <p>Registros fiscais mostram recursos destinados à Watch Tower e ações de empresas de tabaco e do setor de defesa mantidas na carteira do trust. A investigação também delimita o que não foi comprovado.</p>
-        <a class="text-link" href="/investigacoes/henrietta-m-riley-trust/">Ler investigação ↗</a>
-      </article>
+
+  {articles.length > 0 ? (
+    <section class="section-wrap area-content" aria-label={`Conteúdos de ${area.title}`}>
+      {articles.map((article) => (
+        <article class="area-item">
+          <p class="eyebrow">{article.data.categories.join(" · ")}{article.data.categories.length ? " · " : ""}{article.data.editorialType.replaceAll("-", " ")}</p>
+          <h2>
+            <a href={`${baseUrl}investigacoes/${article.data.slug}/`}>{article.data.title}</a>
+          </h2>
+          <p>{article.data.summary}</p>
+          <a class="text-link" href={`${baseUrl}investigacoes/${article.data.slug}/`}>Ler investigação ↗</a>
+        </article>
+      ))}
     </section>
   ) : (
     <section class="section-wrap empty-state">
       <span class="empty-kicker">Acervo em construção</span>
       <h2>Os conteúdos desta área serão publicados progressivamente.</h2>
       <p>Esta página já faz parte da estrutura do Arquivo Aberto. Os conteúdos serão incluídos após pesquisa, verificação e revisão editorial.</p>
-      <a class="text-link" href="/explorar/">Conheça outras áreas ↗</a>
+      <a class="text-link" href={`${baseUrl}explorar/`}>Conheça outras áreas ↗</a>
     </section>
   )}
+
   <style>
     .area-content { padding-bottom: 100px; }
-    .area-item { max-width: 900px; padding: 28px 0 34px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .area-item { max-width: 900px; padding: 28px 0 34px; border-top: 1px solid var(--border); }
+    .area-item:last-child { border-bottom: 1px solid var(--border); }
     .area-item .eyebrow { margin-bottom: 10px; }
     .area-item h2 { max-width: 800px; margin: 0 0 12px; font: 700 clamp(24px, 3vw, 34px)/1.2 var(--font-interface); letter-spacing: -.03em; }
+    .area-item h2 a:hover { color: var(--accent-ink); }
     .area-item > p:not(.eyebrow) { max-width: 760px; color: var(--muted); font: 17px/1.55 var(--font-editorial); }
   </style>
 </BaseLayout>
