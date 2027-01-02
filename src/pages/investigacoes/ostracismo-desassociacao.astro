@@ -1,0 +1,320 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AnswerPlate from "../../components/AnswerPlate.astro";
+import ArticleFeedback from "../../components/ArticleFeedback.astro";
+
+const baseUrl = import.meta.env.BASE_URL;
+const sources = [
+  { id: "AA-OST-001", title: "Como os anciãos ajudam quem foi removido da congregação?", detail: "A Sentinela (edição de estudo), agosto de 2024, estudo 35, especialmente os parágrafos 4, 5, 13 a 15. Fonte institucional primária.", url: "https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-agosto-2024/Como-os-anci%C3%A3os-ajudam-quem-foi-removido-da-congrega%C3%A7%C3%A3o/" },
+  { id: "AA-OST-002", title: "Como as Testemunhas de Jeová tratam aqueles que não fazem mais parte da sua religião?", detail: "Página de perguntas frequentes do site oficial, com explicações sobre convivência, reuniões e relações familiares na mesma casa.", url: "https://www.jw.org/pt/testemunhas-de-jeova/perguntas-frequentes/removido-da-congregacao/" },
+  { id: "AA-OST-003", title: "Uma pessoa pode escolher não ser mais Testemunha de Jeová?", detail: "Página oficial que distingue pedido formal de saída, dissociação e inatividade religiosa.", url: "https://www.jw.org/pt/testemunhas-de-jeova/perguntas-frequentes/dissociar/" },
+  { id: "AA-OST-004", title: "What Happens to Those Who Exit Jehovah's Witnesses: An Investigation of the Impact of Shunning", detail: "Rosie Luther, Pastoral Psychology, 2023. Estudo qualitativo com entrevistas de dez ex-membros; não representa estatisticamente todos os que deixam a religião.", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9803876/" },
+  { id: "AA-OST-005", title: "Grieving the Living: The Social Death of Former Jehovah's Witnesses", detail: "Heather J. Ransom, Rebecca L. Monk e Derek Heim, Journal of Religion and Health, 2022. Estudo qualitativo sobre transição identitária e experiências de ostracismo.", url: "https://link.springer.com/article/10.1007/s10943-020-01156-8" },
+  { id: "AA-OST-006", title: "Coping After Shunning: Experiences of Former Jehovah's Witnesses in the United Kingdom", detail: "Windy A. Grendele, Savin Bapir-Tardy e Maya Flax, Pastoral Psychology, publicado em 4 de junho de 2026. Estudo qualitativo com 21 ex-membros que passaram por ostracismo formal.", url: "https://link.springer.com/article/10.1007/s11089-026-01333-8" },
+  { id: "AA-OST-007", title: "Shunning from the Jehovah’s Witness Community: Is It Legal?", detail: "Windy A. Grendele, Maya Flax e Savin Bapir-Tardy, Journal of Law and Religion, 2023. Análise jurídico-social baseada em pesquisa qualitativa; não é uma decisão judicial.", url: "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/abs/shunning-from-the-jehovahs-witness-community-is-it-legal/6A3B5562BBB2D11A301769261B784258" },
+];
+---
+<BaseLayout
+  title="Quando alguém deixa as Testemunhas de Jeová, por que amigos e familiares podem se afastar? — Arquivo Aberto"
+  description="Entenda as regras das Testemunhas de Jeová sobre pessoas removidas da congregação, as mudanças de 2024 e o que pesquisas acadêmicas relatam sobre ostracismo e vínculos sociais."
+>
+  <article class="investigation">
+    <span class="visually-hidden" data-pagefind-filter="Tipo">Investigação</span>
+    <span class="visually-hidden" data-pagefind-filter="Área temática">Sociologia e comportamento coletivo</span>
+    <header class="page-intro section-wrap investigation-header">
+      <a class="breadcrumb" href={baseUrl + "investigacoes/"}>← Investigações</a>
+      <div class="article-taxonomy" aria-label="Classificação do conteúdo">
+        <a class="taxonomy-chip type-chip" href={baseUrl + "investigacoes/"}>Investigação</a>
+        <a class="taxonomy-chip" href={baseUrl + "explorar/sociologia-e-comportamento-coletivo/"}>Sociologia e comportamento coletivo</a>
+        <a class="taxonomy-chip" href={baseUrl + "explorar/psicologia-e-experiencia-individual/"}>Psicologia e experiência individual</a>
+        <a class="taxonomy-chip" href={baseUrl + "tags/desassociacao/"}>Desassociação</a>
+        <a class="taxonomy-chip" href={baseUrl + "tags/ostracismo/"}>Ostracismo</a>
+      </div>
+      <h1>Quando alguém deixa as Testemunhas de Jeová, por que amigos e familiares podem se afastar?</h1>
+      <p class="dek">As regras sobre pessoas removidas da congregação afetam a convivência com antigos amigos e, em determinadas situações, com familiares. O que a organização orienta hoje, o que mudou em 2024 e o que pesquisas acadêmicas mostram sobre essas experiências?</p>
+      <div class="article-meta" aria-label="Metadados da investigação">
+        <span>Publicado em 2 de janeiro de 2027</span>
+        <span>Atualizado em 2 de janeiro de 2027</span>
+      </div>
+      <div class="classification-row">
+        <details class="relevance-tip">
+          <summary><strong>Relevância temática:</strong> Alta <span class="info-icon" aria-hidden="true">i</span></summary>
+          <p>O tema trata de exclusão, pertencimento e relações comunitárias — assuntos centrais para compreender a experiência social de pessoas que fazem ou fizeram parte das Testemunhas de Jeová.</p>
+        </details>
+        <details class="relevance-tip">
+          <summary><strong>Relevância pública:</strong> Muito relevante <span class="info-icon" aria-hidden="true">i</span></summary>
+          <p>As regras podem afetar vínculos familiares, amizades, redes de apoio e a transição de vida de quem deixa a religião.</p>
+        </details>
+        <a class="status-chip" href="#contraditorio" title="As fontes institucionais públicas foram consultadas; ainda não foi enviado pedido específico de posicionamento sobre esta investigação."><strong>Contraditório:</strong> pedido não enviado</a>
+        <span class="period-chip"><strong>Recorte:</strong> orientações atuais e mudanças de 2024</span>
+      </div>
+    </header>
+
+    <div class="investigation-layout section-wrap">
+      <aside class="contents-nav" aria-label="Nesta investigação">
+        <p class="eyebrow">Nesta investigação</p>
+        <nav>
+          <a href="#resumo">Resumo em um minuto</a>
+          <a href="#pergunta">Pergunta e método</a>
+          <a href="#termos">Antes de tudo: os termos</a>
+          <a href="#regras">O que a organização orienta</a>
+          <a href="#mudancas">O que mudou em 2024</a>
+          <a href="#familia">E os familiares?</a>
+          <a href="#pesquisas">O que dizem as pesquisas</a>
+          <a href="#afirma-evidencia">Afirmações e evidências</a>
+          <a href="#limites">Limites da apuração</a>
+          <a href="#contraditorio">Posicionamento e contraditório</a>
+          <a href="#conclusao">Conclusão</a>
+          <a href="#fontes">Fontes e documentos</a>
+        </nav>
+      </aside>
+
+      <div class="investigation-body">
+        <section id="resumo" class="key-findings">
+          <p class="eyebrow">Entenda em um minuto</p>
+          <h2>Quem é removido da congregação pode perder contato com amigos e familiares?</h2>
+          <p class="plain-summary"><AnswerPlate answer="Sim" /> A orientação oficial é que os membros deixem de se socializar com quem foi removido da congregação. A organização, porém, afirma que a pessoa não deve ser completamente ignorada: ela pode frequentar reuniões e, desde a orientação publicada em 2024, cada membro pode decidir se a cumprimenta ou a convida para uma reunião. <a class="source-cite" href="#fonte-AA-OST-001">↗</a> <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <ul>
+            <li><strong>Amigos e membros da congregação:</strong> a orientação continua sendo não manter convivência social com a pessoa removida.</li>
+            <li><strong>Família na mesma casa:</strong> a página oficial afirma que o relacionamento familiar continua e que os parentes devem demonstrar amor uns pelos outros.</li>
+            <li><strong>Saída voluntária:</strong> a organização distingue a dissociação da inatividade; a página oficial diz que quem se dissocia é tratado da mesma maneira que alguém removido.</li>
+            <li><strong>Pesquisas:</strong> estudos qualitativos relatam experiências de perda de vínculos, solidão e reconstrução da identidade, mas suas amostras não permitem estimar quantas pessoas passam por isso.</li>
+          </ul>
+        </section>
+
+        <p class="method-note"><strong>Nota de leitura:</strong> “ostracismo” é usado aqui para descrever a exclusão ou redução deliberada de contato social. O termo não é a denominação oficial da organização. O artigo analisa regras e experiências relatadas; não presume que todos os membros ajam da mesma maneira nem que todas as pessoas que deixam a religião tenham a mesma trajetória.</p>
+
+        <section id="pergunta">
+          <h2>1. Pergunta e método</h2>
+          <p>Esta investigação procura responder a uma pergunta prática: <strong>quando uma pessoa deixa de fazer parte das Testemunhas de Jeová, quais orientações podem levar amigos e familiares que continuam na religião a reduzir ou interromper o contato com ela?</strong></p>
+          <p>Para responder, foram consultadas publicações e páginas oficiais das Testemunhas de Jeová, além de pesquisas acadêmicas sobre as experiências de ex-membros. As fontes institucionais são usadas para descrever a posição pública da organização; os estudos são usados para apresentar experiências e interpretações de pesquisadores, não para substituir as regras oficiais.</p>
+          <p>O recorte principal é a orientação vigente após as mudanças anunciadas em 2024. Quando necessário, o texto distingue remoção da congregação, dissociação voluntária e inatividade religiosa. Não pretende reconstruir todas as mudanças históricas da disciplina nem avaliar individualmente casos específicos.</p>
+        </section>
+
+        <section id="termos">
+          <h2>2. Antes de tudo: desassociação, dissociação e inatividade não são a mesma coisa</h2>
+          <p>Durante muitos anos, a organização usou amplamente o termo <strong>desassociação</strong> para se referir à remoção de uma pessoa da congregação após uma decisão disciplinar. Em 2024, anunciou que deixaria de usar essa expressão e passaria a falar em <strong>remoção da congregação</strong>. A mudança de vocabulário aparece na própria publicação de estudo de agosto daquele ano. <a class="source-cite" href="#fonte-AA-OST-001">↗</a></p>
+          <h3>Remoção da congregação</h3>
+          <p>Segundo a explicação oficial, pode ocorrer quando uma pessoa batizada comete um pecado considerado grave e não se arrepende, mesmo depois de receber ajuda dos anciãos. A congregação é informada de que ela não é mais Testemunha de Jeová. <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <h3>Dissociação</h3>
+          <p>É a forma como a organização descreve a decisão de alguém que comunica formalmente que não quer mais ser Testemunha de Jeová, ou cuja conduta é interpretada pela organização como uma rejeição da religião. A página oficial diz que a pessoa que se dissocia é tratada da mesma maneira que alguém removido. <a class="source-cite" href="#fonte-AA-OST-003">↗</a> <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <h3>Inatividade</h3>
+          <p>Deixar de assistir às reuniões ou de participar na pregação não significa, por si só, que a pessoa deixou de ser Testemunha de Jeová. A organização chama essa situação de inatividade e afirma que procura ajudar a pessoa, em vez de deixá-la de lado. <a class="source-cite" href="#fonte-AA-OST-003">↗</a></p>
+          <div class="evidence-callout">
+            <strong>Por que essa distinção importa?</strong>
+            <p>Nem toda pessoa que se afasta da religião é removida ou dissociada. Portanto, não é correto afirmar que qualquer pessoa que pare de frequentar as reuniões será automaticamente submetida às mesmas regras de convivência.</p>
+          </div>
+        </section>
+
+        <section id="regras">
+          <h2>3. O que a organização orienta sobre quem foi removido?</h2>
+          <p>Na edição de estudo de agosto de 2024, <em>A Sentinela</em> explica que a congregação deve “parar de ter convivência” com a pessoa removida, inclusive não compartilhar refeições com ela. A publicação apresenta essa orientação como uma aplicação de 1 Coríntios 5:11. <a class="source-cite" href="#fonte-AA-OST-001">↗</a></p>
+          <p>A mesma publicação diz que isso não significa ignorar completamente a pessoa. Cada Testemunha pode usar sua consciência para decidir se a convida a uma reunião ou se a cumprimenta quando ela comparece. A publicação ressalva, porém, que isso não deve se transformar em conversa longa ou convivência social. <a class="source-cite" href="#fonte-AA-OST-001">↗</a></p>
+          <p>A página oficial de perguntas frequentes, consultada em janeiro de 2027, resume a posição dizendo que os membros deixam de se socializar com quem foi removido, mas continuam tratando a pessoa com respeito. Também afirma que ela é bem-vinda às reuniões e pode ser cumprimentada. <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <p>Assim, a orientação institucional não é descrita como uma proibição de qualquer palavra ou contato em todas as circunstâncias. A distinção feita pela organização é entre um cumprimento ou convite pontual e a retomada de convivência social.</p>
+        </section>
+
+        <section id="mudancas">
+          <h2>4. O que mudou em 2024 — e o que permaneceu?</h2>
+          <p>A publicação de agosto de 2024 apresentou ajustes na maneira de tratar pessoas removidas. Entre os pontos explicitados estão a substituição do termo “desassociado” por “removido da congregação” e a possibilidade de cada membro decidir, segundo sua consciência, se cumprimenta a pessoa ou a convida para uma reunião. <a class="source-cite" href="#fonte-AA-OST-001">↗</a></p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Assunto</th><th>Orientação apresentada em 2024</th></tr></thead>
+              <tbody>
+                <tr><td>Terminologia</td><td>Passa-se a usar “removido da congregação” em vez de “desassociado”.</td></tr>
+                <tr><td>Convivência social</td><td>Continua a orientação de não se associar socialmente com a pessoa removida.</td></tr>
+                <tr><td>Reuniões</td><td>A pessoa removida pode assistir às reuniões.</td></tr>
+                <tr><td>Convite e cumprimento</td><td>Cada membro pode decidir, segundo sua consciência, se convida ou cumprimenta a pessoa na reunião.</td></tr>
+                <tr><td>Conversas e socialização</td><td>A publicação diz que o cumprimento não deve se transformar em conversa longa ou convivência.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Portanto, seria impreciso dizer que em 2024 a organização aboliu a prática de evitar convivência com pessoas removidas. O que as fontes mostram é uma flexibilização delimitada em situações específicas, enquanto a orientação de não socializar permaneceu.</p>
+        </section>
+
+        <section id="familia">
+          <h2>5. E os familiares?</h2>
+          <p>A própria página oficial aborda o caso em que uma pessoa é removida, mas seu marido, esposa ou filhos pequenos continuam Testemunhas de Jeová. A explicação diz que, quando moram na mesma casa, continuam sendo uma família, que o relacionamento familiar permanece e que devem demonstrar amor uns pelos outros. <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <p>Esse esclarecimento é importante: a regra de não se socializar com uma pessoa removida não é apresentada pela organização como uma ordem para romper o relacionamento familiar com cônjuge ou filhos pequenos que vivem na mesma residência.</p>
+          <p>Ao mesmo tempo, a página oficial não afirma que todos os vínculos com parentes que moram em outras casas devam continuar normalmente. A orientação geral de não socializar com a pessoa removida permanece. Por isso, é necessário distinguir o convívio familiar dentro da mesma residência das relações com parentes que vivem em outro domicílio. <a class="source-cite" href="#fonte-AA-OST-002">↗</a></p>
+          <p>As fontes públicas consultadas não detalham todas as situações familiares possíveis — por exemplo, filhos adultos que moram fora, pais idosos, famílias com guarda compartilhada ou relações que já estavam rompidas antes da remoção. Não seria responsável transformar a orientação geral em uma afirmação absoluta sobre cada uma dessas circunstâncias.</p>
+        </section>
+
+        <section id="pesquisas">
+          <h2>6. O que as pesquisas acadêmicas relatam sobre o ostracismo?</h2>
+          <p>Há pesquisas qualitativas que entrevistaram ex-Testemunhas de Jeová sobre o processo de saída, a perda de vínculos e a reconstrução da vida social. Elas ajudam a compreender como algumas pessoas vivenciaram o afastamento, mas não medem a frequência do fenômeno entre todos os membros ou ex-membros.</p>
+          <h3>Impactos relatados após a saída</h3>
+          <p>Em artigo publicado em 2023, Rosie Luther analisou entrevistas com dez ex-Testemunhas de Jeová, com idades entre 20 e 44 anos. A autora identificou relatos de solidão, perda de controle e sentimentos de desvalorização, além de efeitos percebidos sobre saúde mental, satisfação com a vida e oportunidades profissionais. O tamanho e o caráter qualitativo da amostra não permitem concluir que todas as pessoas que deixam a religião terão essas experiências. <a class="source-cite" href="#fonte-AA-OST-004">↗</a></p>
+          <h3>Identidade e perda de pertencimento</h3>
+          <p>Heather J. Ransom, Rebecca L. Monk e Derek Heim publicaram em 2022 um estudo qualitativo sobre a transição para uma vida fora da comunidade religiosa. O trabalho examina experiências de ostracismo e ameaças percebidas à identidade social. O foco está em compreender processos e significados nas narrativas dos participantes, não em estimar a prevalência do afastamento. <a class="source-cite" href="#fonte-AA-OST-005">↗</a></p>
+          <h3>Estratégias de enfrentamento e reconstrução</h3>
+          <p>Um estudo publicado em junho de 2026 por Windy A. Grendele, Savin Bapir-Tardy e Maya Flax entrevistou 21 ex-Testemunhas de Jeová no Reino Unido que haviam passado por ostracismo formal. O artigo examina estratégias de enfrentamento, apoio social e reconstrução da vida após a experiência. A pesquisa também considera aspectos de resiliência e crescimento, evitando reduzir todas as trajetórias a um único resultado. <a class="source-cite" href="#fonte-AA-OST-006">↗</a></p>
+          <h3>O debate jurídico e social</h3>
+          <p>Em 2023, Grendele, Flax e Bapir-Tardy publicaram uma análise no <em>Journal of Law and Religion</em> sobre o ostracismo na comunidade das Testemunhas de Jeová. O trabalho utiliza pesquisa qualitativa com pessoas que passaram pela prática e pessoas que estiveram na posição de evitá-las. O artigo discute possíveis enquadramentos jurídicos no contexto britânico; não deve ser lido como decisão judicial nem como conclusão automática sobre a legislação brasileira. <a class="source-cite" href="#fonte-AA-OST-007">↗</a></p>
+          <div class="evidence-callout">
+            <strong>O que esses estudos permitem afirmar?</strong>
+            <p>Que há participantes que relatam perdas sociais e sofrimento, e que pesquisadores identificaram processos de ruptura e reconstrução após o ostracismo. Eles não permitem afirmar quantas Testemunhas de Jeová passam por isso, que todos os familiares interrompem contato ou que os resultados se repetem da mesma forma no Brasil.</p>
+          </div>
+        </section>
+
+        <section id="afirma-evidencia">
+          <h2>7. O que a organização afirma × o que as evidências mostram</h2>
+          <div class="comparison-grid">
+            <div class="comparison-card">
+              <h3>O que a organização afirma</h3>
+              <ul>
+                <li>Quem foi removido não deve ser alvo de convivência social pelos membros.</li>
+                <li>A pessoa pode frequentar reuniões e pode ser cumprimentada, conforme a consciência de cada membro.</li>
+                <li>O vínculo familiar continua quando cônjuge ou filhos pequenos moram na mesma casa.</li>
+                <li>A organização apresenta a medida como disciplina religiosa e afirma que a pessoa pode voltar à congregação.</li>
+              </ul>
+              <p class="caption">Fontes: publicações e páginas oficiais das Testemunhas de Jeová, especialmente a edição de estudo de agosto de 2024. <a href="#fonte-AA-OST-001">[AA-OST-001]</a> <a href="#fonte-AA-OST-002">[AA-OST-002]</a></p>
+            </div>
+            <div class="comparison-card">
+              <h3>O que as pesquisas mostram</h3>
+              <ul>
+                <li>Alguns ex-membros entrevistados relatam perda de amizades e vínculos sociais.</li>
+                <li>Estudos qualitativos identificam sentimentos de solidão e desafios à identidade e ao pertencimento.</li>
+                <li>Também são descritas estratégias de enfrentamento, apoio e reconstrução da vida social.</li>
+                <li>As pesquisas disponíveis não representam estatisticamente todos os membros ou ex-membros.</li>
+              </ul>
+              <p class="caption">Fontes: estudos acadêmicos publicados em periódicos científicos entre 2022 e 2026. <a href="#fonte-AA-OST-004">[AA-OST-004]</a> <a href="#fonte-AA-OST-005">[AA-OST-005]</a> <a href="#fonte-AA-OST-006">[AA-OST-006]</a></p>
+            </div>
+          </div>
+          <p>A comparação mostra uma diferença entre a justificativa institucional da disciplina e os efeitos sociais que algumas pessoas relatam vivenciar. Reconhecer a justificativa apresentada pela organização não elimina a necessidade de examinar consequências; da mesma forma, relatos de sofrimento não autorizam generalizações sobre todas as congregações ou famílias.</p>
+        </section>
+
+        <section id="limites">
+          <h2>8. Limites da apuração</h2>
+          <ul>
+            <li><strong>Estudos qualitativos:</strong> as pesquisas citadas trabalham com grupos pequenos e selecionados. São úteis para compreender experiências, mas não estimam a proporção de pessoas afetadas.</li>
+            <li><strong>Contexto geográfico:</strong> os estudos acadêmicos citados foram realizados com participantes de contextos fora do Brasil, principalmente no Reino Unido ou em amostras internacionais. As experiências podem variar conforme cultura, família e congregação.</li>
+            <li><strong>Diferenças individuais:</strong> nem toda pessoa removida perde todos os vínculos, e nem todo membro interpreta ou aplica orientações da mesma maneira.</li>
+            <li><strong>Limite das fontes oficiais:</strong> as publicações descrevem a posição institucional, mas não medem como cada membro age na prática nem quantificam os efeitos sociais.</li>
+            <li><strong>Ausência de dados nacionais:</strong> não foi localizada, nesta apuração, uma pesquisa representativa da população brasileira que permita medir a frequência ou a intensidade do ostracismo entre Testemunhas de Jeová.</li>
+          </ul>
+          <p>O artigo também não pretende avaliar a legitimidade jurídica da disciplina no Brasil. Essa questão exigiria pesquisa própria sobre legislação, decisões judiciais e liberdade religiosa, com recorte jurídico específico.</p>
+        </section>
+
+        <section id="contraditorio">
+          <h2>9. Posicionamento institucional e contraditório</h2>
+          <p>As páginas e publicações oficiais citadas foram consultadas como fontes primárias para apresentar a posição pública das Testemunhas de Jeová. Elas explicam as regras de remoção, convivência, reuniões e relações familiares, mas não respondem especificamente às perguntas editoriais desta investigação sobre os efeitos sociais relatados em estudos acadêmicos.</p>
+          <p><strong>Até a publicação desta versão, não foi enviado pedido formal de posicionamento à organização.</strong> Portanto, não afirmamos que a organização foi procurada, recusou-se a responder ou deixou de se manifestar após receber perguntas. O Arquivo Aberto poderá encaminhar questões específicas e atualizar esta seção caso receba uma resposta.</p>
+          <ArticleFeedback pageTitle="Quando alguém deixa as Testemunhas de Jeová, por que amigos e familiares podem se afastar?" pagePath={Astro.url.pathname} />
+        </section>
+
+        <section id="conclusao">
+          <h2>10. Conclusão</h2>
+          <p>As fontes oficiais mostram que a orientação de não manter convivência social com pessoas removidas da congregação continua em vigor. As mudanças de 2024 flexibilizaram situações específicas — como convidar alguém para uma reunião ou cumprimentá-la —, mas não eliminaram a orientação de evitar a socialização.</p>
+          <p>Para familiares que vivem na mesma casa, a própria organização afirma que o relacionamento familiar continua. Para parentes que moram em outro domicílio, a orientação geral de não socializar permanece, embora as fontes públicas consultadas não detalhem todas as situações familiares possíveis.</p>
+          <p>Pesquisas qualitativas registram que algumas pessoas que passaram pelo ostracismo relatam perdas sociais, solidão e dificuldades na reconstrução da identidade e dos vínculos. Também descrevem estratégias de enfrentamento e resiliência. Como são estudos com amostras pequenas e não representativas, não permitem generalizar essas experiências para todos.</p>
+          <p><strong>A conclusão possível é delimitada:</strong> as regras institucionais podem restringir a convivência entre membros e pessoas removidas; há ex-membros que relatam consequências sociais e emocionais relevantes; mas a intensidade dessas consequências varia e não pode ser quantificada com as pesquisas atualmente citadas.</p>
+        </section>
+
+        <section id="fontes" class="sources-section">
+          <h2>Fontes e documentos consultados</h2>
+          <p class="source-note">As fontes institucionais são apresentadas para que o leitor consulte diretamente a posição da organização. Os artigos acadêmicos são identificados com autoria, periódico e escopo. A existência de um estudo revisado por pares não elimina suas limitações metodológicas.</p>
+          <div class="source-group">
+            <h3>Publicações e páginas oficiais das Testemunhas de Jeová</h3>
+            <ol class="sources-list">
+              {sources.filter((source) => ["AA-OST-001","AA-OST-002","AA-OST-003"].includes(source.id)).map((source) => (
+                <li id={"fonte-" + source.id}>
+                  <span class="source-id">{source.id}</span>
+                  <div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.detail}</p></div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div class="source-group">
+            <h3>Pesquisas acadêmicas</h3>
+            <ol class="sources-list">
+              {sources.filter((source) => ["AA-OST-004","AA-OST-005","AA-OST-006","AA-OST-007"].includes(source.id)).map((source) => (
+                <li id={"fonte-" + source.id}>
+                  <span class="source-id">{source.id}</span>
+                  <div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.detail}</p></div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section class="update-note" aria-label="Histórico de atualização">
+          <p class="eyebrow">Transparência editorial</p>
+          <h2>Sobre esta investigação</h2>
+          <p>Esta é a versão inicial da investigação, publicada em 2 de janeiro de 2027. O texto poderá ser atualizado caso sejam localizadas novas fontes, recebidos esclarecimentos ou identificadas imprecisões. Alterações que afetem a interpretação, as evidências ou as conclusões serão registradas nesta seção.</p>
+          <p><strong>Versão editorial inicial:</strong> 1.0 · 02/01/2027.</p>
+        </section>
+      </div>
+    </div>
+  </article>
+  <style>
+    .investigation { padding-bottom: 80px; }
+    .investigation-header { padding-bottom: 42px; }
+    .investigation-header h1 { max-width: 940px; font-size: clamp(38px, 5.2vw, 62px); }
+    .investigation-header .dek { max-width: 850px; }
+    .article-meta, .classification-row { display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--muted); font: 12px/1.5 var(--font-interface); }
+    .article-meta { margin-top: 28px; }
+    .classification-row { align-items: flex-start; margin-top: 20px; }
+    .period-chip, .status-chip, .relevance-tip { display: inline-flex; align-items: center; gap: 5px; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; background: color-mix(in srgb, var(--surface) 94%, var(--ochre) 6%); }
+    .status-chip { color: var(--muted); text-decoration: none; font: 12px/1.5 var(--font-interface); }
+    .relevance-tip { position: relative; }
+    .relevance-tip summary { display: flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; }
+    .relevance-tip summary::-webkit-details-marker { display: none; }
+    .relevance-tip > p { position: absolute; z-index: 20; top: calc(100% + 9px); left: 0; width: min(310px, 80vw); margin: 0; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); box-shadow: 0 12px 32px #0003; color: var(--text); font: 13px/1.55 var(--font-interface); }
+    .period-chip { display: inline-flex; padding: 5px 9px; border-radius: 7px; background: var(--bg); }
+    .info-icon { display: inline-grid; place-items: center; width: 17px; height: 17px; border: 1px solid currentColor; border-radius: 50%; font: 700 11px/1 var(--font-interface); }
+    .investigation-layout { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: clamp(32px, 6vw, 90px); align-items: start; width: 100%; max-width: none; }
+    .investigation-layout.section-wrap { width: 100%; max-width: none !important; padding-inline: clamp(20px, 4vw, 64px); box-sizing: border-box; }
+    .investigation-body { max-width: none; width: 100%; min-width: 0; font: 18px/1.72 var(--font-editorial); }
+    .contents-nav { position: sticky; top: 24px; padding-top: 10px; min-width: 0; }
+    .contents-nav .eyebrow { margin-bottom: 12px; }
+    .contents-nav nav { display: grid; gap: 8px; }
+    .contents-nav a { color: var(--muted); font: 12px/1.45 var(--font-interface); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; }
+    .contents-nav a:hover { color: var(--text); text-decoration-color: var(--ochre); }
+    .investigation-body section { margin: 0 0 58px; scroll-margin-top: 28px; }
+    .investigation-body h2 { margin: 0 0 18px; font: 700 clamp(25px, 3vw, 32px)/1.2 var(--font-interface); letter-spacing: -.035em; }
+    .investigation-body h3 { margin: 30px 0 10px; font: 700 20px/1.3 var(--font-interface); letter-spacing: -.02em; }
+    .investigation-body p { margin: 0 0 18px; }
+    .investigation-body a { color: var(--accent-ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent-ink) 40%, transparent); text-underline-offset: 3px; }
+    .key-findings { padding: 30px 34px; background: var(--surface); border: 1px solid var(--border); }
+    .key-findings .eyebrow { margin-bottom: 10px; }
+    .key-findings h2 { font-size: 25px; }
+    .key-findings ul { margin: 0; padding-left: 22px; }
+    .key-findings li { margin: 9px 0; }
+    .method-note, .evidence-callout, .update-note { padding: 24px 28px; background: var(--surface); border-left: 3px solid var(--ochre); }
+    .method-note { margin: 28px 0 58px !important; font: 16px/1.6 var(--font-interface); }
+    .evidence-callout { margin: 24px 0; font: 16px/1.6 var(--font-interface); }
+    .evidence-callout p { margin: 8px 0 0; }
+    .table-wrap { overflow-x: auto; margin: 22px 0 12px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font: 13px/1.45 var(--font-interface); }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--surface); color: var(--muted); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+    .caption, .source-note { color: var(--muted); font: 13px/1.55 var(--font-interface); }
+    .sources-section { padding-top: 24px; border-top: 1px solid var(--border); }
+    .sources-list { display: grid; gap: 18px; padding-left: 22px; }
+    .sources-list li { padding-left: 4px; }
+    .source-id { display: block; margin-bottom: 3px; color: var(--accent-ink); font: 700 11px var(--font-interface); letter-spacing: .08em; }
+    .sources-list a { font: 600 15px/1.45 var(--font-interface); }
+    .sources-list p { margin: 5px 0 0; color: var(--muted); font: 13px/1.5 var(--font-interface); }
+    .source-group { margin: 26px 0; }
+    .comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 22px 0; }
+    .comparison-card { padding: 22px; border: 1px solid var(--border); background: var(--surface); }
+    .comparison-card h3 { margin: 0 0 12px; }
+    .comparison-card ul { margin: 0; padding-left: 20px; font: 15px/1.6 var(--font-interface); }
+    .comparison-card li { margin: 8px 0; }
+    .comparison-card .caption { margin: 16px 0 0; }
+    .update-note { margin-top: 56px !important; }
+    .source-cite { display: inline-grid; place-items: center; width: 19px; height: 19px; margin-left: 3px; border-radius: 50%; background: var(--surface); color: var(--accent-ink); font: 700 12px/1 var(--font-interface); text-decoration: none !important; vertical-align: super; }
+    @media (max-width: 850px) {
+      .investigation-layout { grid-template-columns: 1fr; gap: 26px; }
+      .contents-nav { position: static; padding: 16px 18px; border: 1px solid var(--border); background: var(--surface); }
+      .contents-nav nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .key-findings { padding: 22px 20px; }
+      .method-note, .evidence-callout, .update-note { padding: 20px; }
+      .comparison-grid { grid-template-columns: 1fr; }
+      .contents-nav nav { grid-template-columns: 1fr; }
+    }
+  </style>
+</BaseLayout>
