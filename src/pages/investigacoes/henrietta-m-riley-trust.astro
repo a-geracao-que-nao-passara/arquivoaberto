@@ -242,16 +242,8 @@ const sources = [
         </section>
 
         <section id="fontes" class="sources-section">
-          <details class="sources-disclosure">
-            <summary><span>Fontes e documentos consultados</span><span class="disclosure-hint">Abrir referências +</span></summary>
-            <button class="context-modal-trigger" type="button" data-dialog-open="sources-context">Sobre as fontes e como interpretá-las <span aria-hidden="true">ⓘ</span></button>
-            <dialog class="context-dialog" id="sources-context" aria-labelledby="sources-context-title">
-              <div class="context-dialog-content">
-                <h3 id="sources-context-title">Sobre as fontes e documentos</h3>
-                <p>Os links abaixo levam a cópias digitais ou páginas dos emissores. A natureza primária do formulário não significa que o servidor hospedeiro seja o próprio IRS. A hospedagem e as limitações de cada cópia devem ser consideradas na leitura.</p>
-                <button class="context-dialog-close" type="button" data-dialog-close>Fechar</button>
-              </div>
-            </dialog>
+          <h2>Fontes e documentos consultados</h2>
+          <p class="source-note">Os links levam a cópias digitais de registros fiscais e financeiros, publicações institucionais e referências complementares. A natureza primária de um formulário não significa que o servidor hospedeiro seja o próprio IRS; a hospedagem e as limitações de cada cópia devem ser consideradas na leitura.</p>
           {[
             { title: "Registros fiscais e financeiros", items: sources.filter((source) => ["AA-HMR-001","AA-HMR-002","AA-HMR-003","AA-HMR-004","AA-HMR-005","AA-HMR-006","AA-HMR-007","AA-HMR-008","AA-HMR-009","AA-HMR-018"].includes(source.id)) },
             { title: "Publicações da Torre de Vigia", items: sources.filter((source) => ["AA-HMR-010","AA-HMR-011","AA-HMR-012","AA-HMR-013","AA-HMR-015"].includes(source.id)) },
@@ -271,62 +263,26 @@ const sources = [
             </div>
           ))}
           <p class="source-note">Outras pistas secundárias e registros ainda não validados foram mantidos no inventário interno da investigação e não são usados aqui como comprovação de posições ou valores. A documentação pública poderá ser ampliada à medida que novos originais forem localizados e conferidos.</p>
-          </details>
         </section>
 
         <section id="comunidade" class="community-section">
-          <details class="sources-disclosure community-disclosure">
-            <summary><span>Discussões e links da comunidade</span><span class="disclosure-hint">Abrir links +</span></summary>
-            <button class="context-modal-trigger" type="button" data-dialog-open="community-context">Sobre os links da comunidade <span aria-hidden="true">ⓘ</span></button>
-            <dialog class="context-dialog" id="community-context" aria-labelledby="community-context-title">
-              <div class="context-dialog-content">
-                <h3 id="community-context-title">Sobre os links da comunidade</h3>
-                <p>Esta seleção reúne discussões públicas, vídeos e leituras independentes sobre o Henrietta M. Riley Trust e os investimentos associados à Watch Tower. São materiais de terceiros, com diferentes perspectivas e níveis de qualidade. Eles ajudam a conhecer o debate, mas não substituem os documentos fiscais e não devem ser tratados, por si só, como comprovação dos fatos apresentados nesta investigação.</p>
-                <button class="context-dialog-close" type="button" data-dialog-close>Fechar</button>
-              </div>
-            </dialog>
-
-            <div class="source-group">
-              <h3>Discussões no Reddit</h3>
-              <ol class="community-list">
-                <li>
-                  <a href="https://www.reddit.com/r/exjw/comments/1ka9c7f" target="_blank" rel="noopener noreferrer">Discussão sobre os registros financeiros e o Henrietta M. Riley Trust ↗</a>
-                  <p>Discussão iniciada em 2025 sobre registros financeiros, ativos e o Henrietta M. Riley Trust. Participantes levantam dúvidas sobre a interpretação de declarações fiscais e a relação entre o trust e a Watch Tower. Discussão em inglês; comentários não substituem a consulta aos formulários originais.</p>
-                </li>
-                <li>
-                  <a href="https://www.reddit.com/r/exjw/comments/1g0ozks/watchtower_owns_stock_in_raytheon_and_boeing/" target="_blank" rel="noopener noreferrer">Discussão sobre ações de Raytheon e Boeing atribuídas à Watch Tower ↗</a>
-                  <p>O título original afirma que a Watch Tower possui ações dessas empresas e faz uma acusação adicional sobre conflitos armados. Os comentários discutem se as ações pertencem à organização ou integram a carteira de um trust administrado por terceiro. Essa distinção é central: os documentos desta investigação não demonstram propriedade ou controle da carteira pela Watch Tower. Discussão em inglês; alegações dos participantes não são prova documental.</p>
-                </li>
-                <li>
-                  <a href="https://www.reddit.com/r/exjw/comments/1f05fzq/" target="_blank" rel="noopener noreferrer">Discussão sobre o Henrietta M. Riley Trust ↗</a>
-                  <p>Discussão sobre o trust e uma hipótese que relaciona participações em empresas farmacêuticas a mudanças de orientação institucional em 2021. Essa relação causal é especulativa e não é demonstrada pelos documentos desta investigação. Discussão em inglês.</p>
-                </li>              </ol>
-            </div>
-
-            <div class="source-group">
-              <h3>Vídeos</h3>
-              <ol class="community-list">
-                <li>
-                  <a href="https://www.youtube.com/watch?v=yf9Pbmo3ESs" target="_blank" rel="noopener noreferrer">Watchtower's SLUSH FUND Exposed — The Henrietta M. Riley Trust Fund ↗</a>
-                  <p>Vídeo do canal PIMO Anonymous, publicado em 2023, que apresenta uma leitura crítica do trust e de investimentos atribuídos a ele. O título e a abordagem são opinativos; confira os documentos fiscais antes de aceitar suas conclusões. Conteúdo em inglês.</p>
-                </li>
-                <li>
-                  <a href="https://www.youtube.com/watch?v=kKozgVKCosA" target="_blank" rel="noopener noreferrer">Testemunhas de Jeová Investem em AÇÕES PROIBIDAS? O Tesouro Oculto dessa Organização! ↗</a>
-                  <p>Vídeo do canal <strong>Betelita Oficial</strong>. Apresenta uma abordagem crítica sobre os investimentos associados à organização. As afirmações e interpretações do vídeo devem ser conferidas nos documentos primários desta investigação.</p>
-                </li>
-              </ol>
-            </div>
-
-            <div class="source-group">
-              <h3>Artigos e leituras independentes</h3>
-              <ol class="community-list">
-                <li>
-                  <a href="https://jwfacts.com/watchtower/donations-money-solicitation.php" target="_blank" rel="noopener noreferrer">Donations and Watchtower Finances — JWfacts ↗</a>
-                  <p>Artigo crítico mais amplo sobre doações, patrimônio e investimentos. Menciona o Henrietta M. Riley Trust, mas usa algumas formulações que podem sugerir que a Watch Tower seria proprietária do trust. Os documentos examinados nesta investigação comprovam uma relação de apoio financeiro, não essa propriedade ou o controle da carteira. Conteúdo em inglês; consulte as fontes primárias antes de aceitar suas interpretações.</p>
-                </li>
-              </ol>
-            </div>
-          </details>
+          <h2>Discussões e links da comunidade</h2>
+          <p>Os links abaixo levam a conversas públicas e produções independentes sobre o Henrietta M. Riley Trust e os investimentos associados à Watch Tower. São materiais de terceiros, com diferentes perspectivas e níveis de qualidade. Eles ajudam a conhecer o debate, mas não substituem os documentos fiscais e não devem ser tratados, por si só, como comprovação dos fatos apresentados nesta investigação.</p>
+          <h3>Discussões no Reddit</h3>
+          <ul>
+            <li><a href="https://www.reddit.com/r/exjw/comments/1ka9c7f" target="_blank" rel="noopener noreferrer">Discussão sobre os registros financeiros e o Henrietta M. Riley Trust</a>: discussão iniciada em 2025 sobre registros financeiros, ativos e o Henrietta M. Riley Trust. Participantes levantam dúvidas sobre a interpretação de declarações fiscais e a relação entre o trust e a Watch Tower. Discussão em inglês; comentários não substituem a consulta aos formulários originais.</li>
+            <li><a href="https://www.reddit.com/r/exjw/comments/1g0ozks/watchtower_owns_stock_in_raytheon_and_boeing/" target="_blank" rel="noopener noreferrer">Discussão sobre ações de Raytheon e Boeing atribuídas à Watch Tower</a>: o título original afirma que a Watch Tower possui ações dessas empresas e faz uma acusação adicional sobre conflitos armados. Os comentários discutem se as ações pertencem à organização ou integram a carteira de um trust administrado por terceiro. Essa distinção é central: os documentos desta investigação não demonstram propriedade ou controle da carteira pela Watch Tower. Discussão em inglês; alegações dos participantes não são prova documental.</li>
+            <li><a href="https://www.reddit.com/r/exjw/comments/1f05fzq/" target="_blank" rel="noopener noreferrer">Discussão sobre o Henrietta M. Riley Trust</a>: discussão sobre o trust e uma hipótese que relaciona participações em empresas farmacêuticas a mudanças de orientação institucional em 2021. Essa relação causal é especulativa e não é demonstrada pelos documentos desta investigação. Discussão em inglês.</li>
+          </ul>
+          <h3>Vídeos</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/watch?v=yf9Pbmo3ESs" target="_blank" rel="noopener noreferrer">Watchtower's SLUSH FUND Exposed — The Henrietta M. Riley Trust Fund</a>: vídeo do canal PIMO Anonymous, publicado em 2023, que apresenta uma leitura crítica do trust e de investimentos atribuídos a ele. O título e a abordagem são opinativos; confira os documentos fiscais antes de aceitar suas conclusões. Conteúdo em inglês.</li>
+            <li><a href="https://www.youtube.com/watch?v=kKozgVKCosA" target="_blank" rel="noopener noreferrer">Testemunhas de Jeová Investem em AÇÕES PROIBIDAS? O Tesouro Oculto dessa Organização!</a>: vídeo do canal <strong>Betelita Oficial</strong>. Apresenta uma abordagem crítica sobre os investimentos associados à organização. As afirmações e interpretações do vídeo devem ser conferidas nos documentos primários desta investigação.</li>
+          </ul>
+          <h3>Artigos e leituras independentes</h3>
+          <ul>
+            <li><a href="https://jwfacts.com/watchtower/donations-money-solicitation.php" target="_blank" rel="noopener noreferrer">Donations and Watchtower Finances — JWfacts</a>: artigo crítico mais amplo sobre doações, patrimônio e investimentos. Menciona o Henrietta M. Riley Trust, mas usa algumas formulações que podem sugerir que a Watch Tower seria proprietária do trust. Os documentos examinados nesta investigação comprovam uma relação de apoio financeiro, não essa propriedade ou o controle da carteira. Conteúdo em inglês; consulte as fontes primárias antes de aceitar suas interpretações.</li>
+          </ul>
         </section>
 
         <section class="update-note" aria-label="Histórico de atualização">
@@ -555,25 +511,5 @@ const sources = [
       });
     });
 
-    document.querySelectorAll<HTMLButtonElement>("[data-dialog-open]").forEach((trigger) => {
-      trigger.addEventListener("click", () => {
-        const id = trigger.dataset.dialogOpen;
-        const dialog = id ? document.getElementById(id) : null;
-        if (dialog instanceof HTMLDialogElement) dialog.showModal();
-      });
-    });
-
-    document.querySelectorAll<HTMLButtonElement>("[data-dialog-close]").forEach((trigger) => {
-      trigger.addEventListener("click", () => {
-        const dialog = trigger.closest("dialog");
-        if (dialog instanceof HTMLDialogElement) dialog.close();
-      });
-    });
-
-    document.querySelectorAll<HTMLDialogElement>(".context-dialog").forEach((dialog) => {
-      dialog.addEventListener("click", (event) => {
-        if (event.target === dialog) dialog.close();
-      });
-    });
   </script>
 </BaseLayout>
