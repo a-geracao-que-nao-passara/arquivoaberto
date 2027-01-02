@@ -41,26 +41,6 @@ import { areas, editorialApproach } from "../data/areas";
     </div>
   </section>
 
-  <section class="section-wrap areas-section">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">Explore o conhecimento</p>
-        <h2>Sete áreas para investigar</h2>
-      </div>
-      <a class="text-link" href="/explorar/">Ver todas as áreas ↗</a>
-    </div>
-    <div class="area-grid">
-      {areas.map((area, index) => (
-        <a class="area-card" href={`/explorar/${area.slug}/`}>
-          <span class="area-number">0{index + 1}</span>
-          <h3>{area.title}</h3>
-          <p>{area.description}</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-      ))}
-    </div>
-  </section>
-
   <section class="featured-section">
     <div class="section-wrap">
       <div class="section-heading">
@@ -91,6 +71,26 @@ import { areas, editorialApproach } from "../data/areas";
           <span class="featured-card-link">Ler investigação <span aria-hidden="true">↗</span></span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <section class="section-wrap areas-section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Explore o conhecimento</p>
+        <h2>Sete áreas para investigar</h2>
+      </div>
+      <a class="text-link" href="/explorar/">Ver todas as áreas ↗</a>
+    </div>
+    <div class="area-grid">
+      {areas.map((area, index) => (
+        <a class="area-card" href={`/explorar/${area.slug}/`}>
+          <span class="area-number">0{index + 1}</span>
+          <h3>{area.title}</h3>
+          <p>{area.description}</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+      ))}
     </div>
   </section>
 
