@@ -17,6 +17,14 @@ const sources = [
   { id: "AA-OST-011", title: "The role of depression and anxiety in experiencing and inflicting ostracism: A cross-national perspective", detail: "Elianne A. Albath e colaboradores, Journal of Affective Disorders, 2025. Pesquisa com 5.765 participantes de 11 países europeus; encontrou associação entre sintomas de depressão e ansiedade e experiências de ostracismo, em uma relação que pode ser recíproca.", url: "https://pubmed.ncbi.nlm.nih.gov/40180045/" },
   { id: "AA-OST-012", title: "Bearing Witness: Exposing the secretive world of the Jehovah's Witnesses", detail: "ABC News / Four Corners, 14 de setembro de 2021. Reportagem investigativa que inclui o relato de Brandy Schmiedel sobre seu irmão Steven Camp, que morreu por suicídio em 2020 após anos de afastamento familiar; a atribuição de fatores é apresentada como relato da família.", url: "https://www.abc.net.au/news/2021-09-14/bearing-witness%3A-exposing-the-secretive-world-of-the/13541542" },
   { id: "AA-OST-013", title: "Ex-Jehovah's Witnesses break silence on shunning: 'My mother treats me like I'm dead'", detail: "Tresa Baldas, Detroit Free Press, 18 de março de 2018. Reportagem com relatos de familiares e ex-membros sobre mortes por suicídio, tentativas e sofrimento após afastamento; inclui diferentes interpretações sobre os fatores envolvidos.", url: "https://www.freep.com/story/news/local/michigan/2018/03/18/jehovahs-witnesses-murder-suicide-keego-harbor/409695002/" },
+  { id: "AA-OST-014", title: "Constituição da República Federativa do Brasil de 1988", detail: "Arts. 5º, VI, VIII e X; 226 e 227. Liberdade religiosa, direitos fundamentais, proteção da família e direito de crianças e adolescentes à convivência familiar e comunitária. Fonte normativa primária.", url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" },
+  { id: "AA-OST-015", title: "Código Civil — Lei nº 10.406/2002", detail: "Arts. 44, § 1º, 1.511, 1.513 e 1.566. Autonomia organizacional das entidades religiosas e deveres jurídicos nas relações familiares. Fonte normativa primária.", url: "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" },
+  { id: "AA-OST-016", title: "ARE 1.564.158 AgR/ES — Igreja Cristã Maranata", detail: "STF, julgamento de 13 de outubro de 2025. Caso sobre cancelamento de cerimônia religiosa; reafirma deferência à autonomia doutrinária, mas não julgou a política de ostracismo nem direitos de convivência familiar.", url: "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=792060008" },
+  { id: "AA-OST-017", title: "RE 201.819/RJ", detail: "STF. Caso envolvendo associação civil, não organização religiosa. É referência analógica sobre limites da autonomia privada diante de direitos fundamentais; não é decisão específica sobre ostracismo religioso.", url: "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=RE&numero=201819" },
+  { id: "AA-OST-018", title: "REsp 1.579.021/RS", detail: "STJ, 2017. Decisão sobre abandono afetivo; distingue a ausência de um dever geral de afeto da existência de deveres jurídicos objetivos de cuidado. Não trata de Testemunhas de Jeová.", url: "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=1579021" },
+  { id: "AA-OST-019", title: "REsp 1.159.242/SP", detail: "STJ, 2012. Decisão sobre dever jurídico de cuidado parental e possibilidade de responsabilidade civil por omissão; não trata de ostracismo religioso.", url: "https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?CodOrgaoJgdr=&SeqCgrmaSessao=&dt=20120510&formato=HTML&nreg=200901937019&salvar=false&seq=1067604" },
+  { id: "AA-OST-020", title: "Enunciado 143 da III Jornada de Direito Civil", detail: "Conselho da Justiça Federal. Enunciado interpretativo, sem força de lei ou efeito vinculante, sobre controle de legalidade dos atos de organizações religiosas.", url: "https://www.cjf.jus.br/enunciados/enunciado/233" },
+  { id: "AA-OST-021", title: "Convenção Americana sobre Direitos Humanos", detail: "Arts. 11, 12 e 17. Proteção da vida privada e familiar, liberdade de consciência e religião e proteção da família.", url: "https://www.oas.org/pt/cidh/mandato/Basicos/convencion.asp" },
   { id: "AA-OST-008", title: "A disciplina é uma prova do amor de Jeová", detail: "A Sentinela (edição de estudo), março de 2018, especialmente o parágrafo 6, que apresenta a desassociação como expressão de amor, proteção da congregação e incentivo ao arrependimento. Fonte institucional primária.", url: "https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-marco-2018/disciplina-prova-amor-jeova/" },
 ];
 ---
@@ -71,6 +79,7 @@ const sources = [
           <a href="#discussoes">Discussões e links da comunidade</a>
           <a href="#reportagens">Reportagens e artigos</a>
           <a href="#limites">Limites da apuração</a>
+          <a href="#direito">Autonomia religiosa e direitos familiares</a>
           <a href="#contraditorio">Posicionamento e contraditório</a>
           <a href="#conclusao">Conclusão</a>
           <a href="#fontes">Fontes e documentos</a>
@@ -218,15 +227,33 @@ const sources = [
           <p>O artigo também não pretende avaliar a legitimidade jurídica da disciplina no Brasil. Essa questão exigiria pesquisa própria sobre legislação, decisões judiciais e liberdade religiosa, com recorte jurídico específico.</p>
         </section>
 
+
+        <section id="direito">
+          <h2>9. A autonomia religiosa tem limites: o que diz a legislação brasileira?</h2>
+          <p>A Constituição protege a liberdade de crença e o funcionamento das organizações religiosas. O Código Civil reconhece a liberdade dessas entidades para criar sua estrutura, organizar suas atividades e definir suas regras internas. Isso permite que uma religião estabeleça doutrinas, critérios de pertencimento e consequências religiosas para quem deixa de integrar sua comunidade. <a class="source-cite" href="#fonte-AA-OST-014">↗</a> <a class="source-cite" href="#fonte-AA-OST-015">↗</a></p>
+          <p>Essa autonomia, porém, não transforma uma orientação religiosa em lei civil. A condição de removido da congregação não elimina, por si só, os direitos civis da pessoa nem extingue deveres familiares previstos na legislação brasileira.</p>
+          <p>A Constituição determina que a família recebe proteção especial do Estado e assegura a crianças e adolescentes, com absoluta prioridade, o direito à convivência familiar e comunitária. O Código Civil também prevê deveres entre cônjuges, como assistência mútua, respeito e consideração, além das responsabilidades de sustento, guarda e educação dos filhos. <a class="source-cite" href="#fonte-AA-OST-014">↗</a> <a class="source-cite" href="#fonte-AA-OST-015">↗</a></p>
+          <p>Isso não significa que o Estado possa obrigar adultos independentes a manter amizade, afeto ou contato social. O direito brasileiro não estabelece um dever geral de convivência afetiva entre todos os parentes adultos. O que pode existir são obrigações jurídicas específicas, como assistência entre cônjuges, cuidado parental e, conforme as circunstâncias, assistência material a familiares vulneráveis. O STJ já distinguiu a ausência de um dever geral de afeto da existência de deveres objetivos de cuidado. <a class="source-cite" href="#fonte-AA-OST-018">↗</a> <a class="source-cite" href="#fonte-AA-OST-019">↗</a></p>
+          <h3>O que os tribunais já decidiram — e o que não decidiram</h3>
+          <p>Em 2025, o STF examinou um caso envolvendo o cancelamento de uma cerimônia religiosa em um templo da Igreja Cristã Maranata. A decisão reforçou que o Judiciário deve respeitar a autonomia doutrinária e não substituir a organização religiosa na interpretação de suas próprias crenças. Mas o caso tratava de uma cerimônia religiosa: não decidiu se a política de ostracismo das Testemunhas de Jeová é legal, nem autorizou organizações religiosas a afastar deveres familiares previstos em lei. <a class="source-cite" href="#fonte-AA-OST-016">↗</a></p>
+          <p>Outro precedente do STF, o RE 201.819/RJ, tratou de uma associação civil, não de uma igreja. Ele é relevante apenas como referência analógica sobre a incidência de direitos fundamentais nas relações privadas; não deve ser apresentado como decisão direta sobre autonomia religiosa ou desassociação. <a class="source-cite" href="#fonte-AA-OST-017">↗</a> O Enunciado 143 do Conselho da Justiça Federal também aponta que a liberdade de funcionamento das organizações religiosas não afasta o controle de legalidade de seus atos, mas é uma orientação interpretativa, não uma lei nem uma decisão vinculante. <a class="source-cite" href="#fonte-AA-OST-020">↗</a></p>
+          <p>A Convenção Americana sobre Direitos Humanos protege a vida privada e familiar, a liberdade de consciência e religião e a família. A liberdade religiosa inclui a possibilidade de mudar de religião, e sua manifestação deve respeitar os direitos e as liberdades de outras pessoas. <a class="source-cite" href="#fonte-AA-OST-021">↗</a></p>
+          <div class="evidence-callout">
+            <strong>O que é possível concluir?</strong>
+            <p>A organização pode definir quem pertence à sua comunidade e estabelecer regras religiosas internas. Mas essas regras não alteram automaticamente os direitos civis de quem foi removido nem eliminam deveres familiares previstos em lei. Ao mesmo tempo, não se pode afirmar que todo afastamento entre adultos seja ilegal ou gere indenização: isso depende das relações envolvidas, dos deveres jurídicos aplicáveis e das circunstâncias concretas.</p>
+          </div>
+          <p>Até o momento, não identificamos decisão dos tribunais superiores brasileiros que tenha declarado especificamente a legalidade ou a ilegalidade da política de ostracismo das Testemunhas de Jeová. A aplicação da legislação a situações concretas, portanto, permanece uma questão jurídica aberta.</p>
+        </section>
+
         <section id="contraditorio">
-          <h2>9. Posicionamento institucional e contraditório</h2>
+          <h2>10. Posicionamento institucional e contraditório</h2>
           <p>As páginas e publicações oficiais citadas foram consultadas como fontes primárias para apresentar a posição pública das Testemunhas de Jeová. Elas explicam as regras de remoção, convivência, reuniões e relações familiares, mas não respondem especificamente às perguntas editoriais desta investigação sobre os efeitos sociais relatados em estudos acadêmicos.</p>
           <p><strong>Até a publicação desta versão, não foi enviado pedido formal de posicionamento à organização.</strong> Portanto, não afirmamos que a organização foi procurada, recusou-se a responder ou deixou de se manifestar após receber perguntas. O Arquivo Aberto poderá encaminhar questões específicas e atualizar esta seção caso receba uma resposta.</p>
           <ArticleFeedback pageTitle="Por que Testemunhas de Jeová se afastam de ex-membros?" pagePath={Astro.url.pathname} />
         </section>
 
         <section id="conclusao">
-          <h2>10. Conclusão</h2>
+          <h2>11. Conclusão</h2>
           <p>As fontes oficiais mostram que a orientação de não manter convivência social com pessoas removidas da congregação continua em vigor. As mudanças de 2024 flexibilizaram situações específicas — como convidar alguém para uma reunião ou cumprimentá-la —, mas não eliminaram a orientação de evitar a socialização.</p>
           <p>Para familiares que vivem na mesma casa, a própria organização afirma que o relacionamento familiar continua. Para parentes que moram em outro domicílio, a orientação geral de não socializar permanece, embora as fontes públicas consultadas não detalhem todas as situações familiares possíveis.</p>
           <p>Pesquisas qualitativas registram perdas sociais, solidão e dificuldades na reconstrução da identidade e dos vínculos. Estudos mais amplos sobre exclusão social também encontram associações com depressão e ansiedade. Reportagens e pesquisas qualitativas documentam relatos de suicídios em que familiares ou participantes apontaram o ostracismo como um fator contribuinte. Esses registros merecem atenção, embora não permitam atribuir cada morte a uma causa isolada nem generalizar o desfecho para todos os ex-membros.</p>
@@ -235,7 +262,7 @@ const sources = [
 
         
         <section id="discussoes">
-          <h2>11. Discussões e links da comunidade</h2>
+          <h2>12. Discussões e links da comunidade</h2>
           <p>Os links abaixo levam a conversas públicas e produções de pessoas que relatam experiências relacionadas ao afastamento. São materiais úteis para conhecer dúvidas, perspectivas e vivências, mas não substituem documentos oficiais nem pesquisas acadêmicas. Comentários em redes sociais são relatos individuais e podem conter informações não verificadas.</p>
           <h3>Discussões em português</h3>
           <ul>
@@ -260,7 +287,7 @@ const sources = [
         </section>
 
         <section id="reportagens">
-          <h2>12. Reportagens e artigos jornalísticos</h2>
+          <h2>13. Reportagens e artigos jornalísticos</h2>
           <p>Reportagens ajudam a conhecer casos concretos, ouvir pessoas afetadas e entender como o tema é discutido publicamente. Elas documentam entrevistas e apurações jornalísticas; não devem ser confundidas com estudos representativos nem tomadas como prova de que todas as famílias ou congregações agem da mesma forma.</p>
           <ul>
             <li><a href="https://www.bbc.com/portuguese/internacional-40780269" target="_blank" rel="noopener noreferrer">As ex-testemunhas de Jeová rejeitadas pelas próprias famílias — BBC News Brasil</a> (31 jul. 2017): reportagem sobre ex-membros que relatam afastamento de familiares e amigos após deixar a religião.</li>
@@ -298,6 +325,17 @@ const sources = [
             </ol>
           </div>
           <div class="source-group">
+            <h3>Legislação e decisões judiciais brasileiras</h3>
+            <ol class="sources-list">
+              {sources.filter((source) => ["AA-OST-014","AA-OST-015","AA-OST-016","AA-OST-017","AA-OST-018","AA-OST-019","AA-OST-020","AA-OST-021"].includes(source.id)).map((source) => (
+                <li id={"fonte-" + source.id}>
+                  <span class="source-id">{source.id}</span>
+                  <div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.detail}</p></div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div class="source-group">
             <h3>Reportagens sobre casos concretos</h3>
             <ol class="sources-list">
               {sources.filter((source) => ["AA-OST-012","AA-OST-013"].includes(source.id)).map((source) => (
@@ -313,8 +351,8 @@ const sources = [
         <section class="update-note" aria-label="Histórico de atualização">
           <p class="eyebrow">Transparência editorial</p>
           <h2>Sobre esta investigação</h2>
-          <p>Esta investigação foi atualizada em 2 de janeiro de 2027 para esclarecer a distinção entre pessoas removidas e pessoas classificadas pela organização como apóstatas, acrescentar pesquisas sobre saúde mental e exclusão social e incluir relatos jornalísticos de suicídios associados por familiares à experiência de ostracismo. O texto poderá ser atualizado caso sejam localizadas novas fontes, recebidos esclarecimentos ou identificadas imprecisões.</p>
-          <p><strong>Versão editorial:</strong> 1.2 · 02/01/2027.</p>
+          <p>Esta investigação foi atualizada em 2 de janeiro de 2027 para esclarecer a distinção entre pessoas removidas e pessoas classificadas pela organização como apóstatas, acrescentar pesquisas sobre saúde mental e exclusão social e incluir relatos jornalísticos de suicídios associados por familiares à experiência de ostracismo e apresentar o enquadramento jurídico brasileiro sobre autonomia religiosa e deveres familiares. O texto poderá ser atualizado caso sejam localizadas novas fontes, recebidos esclarecimentos ou identificadas imprecisões.</p>
+          <p><strong>Versão editorial:</strong> 1.3 · 02/01/2027.</p>
         </section>
       </div>
     </div>
