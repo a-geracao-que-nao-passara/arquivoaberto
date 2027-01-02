@@ -98,6 +98,20 @@ html[data-theme="dark"] .button-primary { background: var(--ochre); color: var(-
 .principle-list span { max-width: 280px; color: var(--muted); font-size: 13px; }
 
 
+/* Container editorial compartilhado das investigações.
+   Mantém os artigos centralizados e limita sua largura como na homepage.
+   Novos artigos herdam esta regra automaticamente ao usar .investigation. */
+.investigation {
+  width: min(1160px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+@media (max-width: 720px) {
+  .investigation {
+    width: min(calc(100% - 40px), 560px);
+  }
+}
+
 /* Cabeçalho editorial compartilhado das investigações.
    Novos artigos herdam alinhamento, hierarquia e chips sem CSS local. */
 .investigation .investigation-header {
