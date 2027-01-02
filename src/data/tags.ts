@@ -63,9 +63,9 @@ export const tags: ContentTag[] = [
       "Conteúdos sobre a disciplina congregacional anteriormente conhecida como desassociação, atualmente denominada pela organização remoção da congregação, e suas implicações para vínculos sociais e familiares.",
     articles: [
       {
-        title: "Quando alguém deixa as Testemunhas de Jeová, por que amigos e familiares podem se afastar?",
+        title: "Por que Testemunhas de Jeová se afastam de ex-membros?",
         summary:
-          "Examina as orientações sobre pessoas removidas da congregação, a distinção entre remoção, dissociação e inatividade e as mudanças publicadas em 2024.",
+          "Examina as orientações sobre pessoas removidas da congregação, a distinção entre remoção, dissociação e inatividade, as exceções à regra de cumprimento e as mudanças publicadas em 2024.",
         href: "investigacoes/ostracismo-desassociacao/",
       },
     ],
@@ -77,7 +77,7 @@ export const tags: ContentTag[] = [
       "Conteúdos sobre exclusão social, afastamento de vínculos e consequências para pertencimento, identidade e redes de apoio, com atenção às evidências e aos limites das pesquisas.",
     articles: [
       {
-        title: "Quando alguém deixa as Testemunhas de Jeová, por que amigos e familiares podem se afastar?",
+        title: "Por que Testemunhas de Jeová se afastam de ex-membros?",
         summary:
           "Apresenta pesquisas acadêmicas sobre experiências de ostracismo entre ex-membros e distingue relatos qualitativos de conclusões que exigiriam dados representativos.",
         href: "investigacoes/ostracismo-desassociacao/",
