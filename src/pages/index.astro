@@ -41,6 +41,39 @@ import { areas, editorialApproach } from "../data/areas";
     </div>
   </section>
 
+  <section class="featured-section">
+    <div class="section-wrap">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Leituras selecionadas</p>
+          <h2>Artigos em destaque</h2>
+          <p class="featured-intro">Investigações para conhecer documentos, compreender práticas e examinar as evidências.</p>
+        </div>
+        <a class="text-link" href="/investigacoes/">Ver investigações ↗</a>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href={`${import.meta.env.BASE_URL}investigacoes/ostracismo-desassociacao/`}>
+          <div class="featured-card-meta">
+            <span>Investigação</span>
+            <span>Sociologia e comportamento coletivo</span>
+          </div>
+          <h3>Por que a organização orienta Testemunhas de Jeová a evitar ex-membros?</h3>
+          <p>Entenda as orientações sobre pessoas removidas da congregação, as mudanças anunciadas em 2024 e o que pesquisas acadêmicas mostram sobre as experiências de ex-membros.</p>
+          <span class="featured-card-link">Ler investigação <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="featured-card" href={`${import.meta.env.BASE_URL}investigacoes/henrietta-m-riley-trust/`}>
+          <div class="featured-card-meta">
+            <span>Investigação</span>
+            <span>Finanças e patrimônio</span>
+          </div>
+          <h3>Watch Tower recebeu recursos de um fundo que investia em tabaco e armamentos</h3>
+          <p>Registros fiscais mostram que a Watch Tower recebeu recursos de um fundo cuja carteira incluía ações de empresas de tabaco e do setor de defesa. Veja o que os documentos comprovam — e o que não permitem afirmar.</p>
+          <span class="featured-card-link">Ler investigação <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section-wrap areas-section">
     <div class="section-heading">
       <div>
@@ -82,4 +115,100 @@ import { areas, editorialApproach } from "../data/areas";
       <div><strong>Proporcionalidade</strong><span>Conclusões compatíveis com a força das evidências.</span></div>
     </div>
   </section>
+
+  <style>
+    .featured-section {
+      padding-block: 86px 96px;
+      border-block: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .featured-section .section-heading {
+      margin-bottom: 30px;
+    }
+    .featured-section .section-heading > div {
+      max-width: 720px;
+    }
+    .featured-section .section-heading .eyebrow {
+      margin-bottom: 9px;
+    }
+    .featured-section .section-heading h2 {
+      margin: 0;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.12;
+      letter-spacing: -.04em;
+    }
+    .featured-intro {
+      margin: 13px 0 0;
+      color: var(--muted);
+      font-family: var(--font-editorial);
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .featured-card {
+      min-width: 0;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 28px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .featured-card:hover {
+      border-color: var(--ochre);
+      transform: translateY(-3px);
+    }
+    .featured-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 14px;
+      color: var(--accent-ink);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+    .featured-card-meta span + span {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .featured-card h3 {
+      margin: 25px 0 12px;
+      font-size: clamp(21px, 2.2vw, 27px);
+      line-height: 1.2;
+      letter-spacing: -.03em;
+    }
+    .featured-card p {
+      margin: 0 0 25px;
+      color: var(--muted);
+      font-family: var(--font-editorial);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .featured-card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: auto;
+      color: var(--accent-ink);
+      font-size: 13px;
+      font-weight: 800;
+    }
+    @media (max-width: 720px) {
+      .featured-section { padding-block: 64px 72px; }
+      .featured-grid { grid-template-columns: 1fr; }
+      .featured-card { min-height: 0; padding: 24px 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .featured-card { transition: none; }
+      .featured-card:hover { transform: none; }
+    }
+  </style>
 </BaseLayout>
