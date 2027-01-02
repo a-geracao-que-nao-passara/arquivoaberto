@@ -97,6 +97,76 @@ html[data-theme="dark"] .button-primary { background: var(--ochre); color: var(-
 .principle-list strong { font-size: 14px; }
 .principle-list span { max-width: 280px; color: var(--muted); font-size: 13px; }
 
+
+/* Cabeçalho editorial compartilhado das investigações.
+   Novos artigos herdam alinhamento, hierarquia e chips sem CSS local. */
+.investigation .investigation-header {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 54px clamp(20px, 4vw, 64px) 42px;
+  text-align: center;
+}
+.investigation .investigation-header .breadcrumb {
+  display: block;
+  margin-bottom: 28px;
+  text-align: left;
+}
+.investigation .investigation-header .article-taxonomy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 auto 26px;
+}
+.investigation .investigation-header .taxonomy-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: 600 13px/1.2 var(--font-interface);
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+.investigation .investigation-header .taxonomy-chip:hover {
+  border-color: var(--ochre);
+  color: var(--text);
+  background: var(--surface);
+}
+.investigation .investigation-header .taxonomy-chip.type-chip {
+  border-color: transparent;
+  background: var(--ochre);
+  color: var(--graphite);
+}
+.investigation .investigation-header h1 {
+  width: min(100%, 1180px);
+  max-width: 1180px;
+  margin: 0 auto;
+  text-align: center;
+  text-wrap: balance;
+}
+.investigation .investigation-header .dek {
+  width: min(100%, 1040px);
+  max-width: 1040px;
+  margin: 24px auto 0;
+  color: var(--muted);
+  font-family: var(--font-editorial);
+  font-size: clamp(19px, 2vw, 23px);
+  line-height: 1.55;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .investigation .investigation-header { padding: 42px 20px 34px; }
+  .investigation .investigation-header .article-taxonomy { gap: 7px; margin-bottom: 22px; }
+  .investigation .investigation-header .taxonomy-chip { padding: 7px 10px; font-size: 12px; }
+  .investigation .investigation-header h1 { font-size: clamp(36px, 10vw, 48px); }
+  .investigation .investigation-header .dek { font-size: 18px; text-align: center; }
+}
+
 .page-intro { padding-block: 88px 58px; }
 .page-intro h1 { font-size: clamp(42px, 6vw, 66px); }
 .page-intro > p:not(.eyebrow) { max-width: 720px; margin-top: 22px; color: var(--muted); font-family: var(--font-editorial); font-size: 21px; line-height: 1.5; }
