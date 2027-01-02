@@ -84,4 +84,60 @@ export const tags: ContentTag[] = [
       },
     ],
   },
+  {
+    slug: "ex-membros",
+    name: "Ex-membros",
+    description:
+      "Conteúdos sobre pessoas que deixaram de fazer parte das Testemunhas de Jeová, suas experiências após a saída e as formas de reconstruir vínculos e redes de apoio.",
+    articles: [
+      {
+        title: "Por que a organização orienta Testemunhas de Jeová a evitar ex-membros?",
+        summary:
+          "Investiga as orientações institucionais sobre pessoas que deixam a congregação e as experiências relatadas por ex-membros.",
+        href: "investigacoes/ostracismo-desassociacao/",
+      },
+    ],
+  },
+  {
+    slug: "relacoes-familiares",
+    name: "Relações familiares",
+    description:
+      "Conteúdos sobre vínculos entre familiares, convivência doméstica e mudanças nas relações quando alguém deixa uma comunidade religiosa.",
+    articles: [
+      {
+        title: "Por que a organização orienta Testemunhas de Jeová a evitar ex-membros?",
+        summary:
+          "Examina as orientações sobre contato com familiares que deixam a congregação e distingue as situações de convivência na mesma casa.",
+        href: "investigacoes/ostracismo-desassociacao/",
+      },
+    ],
+  },
+  {
+    slug: "liberdade-religiosa",
+    name: "Liberdade religiosa",
+    description:
+      "Conteúdos sobre liberdade de consciência e religião, direito de deixar uma comunidade religiosa e os limites jurídicos da autonomia institucional.",
+    articles: [
+      {
+        title: "Por que a organização orienta Testemunhas de Jeová a evitar ex-membros?",
+        summary:
+          "Apresenta o debate jurídico e social sobre autonomia religiosa, liberdade de saída e direitos individuais.",
+        href: "investigacoes/ostracismo-desassociacao/",
+      },
+    ],
+  },
+  {
+    slug: "saude-mental",
+    name: "Saúde mental",
+    description:
+      "Conteúdos que examinam pesquisas e relatos sobre sofrimento psicológico, ansiedade, depressão e impactos associados à exclusão social, respeitando os limites das evidências.",
+    articles: [
+      {
+        title: "Por que a organização orienta Testemunhas de Jeová a evitar ex-membros?",
+        summary:
+          "Reúne pesquisas sobre ostracismo, saúde mental e experiências de ex-membros, distinguindo associações estatísticas de relações causais.",
+        href: "investigacoes/ostracismo-desassociacao/",
+      },
+    ],
+  },
 ];
