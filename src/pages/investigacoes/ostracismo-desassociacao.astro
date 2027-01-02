@@ -297,6 +297,17 @@ const sources = [
               ))}
             </ol>
           </div>
+          <div class="source-group">
+            <h3>Reportagens sobre casos concretos</h3>
+            <ol class="sources-list">
+              {sources.filter((source) => ["AA-OST-012","AA-OST-013"].includes(source.id)).map((source) => (
+                <li id={"fonte-" + source.id}>
+                  <span class="source-id">{source.id}</span>
+                  <div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><p>{source.detail}</p></div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </section>
 
         <section class="update-note" aria-label="Histórico de atualização">
