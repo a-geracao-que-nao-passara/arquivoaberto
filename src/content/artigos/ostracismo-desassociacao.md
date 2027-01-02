@@ -9,10 +9,13 @@ editorialType: "investigacao"
 area: "sociologia-e-comportamento-coletivo"
 categories:
   - "Sociologia e comportamento coletivo"
-  - "Psicologia e experiência individual"
 tags:
   - "desassociacao"
   - "ostracismo"
+  - "ex-membros"
+  - "relacoes-familiares"
+  - "liberdade-religiosa"
+  - "saude-mental"
 status: "published"
 publishedAt: 2027-01-02
 updatedAt: 2027-01-02
